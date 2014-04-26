@@ -4,8 +4,8 @@ The contents of Flag flagno. are displayed without leading or trailing spaces.  
 
 Say flag 100 contained the number of coins carried by the player, then an entry in a process table of 
 
-`WRITE "You have " 
-PRINT 100 
-WRITE " gold coins." `
+`WRITE "You have " `
+`PRINT 100 `
+`WRITE " gold coins." `
 
 could be used to display this to the player.
