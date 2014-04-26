@@ -28,3 +28,7 @@
 |51 | the termination for a compound sentence on [PUTIN](PUTIN) / [TAKEOUT](TAKEOUT) (and [AUTOP](AUTOP) / [AUTOT](AUTOT))|
 |52 | a final object message|
 |53 | message for [LISTAT](LISTAT) action if no objects found.|
+|54-60 | used for several save/restore game actions|
+|61| (deprecated)|
+|62| Like system message 6 but when the parser was unable to understand a single word.|
+|63-64|	 Used by [LISTNPC](LISTNPC) condact for listing NPCs.
