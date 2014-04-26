@@ -12,7 +12,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {INK&#124;red&#124;hello} | displays "hello" using text color red. You can use any CSS color (either color names like red, blue, yellow or RGB described color like #77AA89). For details about color selection see: http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
 | {PAPER&#124;blue&#124;texto} | displays "hello" using blue background color. Same rules for color than on INK applies.|
 | {FLAG&#124;38} | displays flag flagno value .|
-| {OREF} | Displays the object description for the object referred by the current player order. It can also obtaining by using the underscore character '_', for original PAWS compatibility.|
+| {OREF} | Displays the object description for the object referred by the current player order. It can also obtaining by using the underscore character '_', for original PAWS compatibility but is not recommended.|
 | {OBJECT&#124;flagno} | displays the object description for the object referred by the contents of flag flagno. Please note the flag must be specifiead by number (can't use [txtpaws](txtpaws) identifiers). {OREF} is sohrtcut for {OBJECT&#124;51}|
 | {WEIGHT&#124;flagno} | displays the weigth of object referred by flag flagno contents|
 | {OLOCATION&#124;flagno} | displays the current location of object referred by flag flagno contents|
