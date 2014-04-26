@@ -1,6 +1,6 @@
 System messages are predefined messages used by several of the internal ngPAWS routines (like the one for taking or droping objects, moving in different directions, etc.) You can change them so your adventure provides response more close to the context of your game.
 
-For notes about backwards compatibility with PAW and Superglus please see [Backwards compatibility](backwards compatibility).
+For notes about backwards compatibility with PAW and Superglus please see [backwards compatibility](Backwards compatibility).
 
 
 
