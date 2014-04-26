@@ -4,6 +4,7 @@ Please also notice that:
 
 * Original PAWS used only 5 characters per word for word recognition, while Superglus/ngPAWS use 10.
 * Some old ZX Spectrum games ran out of messages, and uses system messages instead. PAW PC and Superglus added more system messages to the original ZX Spectrum PAWS, and now some old ZX Spectrum games are using for user purposes some system messages that are reserver in PAW PC, Superglus or ngPAWS.
+* Porting a ZX Spectrum game is not as straight ahead as it may seem to be, make sure you know PAWS enough and you remember how the game works before starting.
 
 ### System flags backwards compatibility
 |PAW FLAG|FUNCTION|SUPPORTED|NOTES|
