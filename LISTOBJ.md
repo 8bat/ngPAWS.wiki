@@ -11,4 +11,5 @@ Important notes:
 See also:
 
 * [LISTAT](LISTAT)
+* [LISTNPC](LISTNPC)
 * [INVEN](INVEN)
