@@ -1,3 +1,5 @@
+System flags control the internals of the ngPAWS engine, have a look at them cause many may be useful in your games, but be careful when modifying some fo them.
+
 |Flag #| Function|
 |--------|-------|
 | 0 | When non zero indicates game is dark (see also object 0)|
