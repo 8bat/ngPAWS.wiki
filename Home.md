@@ -18,6 +18,8 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [The start database] (The start database)
 * [Tutorials] (Tutorials)
 * [Downloads](Downloads)
+* [Frequently asked questions](FAQ)
+* [Contact and support] (Contact and support)
 
 ### Quick reference
 
