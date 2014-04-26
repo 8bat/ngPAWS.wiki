@@ -4,7 +4,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [First steps] (First steps) 
 * [Tutorials] (Tutorials)
 
-# Quick reference
+### Quick reference
 
 * [Condacts](Condacts)
 * [System flags](System flags)
@@ -12,7 +12,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Sequence tags](Sequence tags)
 * [Backwards compatibility](Backwards compatibility)
 
-# Key features
+### Key features
 
 * [Engine main loop](Engine main loop)
 * [Process 1](Process 1)
