@@ -1,0 +1,10 @@
+**PREP word**
+
+Succeeds if the adverb in the current LS is word.
+
+See also:
+
+* [NOUN2](NOUN2)
+* [PREP](PREP)
+* [ADJECT](ADJECT)
+* [ADJECT2](ADJECT2)
