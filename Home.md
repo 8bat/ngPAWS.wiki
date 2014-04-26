@@ -5,6 +5,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Introduction](Introduction)
 * [First steps] (First steps) 
 * [The ngPAWS screen layout] (The ngPAWS screen layout)
+* [The start game] (The start game)
 * [Tutorials] (Tutorials)
 * [Downloads](Downloads)
 
@@ -22,4 +23,11 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Process 1](Process 1)
 * [Process 2](Process 2)
 * [The interrupt process](The interrupt process)
+
+### Advanced user's information
+
+* [Debugging with the javascript console](Debugging with the javascript console)
+* [Creating your own condacts](Creating your own condacts)
+* [Expanding ngPAWS libraries](Expanding ngPAWS libraries)
+* [Hooks](Hooks)
 
