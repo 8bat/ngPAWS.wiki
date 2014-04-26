@@ -4,6 +4,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 * [Introduction](Introduction)
 * [First steps] (First steps) 
+* [The ngPAWS screen layout] (The ngPAWS screen layout)
 * [Tutorials] (Tutorials)
 * [Downloads](Downloads)
 
