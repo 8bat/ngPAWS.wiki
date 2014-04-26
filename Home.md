@@ -4,7 +4,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 * [Introduction](Introduction)
 * [First steps] (First steps)
-* [The database] (The database) (create your story/game!)
+* [The adventure database] (The adventure database)
 * [The main loop] (The main loop)
 * [The screen layout] (The screen layout)
 * [The start database] (The start database)
@@ -19,15 +19,11 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Sequence tags](Sequence tags)
 * [Backwards compatibility](Backwards compatibility)
 
-### Key features
 
-* [Engine main loop](Engine main loop)
-* [Process 1](Process 1)
-* [Process 2](Process 2)
-* [The interrupt process](The interrupt process)
 
 ### Advanced user's information
 
+* [The interrupt process](The interrupt process)
 * [Debugging with the javascript console](Debugging with the javascript console)
 * [Creating your own condacts](Creating your own condacts)
 * [Expanding ngPAWS libraries](Expanding ngPAWS libraries)
