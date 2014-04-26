@@ -5,4 +5,4 @@ To create a game/story with ngPAWS you will need to define your game/story detai
 * [Locations](Locations)
 * [Connections](Connections)
 * [Response table and processes](Response table and processes)
-* [Multimedia](Multimedia) (optional)
+* [Multimedia resources](Multimedia resources) (optional)
