@@ -1,4 +1,4 @@
-RNDWRITE “string1” “string2” “string3”
+**RNDWRITE “string1” “string2” “string3”**
 
 Randomly prints one out of three strings.
 
