@@ -3,9 +3,9 @@ Welcome to the ngPAWS wiki!
 
 # Quick reference
 
-* [Condacts](condacts)
-* [System flags](system flags)
-* [System messages](system messages)
+* [Condacts](Condacts)
+* [System flags](System flags)
+* [System messages](System messages)
 * [Backwards compatibility](Backwards compatibility)
 
 
