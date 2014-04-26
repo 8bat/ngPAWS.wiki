@@ -8,3 +8,8 @@ Important notes:
 - Listat is affected by bit 6 of Flag 12, regarding wether the list is made with one item per line, or as a continuous listing (comma sepparated).
 - Listat is affected by bit 3 of Flag 12, regarding wether to consider object marked with the NPC attribute as objects to list or not.
 - If any object is found during LISTAT action, bit 7 of flag 12 is set to 1. Otherwise is set to zero.
+
+See also:
+
+* [LISTOBJ](LISTOBJ)
+* [INVEN](INVEN)
