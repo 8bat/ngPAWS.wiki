@@ -1,0 +1,22 @@
+
+### Style actions
+
+* [PAPER](PAPER)
+* [INK](INK)
+* [BORDER](BORDER)
+* [CHARSET](CHARSET)
+
+### Graphics actions
+
+* [GRAPHIC](GRAPHIC)
+* [PICTUREAT](PICTUREAT)
+* [PICTURE](PICTURE)
+* [TEXTPIC](TEXTPIC)
+* [MODE](MODE)
+
+### Sound actions
+
+* [BEEP](BEEP)
+* [SILENCE](SILENCE)
+* [VOLUME](VOLUME)
+* [SOUND](SOUND)
