@@ -15,7 +15,7 @@
 
 ### Style actions 
 
-* [PAPER](PAPER)(deprecated)
-* [INK](INK)(deprecated)
-* [BORDER](BORDER)(deprecated)
-* [CHARSET](CHARSET)(deprecated)
+* [PAPER](PAPER) (deprecated)
+* [INK](INK) (deprecated)
+* [BORDER](BORDER) (deprecated)
+* [CHARSET](CHARSET) (deprecated)
