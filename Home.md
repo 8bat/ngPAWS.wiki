@@ -5,6 +5,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Introduction](Introduction)
 * [First steps] (First steps) 
 * [Tutorials] (Tutorials)
+* Downloads
 
 ### Quick reference
 
