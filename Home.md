@@ -1,4 +1,4 @@
-# Warning: This documentation is still being constructed, you will find lots of gap right now.
+# Warning: This documentation is still being constructed, you will find lots of gaps right now.
 
 April 26th 2014
 
