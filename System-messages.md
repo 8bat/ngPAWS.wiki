@@ -35,3 +35,5 @@ System messages are predefined messages used by several of the internal ngPAWS r
 |61| (deprecated)|
 |62| Like system message 6 but when the parser was unable to understand a single word.|
 |63-64|	 Used by [LISTNPC](LISTNPC) condact for listing NPCs.
+
+For nots about backwards compatibility with PAW and Superglus please see [Backwards compatibility](backwards compatibility)
