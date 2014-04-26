@@ -1,4 +1,10 @@
-# Warning: This documentation is still being constructed, you will find lots of gap right now
+# Warning: This documentation is still being constructed, you will find lots of gap right now.
+
+April 26th 2014
+
+
+***
+
 
 Welcome to the ngPAWS wiki. In the following pages you will find all the information needed to get your own adventure game working. Happy adventure!
 
