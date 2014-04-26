@@ -120,7 +120,7 @@ Please also notice that:
 |[COPYFO] (COPYFO)|YES||
 |[COPYFF] (COPYFF)|YES||
 |[LISTOBJ] (LISTOBJ)|YES||
-|[EXTERN] (EXTERN)|See notes|Obviously it doesn't call machine code routines, it can call javascript code instead. Syntas has changed.|
+|[EXTERN] (EXTERN)|See notes|Obviously it doesn't call machine code routines, it can call javascript code instead. Syntax has changed.|
 |[RAMSAVE] (RAMSAVE)|YES||
 |[RAMLOAD] (RAMLOAD)|YES||
 |[BEEP] (BEEP)|See notes|It plays sound files now, it has three parameters (channel, resource_id and iterations)|
@@ -132,7 +132,7 @@ Please also notice that:
 |[ADJECT2] (ADJECT2)|YES||
 |[ADD] (ADD)|YES||
 |[SUB] (SUB)|YES||
-|[PARSE] (PARSE)|YES but still needs test in depth||
+|[PARSE] (PARSE)|YES||
 |[LISTAT] (LISTAT)|YES||
 |[PROCESS] (PROCESS)|YES||
 |[SAME] (SAME)|YES||
@@ -160,7 +160,7 @@ Please also notice that:
 |[BACKAT] (BACKAT)|YES|It makes no sense in html|
 |[PRINTAT] (PRINTAT)|YES|It makes no sense in html|
 |[WHATO] (WHATO)|YES||
-|[RESET] (RESET)|YES|For multi part games, I doub't it's ever needed anymore|
+|[RESET] (RESET)|YES|For multi part games, not likely to be of any use anymore|
 |[PUTO] (PUTO)|YES||
 |[NOTDONE] (NOTDONE)|YES||
 |[AUTOP] (AUTOP)|YES||
@@ -178,7 +178,7 @@ Please also notice that:
 |[OCLEAR] (OCLEAR)|YES||
 |[ISLIGHT] (ISLIGHT)|YES||
 |[ISNOTLIGHT] (ISNOTLIGHT)|YES||
-|[DEBUG] (DEBUG)|YES|Just use browser javascript console|
+|[DEBUG] (DEBUG)|NO|See [Debugging with the javascript console](Debugging with the javascript console)|
 |[WRITE] (WRITE)|YES||
 |[TRANSCRIPT] (TRANSCRIPT)|See notes|On progress|
 |[VERSION] (VERSION)|YES||
@@ -226,13 +226,7 @@ Please also notice that:
 |[STRETCH] (STRETCH)|See notes|Pending|
 |[RNDWRITE] (RNDWRITE)|YES||
 |[RNDWRITELN] (RNDWRITELN)|YES||
-|[WINSPLIT] (WINSPLIT)|YES||
-|[GETKEY] (GETKEY)|YES||
-|[NEW ngPAWS CONDACT] (NEW ngPAWS CONDACT)|STATUS|NOTES|
-|[TITLE] (TITLE)|YES||
-|[YOUTUBE] (YOUTUBE)|YES||
-|[BLOCK] (BLOCK)|YES||
-|[COMMAND] (COMMAND)|YES||
-|[LOG] (LOG)|YES||
+|[WINSPLIT] (WINSPLIT)|NO||
+|[GETKEY] (GETKEY)|NO||
 
 
