@@ -5,3 +5,7 @@ Prints the string between the quotes, then carries out a [NEWLINE](NEWLINE) acti
 `WRITELN "Hello world!"`
 
 The string may contain [Sequence tags](Sequence tags).
+
+See aso:
+
+* [WRITE](WRITE)
