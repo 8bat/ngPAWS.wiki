@@ -11,13 +11,13 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {STYLE&#124;display:block;margin:3px&#124;hello}| displays "hello" using the CSS inline style "display:block;margin:3px"|
 | {INK&#124;red&#124;hello} | displays "hello" using text color red. You can use any CSS color (either color names like red, blue, yellow or RGB described color like #77AA89). For details about color selection see: http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
 | {PAPER&#124;blue&#124;texto} | displays "hello" using blue background color. Same rules for color than on INK applies.|
-| {FLAG&#124;38} | Displays flag flagno value .|| {OREF} | Displays the object description for the object referred by the current player order|
-| {OBJECT&#124;flagno} | Displays the object description for the object referred by the contents of flag flagno. Please note the flag must be specifiead by number (can't use [txtpaws](txtpaws) identifiers). {OREF} is sohrtcut for {OBJECT&#124;51}|
-| {WEIGHT&#124;flagno} | Displays the weigth of object referred by flag flagno contents|
-| {OLOCATION&#124;flagno} | Displays the current location of object referred by flag flagno contents|
-| {LOCATION&#124;flagno} | Displays the location description for location referred by flag flagno contents|
-| {PROCESS&#124;value} | Runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
-| {TEXTPIC&#124;sample.jpg} | Draws image sample.jpg. Image must be at the "dat" folder.|
+| {FLAG&#124;38} | displays flag flagno value .|| {OREF} | Displays the object description for the object referred by the current player order|
+| {OBJECT&#124;flagno} | displays the object description for the object referred by the contents of flag flagno. Please note the flag must be specifiead by number (can't use [txtpaws](txtpaws) identifiers). {OREF} is sohrtcut for {OBJECT&#124;51}|
+| {WEIGHT&#124;flagno} | displays the weigth of object referred by flag flagno contents|
+| {OLOCATION&#124;flagno} | displays the current location of object referred by flag flagno contents|
+| {LOCATION&#124;flagno} | displays the location description for location referred by flag flagno contents|
+| {TEXTPIC&#124;sample.jpg} | draws image sample.jpg. Image must be at the "dat" folder.|
 | {ACTION&#124;examine key&#124;key} | Displays a link with text "key" that when clicked automatically sends the order "examine key"|
-| {EXTERN&#124;ACCsave()&#124;SAVE} | Creates a link "SAVE" that launches the javascript "ACCSave()". If you know how to use javascript you can put whatever javascript code to be run by the link,and you can add new functionalities using libraries (see [Expanding ngPAWS libraries](Expanding ngPAWS libraries) section)|
-| {RESTART&#124;restart} | Creates a link with text "restart" that when clicked restarts the game|
+| {RESTART&#124;restart} | displays a link with text "restart" that when clicked restarts the game|
+| {PROCESS&#124;value} | runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
+| {EXTERN&#124;ACCsave()&#124;SAVE} | displays a link "SAVE" that launches the javascript "ACCSave()". If you know how to use javascript you can put whatever javascript code to be run by the link,and you can add new functionalities using libraries (see [expanding ngPAWS libraries](Expanding ngPAWS libraries) section)|
