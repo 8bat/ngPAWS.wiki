@@ -1,11 +1,13 @@
 # Condition condacts
 
-* Location based conditions
-* Object location conditions
-* Object attributes conditions
-* Flag based conditions
-* Vocabulary based conditions
-* Sound/music based conditions
-* Random conditions
+* [Location based conditions](Location based conditions)
+* [Object location conditions](Object location conditions)
+* [Object attributes conditions](Object attributes conditions)
+* [Flag based conditions](Flag based conditions)
+* [Vocabulary based conditions](Vocabulary based conditions)
+* [Sound/music based conditions](Sound/music based conditions)
+* [Random conditions](Random conditions)
+
+
 
 
