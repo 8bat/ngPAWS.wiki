@@ -1,6 +1,6 @@
 **OBJFOUND attrno locno+**
 
-This condition succeeds if there is some other at the Location locno. with the attribute attrno. set to one. If that happens to be true, flag 11 will be changed and the number of the object found will be stored in it. If it fails, the value 255 will be stored in flag 11.
+This condition succeeds if there is some Object at the Location locno. with the attribute attrno. set to one. If that happens to be true, flag 11 will be changed and the number of the object found will be stored in it. If it fails, the value 255 will be stored in flag 11.
 
 _Important notes:_
 
