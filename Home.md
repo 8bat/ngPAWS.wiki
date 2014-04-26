@@ -16,7 +16,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [The main loop] (The main loop)
 * [The screen layout] (The screen layout)
 * [The start database] (The start database)
-* [Tutorials] (Tutorials)
+* [Game/story development tutorials] (Tutorials)
 * [Downloads](Downloads)
 
 
