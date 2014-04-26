@@ -1,0 +1,28 @@
+### Messsage texts
+
+* [MES](MES)
+* [MESSAGE](MESSAGE)
+* [SYMESS](SYMESS)
+* [WRITE](WRITE)
+* [WRITELN](WRITELN)
+* [RNDWRITE](RNDWRITE)
+* [RNDWRITELN](RNDWRITELN)
+
+### Flag printing
+
+* [PRINT](PRINT)
+* [SCORE](SCORE)
+* [TURNS](TURNS)
+
+### Object lists
+
+* [INVEN](INVEN)
+* [LISTAT](LISTAT)
+* [LISTOBJ](LISTOBJ)
+* [LISTNPC](LISTNPC)
+
+### Other
+
+* [CLS](CLS)
+* [NEWLINE](NEWLINE)
+* [PROMPT](PROMPT)
