@@ -1,3 +1,5 @@
+|Flag number| Function|
+|----------|------------|
 |0 | is used instead of the location description when it is dark.|
 |1 | is printed by LISTOBJ if at least one object is present.|
 |2 to 5 | (deprecated) |
