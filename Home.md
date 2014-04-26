@@ -8,7 +8,7 @@ April 26th 2014
 
 Welcome to the ngPAWS wiki. In the following pages you will find all the information needed to get your own adventure game working. Happy adventure!
 
-### Ready, steady, go!
+### How to make your own game/story with ngPAWS
 
 * [Introduction](Introduction)
 * [First steps] (First steps)
