@@ -1,3 +1,3 @@
-**MES msno.**
+**MES mesno.**
 
 Prints Message mesno. 
