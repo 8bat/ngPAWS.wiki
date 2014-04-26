@@ -1,5 +1,3 @@
-# Condition condacts
-
 * [Location based conditions](Location based conditions)
 * [Object location conditions](Object location conditions)
 * [Object attributes conditions](Object attributes conditions)
