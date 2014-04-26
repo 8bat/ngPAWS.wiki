@@ -6,7 +6,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [First steps] (First steps)
 * [The ngPAWS database] (The ngPAWS database) (create your story/game!)
 * [The ngPAWS screen layout] (The ngPAWS screen layout)
-* [The start game] (The start game)
+* [The start database] (The start database)
 * [Tutorials] (Tutorials)
 * [Downloads](Downloads)
 
