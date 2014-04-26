@@ -1,12 +1,11 @@
 
-
 ### Graphics actions
 
 * [GRAPHIC](GRAPHIC)
 * [PICTUREAT](PICTUREAT)
 * [PICTURE](PICTURE)
 * [TEXTPIC](TEXTPIC)
-* [MODE](MODE)
+* [MODE](MODE) (deprecated)
 
 ### Sound actions
 
