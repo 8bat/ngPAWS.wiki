@@ -1,3 +1,4 @@
+The following conditions succeed based on flag values:
 
 * [EQ](EQ)
 * [NOTEQ] (NOTEQ)
