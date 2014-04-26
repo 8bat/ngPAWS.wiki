@@ -1,10 +1,4 @@
 
-### Style actions
-
-* [PAPER](PAPER)
-* [INK](INK)
-* [BORDER](BORDER)
-* [CHARSET](CHARSET)
 
 ### Graphics actions
 
@@ -20,3 +14,10 @@
 * [SILENCE](SILENCE)
 * [VOLUME](VOLUME)
 * [SOUND](SOUND)
+
+### Style actions (deprecated)
+
+* [PAPER](PAPER)
+* [INK](INK)
+* [BORDER](BORDER)
+* [CHARSET](CHARSET)
