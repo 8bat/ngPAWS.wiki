@@ -4,4 +4,4 @@ Prints the string between the quotes.
 
 WRITE "Hellow world!"
 
-The strin may contain [Sequence tags](Sequence tags).
+The string may contain [Sequence tags](Sequence tags).
