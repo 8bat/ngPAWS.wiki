@@ -8,8 +8,8 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | ------------- |-------------|
 |{URL&#124;http://www.google.com &#124;google}|displays a link to Google with text "google", opens in a different tab|
 | {CLASS&#124;testclass&#124;hello} | displays "hello" using the [CSS class](CSS class) "testclass"|
-| {STYLE&#124;display:block;margin:3px&#124;hello} displays "hello" using the CSS inline style "display:block;margin:3px"|
-| {INK&#124;red&#124;hello} | displays using text color red. You can use any CSS color (see http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
+| {STYLE&#124;display:block;margin:3px&#124;hello}| displays "hello" using the CSS inline style "display:block;margin:3px"|
+| {INK&#124;red&#124;hello} | displays using text color red. You can use any CSS color. Ssee http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
 
 | {INK&#124;#FF00AA&#124;texto} | <span style="color:#FF00AA">texto</span>
 | {PAPER&#124;blue&#124;texto} | <span style="background-color:blue">texto</span>
