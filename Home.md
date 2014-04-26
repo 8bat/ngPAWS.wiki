@@ -28,7 +28,6 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Sequence tags](Sequence tags)
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
-* [Backwards compatibility](Backwards compatibility)
 
 
 
@@ -39,4 +38,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Creating your own condacts](Creating your own condacts)
 * [Expanding ngPAWS libraries](Expanding ngPAWS libraries)
 * [Hooks](Hooks)
+
+### Freak user's information
+* [Porting Superglus or PAWS games](Backwards compatibility)
 
