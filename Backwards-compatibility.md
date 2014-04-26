@@ -40,7 +40,7 @@ Please also notice that:
 |47|FLAG_PRONOUN_ADJECT|YES||
 |48|FLAG_TIMEOUT_LENGTH|YES||
 |49|FLAG_TIMEOUT_SETTINGS|See notes|Only bit 0 and 7 are YES|
-||50|FLAG_DOALL_LOC|YES||
+|50|FLAG_DOALL_LOC|YES||
 |51|FLAG_REFERRED_OBJECT|YES||
 |52|FLAG_MAXWEIGHT_CARRIED|YES||
 |53|FLAG_OBJECT_LIST_FORMAT|See notes|Bit 7 and 6 work the same, bit 5 now works like bit 7 but for LISNPC condact|
