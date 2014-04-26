@@ -1,5 +1,7 @@
 Welcome to the ngPAWS wiki. In the following pages you will find all the information needed to get your own adventure game working. Happy adventure!
 
+### Ready, steady, go!
+
 * [Introduction](Introduction)
 * [First steps] (First steps) 
 * [Tutorials] (Tutorials)
