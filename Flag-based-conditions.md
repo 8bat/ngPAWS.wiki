@@ -1,4 +1,3 @@
-# Flag based conditions
 
 * [EQ](EQ)
 * [NOTEQ] (NOTEQ)
