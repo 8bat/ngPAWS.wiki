@@ -7,6 +7,5 @@ See also:
 * [AT] (AT)
 * [NOTAT](NOTAT)
 * [ATGT] (ATGT)
-* [AT] (AT)
 * [ATLE] (ATLE)
 * [ATLT] (ATLT)
