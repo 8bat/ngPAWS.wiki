@@ -8,7 +8,7 @@ For instance, if our location picture has 1024x384 pixels and its displayed at i
 
 So to print an image over another image you don't need to calculate the current resolution, you just need to know the main location graphic size and position over that main graphics, ngPAWS will do the rest.
 
-Nota: a picture drawn with PICTUREAT will be erased if we redescribe the location, or leave and come back, or even if we resize the browser. So usually they have to be redrawn at [The interrupt process](the interrupt process). To help with that bit 4 of flag 12 is set to one every time a resize event happens, and set to zero again when the interrupt proc finishes.
+Nota: a picture drawn with PICTUREAT will be erased if we redescribe the location, or leave and come back, or even if we resize the browser. So usually they have to be redrawn at [the interrupt process](The interrupt process). To help with that bit 4 of flag 12 is set to one every time a resize event happens, and set to zero again when the interrupt proc finishes.
 
 See also:
 
