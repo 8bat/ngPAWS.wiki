@@ -1,6 +1,6 @@
 **PROMPT** sysno.
 
-The value of mesno is stored at flag 42.
+The value of sysno is stored at flag 42.
 
 Notes:
 
