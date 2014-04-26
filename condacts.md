@@ -1,4 +1,3 @@
-# Condacts
 
 The condacts are the different orders you can enter in your story to manage situations. There are three different types of condacts:
 
