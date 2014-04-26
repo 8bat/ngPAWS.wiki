@@ -9,18 +9,15 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 |{URL&#124;http://www.google.com &#124;google}|displays a link to Google with text "google", opens in a different tab|
 | {CLASS&#124;testclass&#124;hello} | displays "hello" using the [CSS class](CSS class) "testclass"|
 | {STYLE&#124;display:block;margin:3px&#124;hello}| displays "hello" using the CSS inline style "display:block;margin:3px"|
-| {INK&#124;red&#124;hello} | displays "hello" using text color red. You can use any CSS color (either color names like red, blue, yellow or RGB described color like #77AA89). For details about color selection see:
-http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
+| {INK&#124;red&#124;hello} | displays "hello" using text color red. You can use any CSS color (either color names like red, blue, yellow or RGB described color like #77AA89). For details about color selection see: http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
 | {PAPER&#124;blue&#124;texto} | displays "hello" using blue background color. Same rules for color than on INK applies.|
-| {OBJECT&#124;flagno} | El objeto cuyo numero est?en flagno
-| {WEIGHT&#124;flagno} | El peso del objeto cuyo numero est?en flagno
-| {OLOCATION&#124;flagno} | La localidad actual del objeto cuyo numero est?en flagno
-| {LOCATION&#124;flagno} | El texto de la localidad cuyo numero est?en flagno
-| {PROCESS&#124;value} | Ejecuta el proceso value
-| {OREF} | El objeto referenciado por la frase actual (equivale al tradicional _ de PAWS)
-| {ACTION&#124;ex llave&#124;llave} | Crea un link sobre la palabra llave que al hacer click lanza la orden "ex llave"
-| {EXTERN&#124;ACCsave()&#124;llave} | Crea un link sobre la palabra llave que al hacer click lanza el JS: ACCsave()
-| {RESTART&#124;reiniciar} | Crea un link sobre la palabra "reiniciar" que reinicia el juego
-| {TEXTPIC&#124;ppe.jpg} | Incluye la imagen ppe.jpg--  > ojo, la imagen llegar?tal cual (txtpaws no la convierte) por lo que no es ni siquiera necesario hacer el #define
-| {HTML&#124;<table border=0></table>} | Mete el HTML tal cual  *** NO DOCUMENTAR **
-| {FLAG&#124;38} | Mete el valor del flag. Ojo, hay que poner el flag en numero, no vale con txtpaws
+| {FLAG&#124;38} | Displays flag flagno value .|| {OREF} | Displays the object description for the object referred by the current player order|
+| {OBJECT&#124;flagno} | Displays the object description for the object referred by the contents of flag flagno. Please note the flag must be specifiead by number (can't use [txtpaws](txtpaws) identifiers). {OREF} is sohrtcut for {OBJECT&#124;51}|
+| {WEIGHT&#124;flagno} | Displays the weigth of object referred by flag flagno contents|
+| {OLOCATION&#124;flagno} | Displays the current location of object referred by flag flagno contents|
+| {LOCATION&#124;flagno} | Displays the location description for location referred by flag flagno contents|
+| {PROCESS&#124;value} | Runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
+| {TEXTPIC&#124;sample.jpg} | Draws image sample.jpg. Image must be at the "dat" folder.|
+| {ACTION&#124;examine key&#124;key} | Displays a link with text "key" that when clicked automatically sends the order "examine key"|
+| {EXTERN&#124;ACCsave()&#124;SAVE} | Creates a link "SAVE" that launches the javascript "ACCSave()". If you know how to use javascript you can put whatever javascript code to be run by the link,and you can add new functionalities using libraries (see [Expanding ngPAWS libraries](Expanding ngPAWS libraries)section)|
+| {RESTART&#124;restart} | Creates a link with text "restart" that when clicked restarts the game|
