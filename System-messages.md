@@ -1,7 +1,7 @@
 System messages are predefined messages used by several of the internal ngPAWS routines (like the one for taking or droping objects, moving in different directions, etc.) You can change them so your adventure provides response more close to the context of your game.
 
 
-|Flag number| Function|
+|Systme message number| Function|
 |----------|------------|
 |0 | is used instead of the location description when it is dark.|
 |1 | is printed by LISTOBJ if at least one object is present.|
