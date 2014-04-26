@@ -83,7 +83,7 @@ Please also notice that:
 |[END] (END)|YES||
 |[DONE] (DONE)|YES||
 |[OK] (OK)|YES||
-|[ANYKEY] (ANYKEY)|YES||
+|[ANYKEY] (ANYKEY)|NO||
 |[SAVE] (SAVE)|YES||
 |[LOAD] (LOAD)|YES||
 |[TURNS] (TURNS)|YES||
@@ -94,7 +94,7 @@ Please also notice that:
 |[AUTOD] (AUTOD)|YES||
 |[AUTOW] (AUTOW)|YES||
 |[AUTOR] (AUTOR)|YES||
-|[PAUSE] (PAUSE)|See notes|It works as in PAW, but holds he game completely, so even music will stop|
+|[PAUSE] (PAUSE)|See notes|It works as in PAWS, but holds he game completely, so even music will stop|
 |[TIMEOUT] (TIMEOUT)|YES||
 |[GOTO] (GOTO)|YES||
 |[MESSAGE] (MESSAGE)|YES||
@@ -124,9 +124,9 @@ Please also notice that:
 |[RAMSAVE] (RAMSAVE)|YES||
 |[RAMLOAD] (RAMLOAD)|YES||
 |[BEEP] (BEEP)|See notes|It plays sound files now, it has three parameters (channel, resource_id and iterations)|
-|[PAPER] (PAPER)|YES|It makes no sense, to be performed by CSS or escape sequences|
-|[INK] (INK)|YES|It makes no sense, to be performed by CSS or escape sequences|
-|[BORDER] (BORDER)|YES|It makes no sense, border does not exist (except that you create it using HTML/CSS)|
+|[PAPER] (PAPER)|NO|It makes no sense, to be performed by CSS or escape sequences|
+|[INK] (INK)|NO|It makes no sense, to be performed by CSS or escape sequences|
+|[BORDER] (BORDER)|NO|It makes no sense, border does not exist (except that you create it using HTML/CSS)|
 |[PREP] (PREP)|YES||
 |[NOUN2] (NOUN2)|YES||
 |[ADJECT2] (ADJECT2)|YES||
@@ -137,16 +137,16 @@ Please also notice that:
 |[PROCESS] (PROCESS)|YES||
 |[SAME] (SAME)|YES||
 |[MES] (MES)|YES||
-|[CHARSET] (CHARSET)|YES|You can use CSS styles and escape sequences|
+|[CHARSET] (CHARSET)|NO|You can use CSS styles and escape sequences|
 |[NOTEQ] (NOTEQ)|YES||
 |[NOTSAME] (NOTSAME)|YES||
 |[MODE] (MODE)|See notes|Flag 40 is changed, but it's value is ignored (flag use is deprecated).|
-|[LINE] (LINE)|YES|It makes no sense in html|
+|[LINE] (LINE)|NO|It makes no sense in html|
 |[TIME] (TIME)|See notes|The flags are updated, but only first value is used. ngPAWS does not produce timeouts on ANYKEY or More..|
 |[PICTURE] (PICTURE)|YES||
 |[DOALL] (DOALL)|YES||
 |[PROMPT] (PROMPT)|See notes|Flag 42 is changed, but it's value is ignored (flag use is deprecated)|
-|[GRAPHIC] (GRAPHIC)|See notes|Solo acepta 0-1, y activa o desactiva los graficos en general, no tocando para nada el flag 29|
+|[GRAPHIC] (GRAPHIC)|See notes|Only 0-1, and works as a graphics on/off condact. Flag 29 is not affected |
 |[ISNOTAT] (ISNOTAT)|YES||
 |[WEIGH] (WEIGH)|YES||
 |[PUTIN] (PUTIN)|YES||
@@ -155,18 +155,18 @@ Please also notice that:
 |[ABILITY] (ABILITY)|YES||
 |[WEIGHT] (WEIGHT)|YES||
 |[RANDOM] (RANDOM)|YES||
-|[INPUT] (INPUT)|YES|It makes no sense in html|
-|[SAVEAT] (SAVEAT)|YES|It makes no sense in html|
-|[BACKAT] (BACKAT)|YES|It makes no sense in html|
-|[PRINTAT] (PRINTAT)|YES|It makes no sense in html|
+|[INPUT] (INPUT)|NO|It makes no sense in html|
+|[SAVEAT] (SAVEAT)|NO|It makes no sense in html|
+|[BACKAT] (BACKAT)|NO|It makes no sense in html|
+|[PRINTAT] (PRINTAT)|NO|It makes no sense in html|
 |[WHATO] (WHATO)|YES||
-|[RESET] (RESET)|YES|For multi part games, not likely to be of any use anymore|
+|[RESET] (RESET)|NO|For multi part games, not likely to be of any use anymore|
 |[PUTO] (PUTO)|YES||
 |[NOTDONE] (NOTDONE)|YES||
 |[AUTOP] (AUTOP)|YES||
 |[AUTOT] (AUTOT)|YES||
 |[MOVE] (MOVE)|YES||
-|[PROTECT] (PROTECT)|YES|It makes no sense in html|
+|[PROTECT] (PROTECT)|NO|It makes no sense in html|
 
 
 |Superglus Condacts|STATUS|NOTES|
@@ -180,7 +180,7 @@ Please also notice that:
 |[ISNOTLIGHT] (ISNOTLIGHT)|YES||
 |[DEBUG] (DEBUG)|NO|See [Debugging with the javascript console](Debugging with the javascript console)|
 |[WRITE] (WRITE)|YES||
-|[TRANSCRIPT] (TRANSCRIPT)|See notes|On progress|
+|[TRANSCRIPT] (TRANSCRIPT)|YES||
 |[VERSION] (VERSION)|YES||
 |[WRITE] (WRITE)|YES||
 |[WRITELN] (WRITELN)|YES||
