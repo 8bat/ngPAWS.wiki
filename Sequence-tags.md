@@ -6,22 +6,22 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 
 | SEQUENCE TAG        | DESCRIPTION           |
 | ------------- |-------------|
-|{URL\|http://www.google.com\|google}|displays a link to www.google.com with text "google", opens in a different tab|
+|{URL&#124;http://www.google.com &#124;google}|displays a link to www.google.com with text "google", opens in a different tab|
+| {CLASS&#124;testclass&#124;hello} | displays "hello" using the [CSS class](CSS class) "testclass"|
 
-// {CLASS|prueba|texto} --> <span class="prueba">texto</span>
-// {STYLE|display:block;margin:3px|tetxo} <span style="display:block;margin:3px">texto</span>
-// {INK|red|texto} --> <span style="color:red">texto</span>
-// {INK|#FF00AA|texto} --> <span style="color:#FF00AA">texto</span>
-// {PAPER|blue|texto} --> <span style="background-color:blue">texto</span>
-// {OBJECT|flagno} --> El objeto cuyo numero est?en flagno
-// {WEIGHT|flagno} --> El peso del objeto cuyo numero est?en flagno
-// {OLOCATION|flagno} --> La localidad actual del objeto cuyo numero est?en flagno
-// {LOCATION|flagno} --> El texto de la localidad cuyo numero est?en flagno
-// {PROCESS|value} --> Ejecuta el proceso value
-// {OREF} --> El objeto referenciado por la frase actual (equivale al tradicional _ de PAWS)
-// {ACTION|ex llave|llave} --> Crea un link sobre la palabra llave que al hacer click lanza la orden "ex llave"
-// {EXTERN|ACCsave()|llave} --> Crea un link sobre la palabra llave que al hacer click lanza el JS: ACCsave()
-// {RESTART|reiniciar} --> Crea un link sobre la palabra "reiniciar" que reinicia el juego
-// {TEXTPIC|ppe.jpg} --> Incluye la imagen ppe.jpg--  > ojo, la imagen llegar?tal cual (txtpaws no la convierte) por lo que no es ni siquiera necesario hacer el #define
-// {HTML|<table border=0></table>} --> Mete el HTML tal cual  *** NO DOCUMENTAR **
-// {FLAG|38} --> Mete el valor del flag. Ojo, hay que poner el flag en numero, no vale con txtpaws
+| {STYLE&#124;display:block;margin:3px&#124;hello} displays "hello" using the CSS inline style "display:block;margin:3px"|
+| {INK&#124;red&#124;texto} | <span style="color:red">texto</span>
+| {INK&#124;#FF00AA&#124;texto} | <span style="color:#FF00AA">texto</span>
+| {PAPER&#124;blue&#124;texto} | <span style="background-color:blue">texto</span>
+| {OBJECT&#124;flagno} | El objeto cuyo numero est?en flagno
+| {WEIGHT&#124;flagno} | El peso del objeto cuyo numero est?en flagno
+| {OLOCATION&#124;flagno} | La localidad actual del objeto cuyo numero est?en flagno
+| {LOCATION&#124;flagno} | El texto de la localidad cuyo numero est?en flagno
+| {PROCESS&#124;value} | Ejecuta el proceso value
+| {OREF} | El objeto referenciado por la frase actual (equivale al tradicional _ de PAWS)
+| {ACTION&#124;ex llave&#124;llave} | Crea un link sobre la palabra llave que al hacer click lanza la orden "ex llave"
+| {EXTERN&#124;ACCsave()&#124;llave} | Crea un link sobre la palabra llave que al hacer click lanza el JS: ACCsave()
+| {RESTART&#124;reiniciar} | Crea un link sobre la palabra "reiniciar" que reinicia el juego
+| {TEXTPIC&#124;ppe.jpg} | Incluye la imagen ppe.jpg--  > ojo, la imagen llegar?tal cual (txtpaws no la convierte) por lo que no es ni siquiera necesario hacer el #define
+| {HTML&#124;<table border=0></table>} | Mete el HTML tal cual  *** NO DOCUMENTAR **
+| {FLAG&#124;38} | Mete el valor del flag. Ojo, hay que poner el flag en numero, no vale con txtpaws
