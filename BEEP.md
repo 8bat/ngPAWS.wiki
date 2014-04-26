@@ -1,4 +1,4 @@
-BEEP sfxno channelno times
+**BEEP sfxno channelno times**
 
 Plays sound whose resource number is sfxno via channel channelno (1-16) as many times as "times" parameter shows.
 
