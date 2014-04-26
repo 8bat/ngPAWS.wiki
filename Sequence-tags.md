@@ -24,5 +24,5 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 
 Sequence tags can be nested, what means if for instance we want yellow background and red text we can do:
 
-{PAPER|yellow|{INK|red|hello}} that is nesting {INK|red|hello} into  {PAPER|yellow|_____}
+{PAPER|yellow|{INK|red|hello}} that is nesting {INK|red|hello} into  {PAPER|yellow|_____}.
 
