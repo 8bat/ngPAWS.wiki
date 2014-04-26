@@ -1,5 +1,8 @@
 System messages are predefined messages used by several of the internal ngPAWS routines (like the one for taking or droping objects, moving in different directions, etc.) You can change them so your adventure provides response more close to the context of your game.
 
+For notes about backwards compatibility with PAW and Superglus please see [Backwards compatibility](backwards compatibility).
+
+
 
 |Systme message #| Function|
 |----------|------------|
@@ -36,4 +39,3 @@ System messages are predefined messages used by several of the internal ngPAWS r
 |62| Like system message 6 but when the parser was unable to understand a single word.|
 |63-64|	 Used by [LISTNPC](LISTNPC) condact for listing NPCs.
 
-For nots about backwards compatibility with PAW and Superglus please see [Backwards compatibility](backwards compatibility)
