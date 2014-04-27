@@ -7,3 +7,4 @@
 * [RESET](RESET) (deprecated)
 * [TIME](TIME)
 * [HELP](HELP)
+* [COMMAND](COMMAND)
