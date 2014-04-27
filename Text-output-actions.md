@@ -7,6 +7,7 @@
 * [WRITELN](WRITELN)
 * [RNDWRITE](RNDWRITE)
 * [RNDWRITELN](RNDWRITELN)
+* [TITLE] (TITLE)
 
 ### Flag printing
 
