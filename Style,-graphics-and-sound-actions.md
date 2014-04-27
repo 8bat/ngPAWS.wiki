@@ -6,6 +6,10 @@
 * [TEXTPIC](TEXTPIC)
 * [MODE](MODE) (deprecated)
 
+### Video actions
+
+* [YOUTUBE](YOUTUBE) 
+
 ### Sound actions
 
 * [BEEP](BEEP)
