@@ -4,6 +4,6 @@
 * [DOALL](DOALL)
 * [EXTERN](EXTERN)
 * [PROCESS](PROCESS)
-* [RESET](RESET)
+* [RESET](RESET) (deprecated)
 * [TIME](TIME)
 * [HELP](HELP)
