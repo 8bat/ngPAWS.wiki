@@ -6,6 +6,11 @@ If times=0 then it plays the sound/music in an endless loop.
 
 Note: BEEP is a legacy condact whose logic has changed, please see below for original logic:
 
+See also:
+
+* [SILENCE](SILENCE)
+* [FADEOUT](FADEOUT)
+
 ***
 
 > BEEP duration pitch
