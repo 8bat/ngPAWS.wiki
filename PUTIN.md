@@ -12,3 +12,5 @@ is printed and actions [NEWTEXT](NEWTEXT) [DONE](DONE) are performed.
 
 Otherwise the position of Object objno. is changed to Location locno. Flag 1 is decremented and system message 44 
 ("The _ is in the"), a description of Object locno. and system message 51 (".") is printed.
+
+Note that PUTIN doesn't check if the object is present.
