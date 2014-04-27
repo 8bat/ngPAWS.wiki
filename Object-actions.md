@@ -22,3 +22,14 @@
 * [AUTOT](AUTOT)
 * [AUTOR](AUTOR)
 * [AUTOW](AUTOW)
+
+### Actions that affect flags and objects at the same time
+
+* [COPYFO](COPYFO)
+* [COPYOF](COPYOF)
+* [WEIGH](WEIGH)
+* [WHATO](WHATO)
+* [WHATOX](WHATOX)
+* [WHATOX2](WHATOX2)
+* [OBJAT](OBJAT)
+* [NPCAT](NPCAT)
