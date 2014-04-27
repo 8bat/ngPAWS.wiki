@@ -10,6 +10,7 @@ See also:
 
 * [SILENCE](SILENCE)
 * [FADEOUT](FADEOUT)
+* [FADEIN] (FADEIN)
 
 ***
 
