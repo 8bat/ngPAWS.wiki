@@ -1,6 +1,6 @@
 * [DEBUG](DEBUG) (deprecated)
 * [TRANSCRIPT](TRANSCRIPT)
-* [BELL](BELL)
+* [BELL](BELL) (deprecated)
 * [DOALL](DOALL)
 * [EXTERN](EXTERN)
 * [PROCESS](PROCESS)
