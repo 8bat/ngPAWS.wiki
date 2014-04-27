@@ -1,4 +1,4 @@
-PARSE
+**PARSE**
 
 This action was designed to deal with speech to NPCs.  Any string (i.e. a further phrase enclosed in 
 quotes [" "]) that was present in the players current phrase is converted into a LS - overwriting the 
