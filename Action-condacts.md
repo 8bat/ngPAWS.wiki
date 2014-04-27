@@ -4,7 +4,6 @@ Action condacts produce an action, that sometimes changes something internally a
 * [Style, graphics and sound options](Style, graphics and sound actions)
 * [Flags actions](Flags actions)
 * [Object actions](Object actions)
-* [Object attributes actions](Object attributes actions)
 * [Parser control actions](Parser control actions)
 * [Player related actions](Player related actions)
 * [Save and restore game actions](Save and restore game actions)
