@@ -1,3 +1,3 @@
 DIV flagno. value
 
-Flag flano. is divide by value.  If value is zero then it does nothing.
+Flag flano. is divided by value.  If value is zero then it does nothing.
