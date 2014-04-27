@@ -1,6 +1,6 @@
 **GET objno.**
 
-If Object objno. is worn or carried, system message 25 ("I already have the _.") is printed and actions [NEWTEXT](NEWTEXT)[DONE](DONE)are performed.
+If Object objno. is worn or carried, system message 25 ("I already have the _.") is printed and actions [NEWTEXT](NEWTEXT) [DONE](DONE)are performed.
 
 If Object objno. is not at the current location, system message 26 ("There isn't one of those here.") is printed and 
 actions [NEWTEXT](NEWTEXT) [DONE](DONE) are performed.
