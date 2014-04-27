@@ -13,6 +13,12 @@
 * [RANDOM](RANDOM)
 * [RANDOMX](RANDOMX)
 
+### Bitswise control of flags
+
+* [BSET](BSET)
+* [BCLEAR](BCLEAR)
+* [BNEG](BNEG)
+
 ### Actions that affect both flags and objects
 
 * [COPYFO](COPYFO)
