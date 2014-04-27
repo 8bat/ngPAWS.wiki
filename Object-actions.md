@@ -23,6 +23,12 @@
 * [AUTOR](AUTOR)
 * [AUTOW](AUTOW)
 
+### Object attributes
+
+* [OCLEAR](OCLEAR)
+* [OSET](OSET)
+* [ONEG](ONEG)
+
 ### Actions that affect both flags and objects
 
 * [COPYFO](COPYFO)
