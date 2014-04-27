@@ -21,3 +21,5 @@ addition any current [DOALL](DOALL) loop is cancelled.
 
 Otherwise the position of Object objno. is changed to carried, Flag 1 is incremented and system message  36 ("I now 
 have the _.") is printed.
+
+Note that TAKEOUT doesn't check if the object is present.
