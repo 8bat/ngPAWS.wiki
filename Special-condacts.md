@@ -1,12 +1,12 @@
 ### Process finalizers
 
-[DONE](DONE)
-[NOTDONE](NOTDONE)
-[OK](OK)
+* [DONE](DONE)
+* [NOTDONE](NOTDONE)
+* [OK](OK)
 
 ### Control
 
-[END](END)
-[QUIT](QUIT)
-[DESC](DESC)
-[RESTART](RESTART)
+* [END](END)
+* [QUIT](QUIT)
+* [DESC](DESC)
+* [RESTART](RESTART)
