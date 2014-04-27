@@ -10,7 +10,7 @@ Action condacts produce an action, that sometimes changes something internally a
 * [Pause actions](Pause actions)
 * [Connections actions](Connections actions)
 * [Other actions](Other actions)
-* Acciones de manejo de flags a nivel de bit
+
 
 
 
