@@ -13,7 +13,7 @@
 * [RANDOM](RANDOM)
 * [RANDOMX](RANDOMX)
 
-### Actions that affect flags and objects at the same time
+### Actions that affect both flags and objects
 
 * [COPYFO](COPYFO)
 * [COPYOF](COPYOF)
