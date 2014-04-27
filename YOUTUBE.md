@@ -1,0 +1,4 @@
+**YOUTUBE "id"**
+
+Will display a youtube.com video at the picture location. The id is the part in the URL after the v parameter, for instance for https://www.youtube.com/watch?v=3XviR7esUvo the id is "3XviR7esUvo".
+
