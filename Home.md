@@ -44,10 +44,10 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 * [The interrupt process](The interrupt process)
 * [Debugging with the javascript console](Debugging with the javascript console)
-* [Creating your own condacts](Creating your own condacts)
-* [Expanding ngPAWS libraries](Expanding ngPAWS libraries)
-* [Hooks](Hooks)
-* [Tweaking the screen layout] (Tweaking the screen layout)
+* [Creating your own condacts](Creating your own condacts) (javascript programming required)
+* [Expanding ngPAWS libraries](Expanding ngPAWS libraries) (javascript programming required)
+* [Hooks](Hooks) (javascript programming required)
+* [Tweaking the screen layout] (Tweaking the screen layout) (CSS understanding required)
 
 ### Freak user's information
 * [Porting Superglus or PAWS games](Backwards compatibility)
