@@ -148,7 +148,14 @@ If we would have defined our own "big" attr, probably this section would have be
 
 ### The processes (PRO)
 
-Processes are were responses happen, if you want to add a response to some player order you have to add it there. We will detail how in the next chapter.
+Processes are were responses happen, if you want to add a response to some player order you have to add it there. 
 
+There are some processes that have predefined functions:
+
+* Process 0: the response table
+* Process 1: unattended events that happen after describing a location
+* Process 2: unattended events that happen after response to player
+
+We will detail how in the next chapter. 
 
 [Go to next chapter: The response table](The response table)
