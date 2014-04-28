@@ -12,7 +12,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 * [Downloads](Downloads)
 
-### How to make your own game/story with ngPAWS
+### How to make your own game/story
 
 * Chapter 1: [Introduction](Introduction)
 * Chapter 2: [Installation] (Installation)
@@ -36,7 +36,6 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Sequence tags](Sequence tags)
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
-
 
 
 ### Advanced user's information
