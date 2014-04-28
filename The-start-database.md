@@ -13,3 +13,15 @@ We will use that start database to show how you should enter every detail needed
 * /CON      (this section defines the connections for locations)
 * /PRO x    (this sections, where x is a number between 0 and 255, are used to define the responses to player orders)
 
+You may also notice there is text before the /CTL section, cause that section is used for definitions. Please see the [txtpaws](txtpaws) section to understand that part.
+
+### The control section (CTL)
+
+This section is a legacy section from other authoring systems ngPAWS come from, but is no use anymore so it will be empty.
+
+### The vocabulary section
+
+This section includes words to be understood by the parser. It's a list of words, each one of them with a number and a type assigned. Numbers can go from 0 to 255, types can be verb, noun, adject, adverb, preposition and conjunction. If you want two words to mean the same, let them have the same type and number, for instance if you have a vehicle in your adventure (a car) you can add the noun "car" and the noun "vehicle" both with the same type (noun) and same number (178 for instace, like this)
+
+* CAR      178 noun
+* VEHICLE 1878 noun
