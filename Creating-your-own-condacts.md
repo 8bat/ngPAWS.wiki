@@ -60,3 +60,29 @@ Important notes:
 
 ### Useful functions
 
+|function|used for|
+|----|----|
+|getFlag(flagno)| gets value of a flag|
+|setFlag(flagno, value)| sets valur of a flag|
+|loc_here()|gets current player location|
+|setConnection(locno1, dirno, locno2)| sets connection from locno1 to locno2 via direction dirno|
+|getConnection(locno, dirno)|gets connection from locno in direction dirno|
+|writeText(text)|writes text|
+|writelnText(text)|writes text, then carriage return|
+|writeObject(objno)|writes object description|
+|writeLocation(locno)|writes location description|
+|clearScreen()|clears the screen|
+|getResourceById(resource_type, id)| gets the filename of a resource by number, or false if not found|
+|objectIsNPC(objo)|returns true if objects is NPC|
+|objectIsLight(objo)|returns true if objects has light|
+|objectIsWearable(objo)|returns true if objects is wearable|
+|objectIsContainer(objo)|returns true if objects is container|
+|getObjectLowAttributes(objno)|gets first 32 attributes of object objno|
+|getObjectHighAttributes(objno)|gets last 32 attributes of object objno|
+|setObjectLowAttributes(objno, attrs)|sets first 32 attributes of object objno|
+|setObjectHighAttributes(objno, attrs)|sets last32 attributes of object objno|
+|getObjectLocation(objno)|gets object location|
+|setObjectLocation(objno, locno)|moves object to location|
+|getObjectWeight(objno)|gets weight of an object|
+
+There are many more, look at runtime.js for more info. Also, remember you can call any other condact that may be of use (CNDat, CNDcarried, etc.)
