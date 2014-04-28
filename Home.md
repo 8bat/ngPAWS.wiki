@@ -45,6 +45,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Creating your own condacts](Creating your own condacts)
 * [Expanding ngPAWS libraries](Expanding ngPAWS libraries)
 * [Hooks](Hooks)
+* [Tweaking the screen layout] (Tweaking the screen layout)
 
 ### Freak user's information
 * [Porting Superglus or PAWS games](Backwards compatibility)
@@ -60,5 +61,4 @@ I would like to thank...
 * Jay Salvat, for the Buzz javascript sound library
 * The jQuery Foundation, for creating jQuery
 * dddddd, cause he suggested the name of this tool
-
 
