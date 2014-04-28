@@ -25,6 +25,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Condacts](Condacts)
 * [System flags](System flags)
 * [System messages](System messages)
+* [ngPAWS database syntax](ngPAWS database syntax)
 * [Sequence tags](Sequence tags)
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
