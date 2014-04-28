@@ -10,6 +10,9 @@ Just below that point, you can add your responses.
 
 But how? Ok, look at this code:
 
-``
-TEST
-``
+```
+BREAK GLASS
+ AT lGreenHouse
+ WRITELN "You hit the glass and it breaks into pieces."
+ DONE
+```
