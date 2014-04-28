@@ -57,3 +57,7 @@ THROW BANANA
 
 So we have process 1, that is run after location description, we have process 2, that is run after every turn, and we have process 0 (response table, run after player's input). Also, we can create our own processes.
 
+
+To clarify how everything happens in ngPAWS, have a look at next chapter.
+
+[Go to next Chapter: The main loop] (The main loop)
