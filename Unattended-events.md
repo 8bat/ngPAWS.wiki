@@ -23,3 +23,37 @@ For the time being we won't go into checking if that happend or not, but this is
 
 In the /PRO 1 section:
 
+```
+_ _ 
+ AT lGreenHouse
+ WRITE "You can see a broken glass laying on the floor."
+```
+
+Then every time the greenhouse description is printed, that text is printed just after. That happens cause process 1 is run just after describing every location, and is very handy to add text to location description texts.
+
+### User processes
+
+Apart of process 1 and 2, the author can create new process, just adding new sections to the database file (/PRO 3, /PRO 4, etc.). Usually these process are used to organize your responses better, by putting all the responses for a given topic together. You can use condact [PROCESS](PROCESS), so you just can "call" one process from another. For instance you can put in the reponse table this:
+
+
+```
+_ BANANA
+ PROCESS 3
+```
+
+And then add some entries in process 3 regarding the banana:
+
+```
+EAT BANANA
+ WRITE "Great taste!"
+ DONE
+
+THROW BANANA
+ WRITE "That could be dangerous."
+ DOE
+```
+
+### Summary
+
+So we have process 1, that is run after location description, we have process 2, that is run after every turn, and we have process 0 (response table, run after player's input). Also, we can create our own processes.
+
