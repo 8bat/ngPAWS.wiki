@@ -14,7 +14,7 @@ To create your own game/story you will have to install ngPAWS in your computer f
 
 4. In the new folder where you created the new game, double click on "compile.bat". The game has now been compiled and you should be able to double click the index.html file to see how it works.
 
-[The adventure database] (Go to next chapter: The adventure database)
+[Go to next chapter: The adventure database] (The adventure database)
 
 ### Linux (x86)
 
@@ -30,15 +30,15 @@ To create your own game/story you will have to install ngPAWS in your computer f
 
 4. In the new folder where you created the new game, type ./compile.sh . The game has now been compiled and you should be able to start index.html in the same folder with your browser.
 
-[The adventure database] (Go to next chapter: The adventure database)
+[Go to next chapter: The adventure database] (The adventure database)
 
 ### Linux (arm)
 
 There are no binaries generated for Linux arm, though I should be able to do it if there is demand (compiling on a Raspberry Pi).
 
-[The adventure database] (Go to next chapter: The adventure database)
+[Go to next chapter: The adventure database] (The adventure database)
 ### Mac
 
 There are no binaries generated for Mac, and I don't own any Mac so I won't be able to do it. Anybody who knows how to compile C/C++ can get the sources and do it though.
 
-[The adventure database] (Go to next chapter: The adventure database)
+[Go to next chapter: The adventure database] (The adventure database)
