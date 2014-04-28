@@ -1,6 +1,6 @@
 Ehmmm... well... no questions yet for ngPAWS, so please see below the questions made for Superglús, that must be more or less the same:
 
-### How to add a location graphic
+### How to add a location graphic?
 
 At the beginning of you game database write the following to assign picForest.jpg to location 7:
 
