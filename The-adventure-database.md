@@ -12,4 +12,4 @@ To create your own world you will have to define several details about it:
 
 * Responses: finally, you will have to add responses for all the orders the player may be typing. As in many cases the response will depend on current situation (is not the same response for THROW KNIFE if you have the knife or not) there are a series of what we call [condacts](condacts) that will help you check that and give a different response in each case.
 
-
+[Go to next chapter: The start database](The start database)
