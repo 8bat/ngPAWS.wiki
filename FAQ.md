@@ -6,7 +6,7 @@ At the beginning of you game database write the following to assign picForest.jp
 
 `##define pic picForest.jpg 7`
 
-### How many locations, flags, connections, objects... are supported by ngPAWS
+### How many locations, flags, connections, objects... are supported by ngPAWS?
 
 For compatibility reasons ngPAWS does as PAWS, but in case you need more of any of these just ask, it's quite easy to change these limits:
 
