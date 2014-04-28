@@ -53,7 +53,7 @@ before, you had to create a user message  "message 50 = You open the door" and t
 
 Message numbers don't need to be consecutive.
 
-### The objects section (OTX)
+### The objects texts section (OTX)
 
 Similar to messages sections, but referred to the objects, this section contains the way the objects will be listed when appearing in a location, inventory, or as part of a system message. In this case the numbers must be consecutive (there should be no gaps among objects).
 
@@ -76,5 +76,38 @@ WEST 1
 /7
 S 1
 ```
+### The objects section (OBJ)
 
+To define an object in ngPAWS, you will need to provide the following information:
 
+* The location where the object is at the beginning (if any).
+* The weight of that object.
+* The noun (and adjective if needed) to identify that object in the vocabulary.
+* The object attributes
+
+An object may located at some location (the river bank, the yellow room, the hall), may be carried, may be worn, or may just be unreachable when the game starts. ngPAWS has a three special locations that can be used to define the three last options:
+
+| Special location | Loc # | shortcut |
+|----|----|----|
+| Carried |  254 | CARRIED|
+| Worn    |  253 | WORN   |
+| Nowhere |  252 | NON_CREATED|
+
+When you define where an object is when game/story starts you may use its location number (or identifier, see [txtpaws](txtpaws)) or use any of those three special locations (you can use the number, or the shortcut, both are understood by ngPAWS)
+
+An object may be light like a feather, or heavy like an iron chest, and is up to you to decide how much each object weights. ngPAWS does not define a unit to be used when defining weight, is also your decision. You may use pounds, or kilograms, or grams.. whatever you prefer, just keep the same unit for every object. You need to know though, that by default the player can carry up to 10 units of weight, so either you take that into consideration, or you change that limit (you will know how later).
+
+An object may be referred by just a name  "LATERN" for the object "a lantern" or by name plus adjective "WHITE BOX". Usually you don't bother to use the adjective except that is needed (you have a red box and a white box).
+
+Finally, objects may have attributes. An attribute is a feature an object may have or not, so an object is big or nor, is black or not, is flexible or not, but can't be 50% flexible or 20% big. ngPAWS includes some standard attributes to be used, meaning that those attributes are controlled by the system messages and the start database, in order to provide default responses to player's actions on these objects. The standard object attributes are:
+
+* Light (object produces light)
+* Wearable (object is wearable)
+* Container (object can contain other objects)
+* NPC (object is actually an NPC)
+
+You can set these attributes when defining the objects, and then the start database and the ngPAWS engine use them, or you can use them yourself in your responses, for example checking if an object produces light when player says "ENLIGHTEN CAVE WITH XXXXXXX".
+
+Also, ngPAWS allow you to define your own attributes. In this case you will decide what they will be used for. For instance you may want the player to go through a small crack in a cave, but then he/she cannot carry big objects through it. If you create a new attribute "big" for the objects, you will be able to check later if the user is carrying some big object and so he/she cannot go through the crack without dropping them first.
+
+There are 64 different attributes avaliable, though the standard ones use the first 4 attributes, so you have 60 left for your own purposes.
