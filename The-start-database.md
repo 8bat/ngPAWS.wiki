@@ -145,3 +145,10 @@ If we would have defined our own "big" attr, probably this section would have be
 ```
 
 **Important:** in order for any word to be used in this section, you have to add them to the vocabulary section before.
+
+### The processes (PRO)
+
+Processes are were responses happen, if you want to add a response to some player order you have to add it there. We will detail how in the next chapter.
+
+
+[Go to next chapter: The response table](The response table)
