@@ -144,7 +144,10 @@ If we would have defined our own "big" attr, probably this section would have be
 /4    12             3        SWORD      _           ATTR aBig
 ```
 
-**Important:** in order for any word to be used in this section, you have to add them to the vocabulary section before.
+**Important:** 
+
+* In order for any word to be used in this section, you have to add them to the vocabulary section before.
+* The space within a container object is actually a location, and it's always the location whose number is the same than the object number. So in this sample locations 1, 2 and 3 will be the locations where the items you put in backpack, white box and red box are actually placed. To avoid problems, you must always leave those locations free (don't use them). As location numbers must be consecutive, just put some text as description that reminds it to you later ("inside the backpack"), and make sure those locations are isolated (no connections lead there),except if you want the player to be able to enter the backpack for any reasons (for instance after eating a cake that says "eat me!").
 
 ### The processes (PRO)
 
