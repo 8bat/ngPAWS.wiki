@@ -12,9 +12,9 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 * [Downloads](Downloads)
 
-### How to make your own game/story
+### Introduction guide
 
-* Chapter 1: [Introduction](Introduction)
+* Chapter 1: [What is ngPAWS](Introduction)
 * Chapter 2: [Installation] (Installation)
 * Chapter 3: [The adventure database] (The adventure database)
 * Chapter 4: [The start database] (The start database)
