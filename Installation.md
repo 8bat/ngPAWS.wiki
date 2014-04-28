@@ -1,4 +1,4 @@
-To create your own game/story you will have to install ngPAWS in your computer first. Please follow these instructions in order to do so:
+To create your own game/story you will have to install ngPAWS in your computer first. Please follow these instructions carefully in order to do so:
 
 ### Windows
 
