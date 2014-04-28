@@ -11,7 +11,7 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 ### How to make your own game/story with ngPAWS
 
 * [Introduction](Introduction)
-* [First steps] (First steps)
+* [Installation] (Installation)
 * [The adventure database] (The adventure database)
 * [The main loop] (The main loop)
 * [The screen layout] (The screen layout)
