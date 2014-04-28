@@ -4,15 +4,17 @@ The start database contains all those default response, tons of vocabulary words
 
 We will use that start database to show how you should enter every detail needed for your game. First of all, if you open code.txp file with any text editor (we recommend using notepad++ in Windows as a free high quality editor, and not using Windows notepad) you will see it is separated in some sections, all of them formed by a slash character followed by three letters.
 
-* /CTL      (this section is deprecated, is no use)
-* /VOC      (this section includes the vocabulary)
-* /STX      (this section includes system messages, default texts used by most common actions)
-* /MTX      (this section includes user messages, a legacy feature that will not be used often)
-* /OTX      (this section includes the text that describes an object as for "a lantern")
-* /LTX      (this section includes the location descriptions)
-* /CON      (this section defines the connections for locations)
-* /OBJ      (this section defines the objects details: weight, initial location, attributes, words, etc.)
-* /PRO x    (this sections, where x is a number between 0 and 255, are used to define the responses to player orders)
+```
+/CTL      (this section is deprecated, is no use)
+/VOC      (this section includes the vocabulary)
+/STX      (this section includes system messages, default texts used by most common actions)
+/MTX      (this section includes user messages, a legacy feature that will not be used often)
+/OTX      (this section includes the text that describes an object as for "a lantern")
+/LTX      (this section includes the location descriptions)
+/CON      (this section defines the connections for locations)
+/OBJ      (this section defines the objects details: weight, initial location, attributes, words, etc.)
+/PRO x    (this sections, where x is a number between 0 and 255, are used to define the responses to player orders)
+```
 
 You may also notice there is text before the /CTL section, cause that section is used for definitions. Please see the [txtpaws](txtpaws) section to understand that part.
 
@@ -24,8 +26,10 @@ This section is a legacy section from other authoring systems ngPAWS come from, 
 
 This section includes words to be understood by the parser. It's a list of words, each one of them with a number and a type assigned. Numbers can go from 0 to 255, types can be verb, noun, adject, adverb, preposition and conjunction. If you want two words to mean the same, let them have the same type and number, for instance if you have a vehicle in your adventure (a car) you can add the noun "car" and the noun "vehicle" both with the same type (noun) and same number (178 for instace, like this)
 
-* CAR      178 noun
-* VEHICLE  178 noun
+```
+CAR      178 noun
+VEHICLE  178 noun
+```
 
 Some notes about vocabulary:
 * Words with same number but different type are not considered synomyms.
