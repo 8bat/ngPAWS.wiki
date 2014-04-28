@@ -61,7 +61,7 @@ Similar to messages sections, but referred to the locations, this section contai
 
 This section details the connections existing when the game starts. Basically there will be a list of locations similar to the one in the LTX section, but for every location instead of the description you will find a list of directions and destination locations:
 
-```ruby
+```
 /1
 NORTH 7
 EAST 2
