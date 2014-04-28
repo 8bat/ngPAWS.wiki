@@ -9,7 +9,7 @@ This is the way ngPAWS works, see below for a diagram where you can see it more 
 7. If there is not a match for connections table either, then the "I can't do that" message is printed, process 2 is executed (process 2 runs no matter what player types) and back to point 3.
 
 
-![ngPAWS main loop](http://www.ngpaws.com/wikires/ngpawsloop.png)
+![ngPAWS main loop](http://www.ngpaws.com/wikires/ngpawsloop.png?1)
 
 
 [Go to next chapter: The screen layout] (The screen layout)
