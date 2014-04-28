@@ -8,18 +8,23 @@ April 28th 2014
 
 Welcome to the ngPAWS wiki. In the following pages you will find all the information needed to get your own adventure game working. Happy adventure!
 
+### Get ngPAWS
+
+* [Downloads](Downloads)
+
 ### How to make your own game/story with ngPAWS
 
-* [Introduction](Introduction)
-* [Installation] (Installation)
-* [The adventure database] (The adventure database)
-* [The start database] (The start database)
-* [Responses] (The response table)
-* [Unattended events] (Unattended events)
-* [The main loop] (The main loop)
-* [The screen layout] (The screen layout)
+* Chapter 1: [Introduction](Introduction)
+* Chapter 2: [Installation] (Installation)
+* Chapter 3: [The adventure database] (The adventure database)
+* Chapter 4: [The start database] (The start database)
+* Chapter 5: [Responses] (The response table)
+* Chapter 6: [Unattended events] (Unattended events)
+* Chapter 7: [The main loop] (The main loop)
+* Chapter 8: [The screen layout] (The screen layout)
+
 * [Game/story development tutorials] (Tutorials)
-* [Downloads](Downloads)
+
 
 
 ### Quick reference
