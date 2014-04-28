@@ -111,3 +111,37 @@ You can set these attributes when defining the objects, and then the start datab
 Also, ngPAWS allow you to define your own attributes. In this case you will decide what they will be used for. For instance you may want the player to go through a small crack in a cave, but then he/she cannot carry big objects through it. If you create a new attribute "big" for the objects, you will be able to check later if the user is carrying some big object and so he/she cannot go through the crack without dropping them first.
 
 There are 64 different attributes avaliable, though the standard ones use the first 4 attributes, so you have 60 left for your own purposes.
+
+So, these would be an usual object definition section:
+
+```
+/0    CARRIED        1        TORCH      _           ATTR aLight
+/1    WORN           1        BACKPACK   _           ATTR aWear aContainer
+/2    7              1        BOX        WHITE       ATTR aContainer
+/3    252            1        BOX        RED         ATTR aContainer
+/4    12             3        SWORD      _           ATTR
+```
+
+What do we have here?
+
+In first row you see definition for object 0, tha may be referred by the noun "torch" (adjetive not needed thus the underscore char), weigths 1 unit, is carried by the player when the game starts, and produces light.
+
+Second row is for object #1, that can be referred by "BACPACK" in the vocabuary, it's worn on game start and is a container, but also wearable. It weights 1 unit too.
+
+Then another object, can be referred by the words "WHITE BOX", weights one unit and it located at location #7- It's a container.
+
+Object #3 is another box, this time adjective used is "RED", in general is similar to the previous box except that when game starts, it's nowhere (252, NON_CREATED).
+
+Finally object #4 can be referred by name "SWORD", weights 3 units and it's at location 12 at start. It doesn't have any special attributes.
+
+If we would have defined our own "big" attr, probably this section would have been like this (assuming boxes are small):
+
+```
+/0    CARRIED        1        TORCH      _           ATTR aLight
+/1    WORN           1        BACKPACK   _           ATTR aWear aContainer aBig
+/2    7              1        BOX        WHITE       ATTR aContainer
+/3    252            1        BOX        RED         ATTR aContainer
+/4    12             3        SWORD      _           ATTR aBig
+```
+
+**Important:** in order for any word to be used in this section, you have to add them to the vocabulary section before.
