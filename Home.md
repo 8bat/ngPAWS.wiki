@@ -14,6 +14,8 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * [Installation] (Installation)
 * [The adventure database] (The adventure database)
 * [The start database] (The start database)
+* [Responses] (The response table)
+* [Unattended events] (Unattended events)
 * [The main loop] (The main loop)
 * [The screen layout] (The screen layout)
 * [Game/story development tutorials] (Tutorials)
