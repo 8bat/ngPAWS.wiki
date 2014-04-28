@@ -6,4 +6,4 @@ To begin with, we will explain you how to install ngPAWS, we will continue detai
 
 Happy adventure!
 
-[Installation] (Go to next chapter: Installation)
+[Go to next chapter: Installation] (Installation)
