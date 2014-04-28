@@ -23,8 +23,10 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 * Chapter 7: [The main loop] (The main loop)
 * Chapter 8: [The screen layout] (The screen layout)
 
-* [Game/story development tutorials] (Tutorials)
+### Tutorials
 
+* [Basic tutorial] (Basic tutorial)
+* ["The tower" tutorial] (Tower tutorial)
 
 
 ### Quick reference
