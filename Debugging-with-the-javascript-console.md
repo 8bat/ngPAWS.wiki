@@ -24,10 +24,14 @@ Interesting links for learning how to use console:
 
 To perform the most usual check while debuggin an adventure (check value of flag), just write this in the console:
 
-```flag[34]```
+```
+flags[34]
+```
 
 To change value of a flag, just do:
 
-```flag[34]=7```
+```
+flags[34]=7
+```
 
 Please notice that the console doesn't know about [txtpaws] (txtpaws) identifiers so you will always need to use the numeric value in the console.
