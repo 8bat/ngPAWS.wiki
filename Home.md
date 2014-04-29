@@ -14,6 +14,8 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 ### Introduction guide
 
+This guide will teach you the basics of ngPAWS, it's recommended to read it before checking the tutorials. Please notice you don't need to learn nor understand everything in the guide at first sight, just have a look at it so when you read the tutorials everything looks clearer.
+
 * Chapter 1: [What is ngPAWS](Introduction)
 * Chapter 2: [Installation] (Installation)
 * Chapter 3: [The adventure database] (The adventure database)
@@ -25,16 +27,19 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 ### Tutorials
 
+We have two tutorials for ngPAWS: the basic tutorial is based in the original PAWS tutorial, while the tutorial named "The tower" is based in a tutorial made in the 90s for NMP authoring system, that was also used for Superglús later.
+
 * [Basic tutorial] (Basic tutorial)
 * ["The tower" tutorial] (Tower tutorial)
 
 
 ### Quick reference
 
-* [Condacts](Condacts)
+Now that you know eveything about ngPAWS, you only need some reference tables to remind you how to do some thing without having to look at it in tutorials, here they are:
+
 * [System flags](System flags)
 * [System messages](System messages)
-* [ngPAWS database syntax](ngPAWS database syntax)
+* [Condacts](Condacts)
 * [Sequence tags](Sequence tags)
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
