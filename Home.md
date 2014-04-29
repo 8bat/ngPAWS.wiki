@@ -56,11 +56,11 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 I would like to thank...
 
-* Yokiyoki, for creating Paguaglus, helping with Superglus, and in the end be grandfhater of ngPAWS.
-* Baltasarq, por creating txtpaws, without it ngPAWS would be difficult to use.
-* Graeme Yeandle y Tim Gilberts, por creating PAWS. 
+* Yokiyoki, for creating Paguaglus, helping with Superglus, and in the end be in the origins of ngPAWS.
+* Baltasarq, por creating txtpaws preprocessor, without it ngPAWS would be really difficult to use.
+* Graeme Yeandle and Tim Gilberts, por creating PAWS. 
 * Radin, for expanding... well creating... the spanish start database.
 * Jay Salvat, for the Buzz javascript sound library
 * The jQuery Foundation, for creating jQuery
-* dddddd, cause he suggested the name of this tool
+* dddddd, cause he suggested the name of this tool (and to others that also suggested names that were not chosen).
 
