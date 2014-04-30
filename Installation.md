@@ -30,6 +30,12 @@ To create your own game/story you will have to install ngPAWS in your computer f
 
 4. In the new folder where you created the new game, type ./compile.sh . The game has now been compiled and you should be able to start index.html in the same folder with your browser.
 
+If you don't like the idea of having binaries in some folder together with the jsl folder, you can use the NGPAWS_LIBPATH environment var to define the folder where the JSL folder is. So if the jsl folder is at ~/ngpaws then you can do this:
+
+`NGPAWS_LIBPATH=~/ngpaws`
+
+and then move the txtpaws and ngpc binaries to the folder you prefer (~/bin or whatever).
+
 [Go to next chapter: The adventure database] (The adventure database)
 
 ### Linux (arm)
