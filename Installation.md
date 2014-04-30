@@ -34,7 +34,7 @@ If you don't like the idea of having binaries in some folder together with the j
 
 `NGPAWS_LIBPATH=~/ngpaws`
 
-and then move the txtpaws and ngpc binaries to the folder you prefer (~/bin or whatever).
+and then move the txtpaws and ngpc binaries to the folder you prefer (~/bin or whatever). Probably you wold like to add the order setting the environment variable to your .bashrc file or similar.
 
 [Go to next chapter: The adventure database] (The adventure database)
 
