@@ -41,40 +41,17 @@ For our example we have chosen 7 locations as follows:-
 |7 |lByTree|By the Tree.|
 |8 |lUpTree| Up the Tree!|
 
-Now we can start to write the textual description of each location. Try not to make them a dry and uninteresting monologue on the state of the nation. Short and snappy is just as effective in creating an atmosphere if a little imagination is brought to bear. Remember to stick to one form of address ('I' or 'You' usually) or the player will suffer a serious identity crisis. Note that if you use 'You' as a form of address you will need to change the system messages - see the technical guide for details.
+Now we can start to write the textual description of each location. Try not to make them a dry and uninteresting monologue on the state of the nation. Short and snappy is just as effective in creating an atmosphere if a little imagination is brought to bear. Remember to stick to one form of address ('I' or 'You' usually) or the player will suffer a serious identity crisis. Note that if you use 'You' as a form of address you will need to change [the system messages](system messages) - see the introduction guide for details.
 
-Start Typing
+### Start Typing
 
-We are going to call this adventure TUTORIAL so we need to create a source file called TUTORIAL.SCE. As a starting point make a copy of START.SCE called TUTORIAL.SCE. Now edit TUTORIAL.SCE, using your preferred editor.
-The source file consists of a number of sections that describe the adventure. Let's take a quick look at the source file to see what's there. The first line is a comment, which tells us that this is a START source file and the date it was last altered. Any line that starts with a semi-colon is a comment. Comments are totally ignored by the compiler and thus take up no room in the database file when it is produced. Copious comments will help you remember what is going on in your game.
+As a starting point,  make a copy of new_game_pack folder from your ngpaws package, and name it "tutorial". Now start editing code.txp file with your preferred editor.
 
-The CONTROL section begins with a line that starts with '/CTL' and gives some control information for the compiler.
-
-The VOCABULARY section begins with a line that starts with '/VOC' and defines all the words which PAW will 'understand' e.g. QUIT.
-
-The SYSTEM MESSAGES section begins with a line that starts with '/STX' and defines the messages that the system can issue e.g. "What next?"
-
-The MESSAGE TEXTS section begins with a line that starts with '/MTX' and defines the messages actually needed by the adventure e.g. "It's a cheese sandwich!"
-
-The OBJECT TEXTS section begins with a line that starts with '/OTX' and defines the descriptions of all the objects in the adventure e.g. A rotten egg".
-
-The LOCATION TEXTS section begins with a line that starts with '/LTX' and defines the descriptions to be used for every location in the adventure e.g. "You are in a prison cell. There is no way out."
-
-The CONNECTIONS section begins with a line that starts with '/CON' and defines the connections between every location in the adventure.
-
-The OBJECT DEFINITION section begins with a line that starts with '/OBJ' and defines every object in the adventure e.g. Object 0 starts the adventure being carried and has a weight of 1 unit, it is not a container and cannot be worn etc.
-
-The PROCESS TABLE section begins with a line that starts with '/PRO 0' and provides the main game control. e.g. when the player types in LOOK, action DESC is done to describe the current location.
-
-Getting back to our tutorial, firstly change the comment in line 1 to read:-
-
-;TUTORIAL source file DD/MM/YY
-where DD/MM/YY should be replaced with the current Day, Month and Year. It is a good idea to keep track of file versions like this, so you can always tell if you are working on the latest version.
-Now we are going to concentrate on the locations. Find the line which starts with /LTX and you will see that a description for location 0 already exists. The connections section, a few lines lower, also has an entry for location 0 but this is a null entry.
+Now we are going to concentrate on the locations. Find the line which starts with /LTX and you will see that a description for location 0 already exists. The connections section, a few lines lower, also has an entry for location 0 but this is a null entry (please notice lines starting by semicolon are considered comments so they are ignored)
 
 Change the location and connections sections so that they read as follows: -
-
-/LTX ;Location Texts
+```
+/LTX 
 /0   ;Intro
 The Ticket
  
@@ -110,7 +87,12 @@ The path curves South and East here beside a large tree.
 I am sitting on a branch in a broad leafed tree,
 the park is spread out before me, and to the West I can
 see the bus stop through the gate in the railings.
-; -   -   -   -   -   -   -   -   -   -   -   -   -   -   -
+
+```
+
+Now replace the /CON section contents with:
+```
+
 /CON  ;Connections
 /0           ;Start of game
     N    2
@@ -142,89 +124,68 @@ see the bus stop through the gate in the railings.
     S    6
 /8           ;Up the tree
     D    7
-; -   -   -   -   -   -   -   -   -   -   -   -   -   -
+```
+
+
 Points to note (lots of them):-
-The Interpreter will format the text when the game is played to ensure that the text fits the screen width correctly without breaking words over lines.
-Do not worry about location 1 for now.
-The texts should not include any control codes. Any character with a value less than decimal 32 is considered a control code including TABS.
-Ensure that there are no spaces on the end of any of the lines. The description of location 0 includes 4 null text lines. These lines must not include any spaces.
-The compiler joins consecutive non-null text lines with a space.
-The compiler converts null text lines into carriage returns.
-For an 40 column screen the introduction would therefore be printed as:-
-The Ticket
 
-While standing on the bus stop my bus
-ticket has been blown away, can you help
-me to find it?
+* The Interpreter will format the text when the game is played to ensure that the text fits the screen width correctly without breaking words over lines.
+* Do not worry about location 1 for now.
+* The compiler converts null text lines into carriage returns.
+* The connections entry for location 5 (for example) states that if the player is at location 5 he can type in 'S' (or SOUTH) to get to location 4 or 'SW' to get to location 7.
+* The words after the semi-colons are comments.
+* Each direction in the connections section e.g. 'SW' must be defined as a movement word in the vocabulary.
+* For every location text in the location section there must be a corresponding entry in the connections section.
+* We have included a way of getting from location 0 (the introduction) to location 2. There is a better way but this will do for now.
+* Check these entries thoroughly against diagram 1 until you are sure they are correct then save code.txp, and run the "compile.bat" or "compile.sh" file to compile your game. 
 
-The connections entry for location 5 (for example) states that if the player is at location 5 he can type in 'S' (or SOUTH) to get to location 4 or 'SW' to get to location 7.
-The words after the semi-colons are comments.
-Each direction in the connections section e.g. 'SW' must be defined as a movement word in the vocabulary.
-For every location text in the location section there must be a corresponding entry in the connections section.
-We have included a way of getting from location 0 (the introduction) to location 2. There is a better way but this will do for now.
-Check these entries thoroughly against diagram 1 until you are sure they are correct then save TUTORIAL.SCE, and exit back to DOS so that we can try the compiler. Assuming that PAWCOMP.EXE and TUTORIAL.SCE are in the same directory and that it is your current directory you need to type:
+If you don't receive any error message then compilation would end ok. 
 
-PAWCOMP TUTORIAL
-to compile the adventure as it stands at the moment. We have not included any deliberate errors so you should eventually get a message saying "Compilation ends OK" and a file called TUTORIAL.PDB. If you get any errors or warnings you will have to correct them and recompile the source file. Note that you can redirect the compilation listing to a file if you prefer by specifying PAWCOMP TUTORIAL >TUTORIAL.PRN which will create TUTORIAL.PRN. Another option is to pipe the output through MORE to stop it scrolling so quickly, using the command PAWCOMP TUTORIAL|MORE. If you get really stuck with errors in the source file then the file TICKET.SCE may help you but note that this file contains the whole tutorial adventure.
-Note. An extremely common mistake, which can cause apparently unfathomable problems, is inserting a blank line! Particularly a blank line between the end of one section of the source file and the header of the next. i.e. above the /VOC, /PRO etc., lines. Or a blank line anywhere in the /CTL section which PAW will get very upset about!
+If you get any errors or warnings you will have to correct them and recompile the source file. 
 
-Playing the Game
+### Playing the Game
 
-Now we can have our first use of the Interpreter. You need to enter:-
-PAWINT TUTORIAL
+Now we can have try out our game, just click on index.hml file and the game will open in browser.
+
 The screen should be cleared and at the top it should say something like:-
 
+```
 The Ticket
 
-While standing on the bus stop my bus
-ticket has been blown away, can you help
-me to find it?
+While standing on the bus stop my bus ticket has been blown away, can you help me to find it?
 
-What now?
->
-The input line is used to enter commands for PAW to interpret into things to do - according to the information you have entered when writing your game. So far we have only told it where to take us when certain directions are entered. So try starting the game properly by typing NORTH or N.
-The screen will clear and the description for location 2 will appear - if it doesn't you probably have the entry in the connections section wrong. Don't worry, you can leave the Interpreter by typing QUIT (which is a command PAW knows to start with) and replying Y; you do want to quit and N; you don't want to try again; then you can correct the entry, recompile and try again.
+
+```
+
+The input line is used to enter commands for ngPAWS to interpret into things to do - according to the information you have entered when writing your game. So far we have only told it where to take us when certain directions are entered. So try starting the game properly by typing NORTH or N.
+
+The screen will clear and the description for location 2 will appear - if it doesn't you probably have the entry in the connections section wrong. At any time, if you want to leave the game, just close your browser.
 
 You can now try moving between your locations, testing the possible moves (make a note of any that are wrong so that you can correct them).
 
-You might also like to try some of the other commands which PAW knows, e.g. R or REDESCRIBE will display the location description again - which is useful if a lot of text has been output and the description lost. I or INVENTORY will list the 'objects' you are carrying, you will be carrying one object to start with but will be able to do nothing with it.
+You might also like to try some of the other default commands/orders which ngPAW knows, e.g. L or LOOK will display the location description again - which is useful if a lot of text has been output and the description lost. I or INVENTORY will list the 'objects' you are carrying, you will be carrying one object to start with but will be able to do nothing with it.
 
-You are probably dying to see the parser in action by now (why not?) so if you work your way back to the bus stop and enter the following line you will get a flying visit round the game!
+When you have had enough close the browser to leave the game.
 
-GO WEST THEN NORTH THEN SW THEN UP AND DOWN THEN SOUTH AND EAST THEN NORTH THEN EAST. INVENTORY
-
-By the way W.N.SW.U.D.S.E.N.E.I will have the same effect but doesn't look half as impressive... 
-
-When you have had enough enter QUIT to leave the Interpreter.
-
-We need a quick mention of the diagnostics program now. If instead of running PAWINT TUTORIAL you run PAWINTD TUTORIAL you will be using a modified version of the Interpreter which includes diagnostics. In this program if you press ENTER without typing anything in first, the Interpreter will be switched into diagnostics mode and you will see a line something like:- 
-
-Flag 38=2 ?
-
-which shows you the value of flag 38. There are two things to be learnt here. Firstly, pressing ENTER again (without typing anything in first) will switch the Interpreter out of diagnostics mode. Secondly, that flag 38 always contains the value of the current location, i.e. 2 in the example above.
-
-Right back to the boring bit, QUIT from the game so that we can deal with the next chapter in this saga.
-
-Objects
+### Objects
 
 Objects are anything which the player can manipulate within the game, for example, An apple which they could eat, a key which they could use to unlock a door, or a rucksack to contain the key and the apple!
 In our simple game we will have the following objects (not all of which have a function in the final game).
 
-Object 0 A lit torch.
+Object 0 A torch.
 Object 1 A bag.
 Object 2 A sandwich.
 Object 3 An apple.
 Object 4 A ticket.
 Object 5 A lead.
 Object 6 An anorak.
-Object 7 An unlit torch.
-Note that the torch is in fact two separate objects which we could swap over if the player turned it on or off.
 
-Start editing TUTORIAL.SCE again and find the line that starts with /OTX. You will see that a description for object 0 already exists. Change the object text section so that it reads as follows:-
+Start editing code.txp again and find the line that starts with /OTX. You will see that a description for object 0 already exists. Change the object text section so that it reads as follows:-
 
+```
 /OTX  ;Object Texts
 /0
-A lit torch.
+A torch.
 /1
 A bag.
 /2
@@ -237,82 +198,98 @@ A ticket.
 A lead.
 /6
 An anorak.
-/7
-An unlit torch.
-; -   -   -   -   -   -   -   -   -   -   -   -   -   -
+```
+`
 Point to note:-
-Ensure that there are no spaces on the end of any of the lines.
+
+* Ensure that there are no spaces on the end of any of the lines.
+
 Now find the line that starts with /OBJ i.e. the Object definition section and change it to read as follows:
+
+```
 /OBJ  ;Object Definitions
-;obj  starts  weight  cont-   wear/    noun    adjective
-;num  at              ainer   remove
-/0    _         1       _       _     TORCH      LIT
-/1    2         3       Y       _     BAG        _
-/2    CARRIED   1       _       _     SANDWIC    _
-/3    CARRIED   1       _       _     APPLE      _
-/4    8         1       _       _     TICKET     _
-/5    3         1       _       _     LEAD       _
-/6    WORN      3       _       Y     ANORAK     _
-/7    CARRIED   1       _       _     TORCH      UNLIT
+/0    CARRIED   1       TORCH       _    attr
+/1    2         3       BAG         _    attr aContainer
+/2    CARRIED   1       SANDWICH    _    attr
+/3    CARRIED   1       APPLE       _    attr
+/4    8         1       TICKET      _    attr
+/5    3         1       LEAD        _    attr
+/6    WORN      3       ANORAK      _    attr aWear
+
 ; -   -   -   -   -   -   -   -   -   -   -   -   -   -
 Points to note:-
-All the _ characters are underlines.
-You can use TAB's to separate the columns in the object definition section (if your text editor will allow you).
-There must be the same number of entries in the object definition section as in the object text section.
-What on earth does all that mean I hear you ask. Well the first column contains the object number (and they must be defined in the correct order). The second column states where the object is at the beginning of the game. At the start of this game object 2 is carried by the player, object 6 is worn by the player, object 5 is at location 3 and object 0 is nowhere, i.e. does not yet exist within the game. The third column defines the object's weight; objects 1 and 6 are three times as heavy as the other objects. The next column specifies which objects are containers, i.e. whether they can contain other objects. We have decided that only the bag is to be a container, you have to imagine that the anorak has no pockets (well ours hasn't anyway). The fifth column determines whether the object can be worn and removed - in our game only the anorak can be worn and removed. Note that any object that starts the game worn must also be marked with a Y in the fifth column. The next column (6th) is used to specify the noun to be associated with each object. Note that only the first 5 characters of each word are significant so that SANDW, SANDWI, SANDWIC and SANDWICH would all mean the same thing. The final column is used to specify the adjective to be associated with an object if a noun alone is insufficient to distinguish an individual object.
-This is an excellent time to show you some compiler errors so save TUTORIAL.SCE and try to compile it again. (PAWCOMP TUTORIAL if you've forgotten).
+* All the _ characters are underlines (aka underscore)
+* There must be the same number of entries in the object definition section as in the object text section.
+* Notice the torch does not have the attribute "aLight", that is cause it's not lit (yet).
 
-When the compiler finds an error, the line number of the source file and the contents of the line are printed (when appropriate) then the error number and error reason e.g.
+What on earth does all that mean I hear you ask. Well...
 
-344 /1    2         3       Y       _     BAG        _
-*** ERROR 5 - BAG   is not in Vocabulary
-We are expecting the compiler to find 8 errors so the compilation should end with the line:-
+* The first column contains the object number (and they must be defined in the correct order). 
+* The second column states where the object is at the beginning of the game. At the start of this game object 2 is carried by the player, object 6 is worn by the player, object 5 is at location 3 and object 0 is nowhere, i.e. does not yet exist within the game. 
+* The third column defines the object's weight; objects 1 and 6 are three times as heavy as the other objects. 
+* The next column (4th) is used to specify the noun to be associated with each object. Note that only the first 10 characters of each word are significant. 
+* The 5th column is used to specify the adjective to be associated with an object if a noun alone is insufficient to distinguish an individual object. 
+* After the 5th column, the reserved word "attr" will be present, followed by attributes for that object. For the time being we will only be using standard attributes (aLight, aContainer, aWear and/or aNPC). It's not the case but if any object has more than one attribute you just have to add them one after the other ("attr aWear aContainer" for a backpack).
 
-*** Compilation ends with 8 ERRORS
-The 8 errors have been found because we have used words e.g. BAG that have not been defined in the vocabulary section. Guess which section we are going to look at next!
+Note that any object that starts the game worn must also have the "aWear" attribute.
 
-Vocabulary
+This is an excellent time to show you some compiler errors so save code.txp and try to compile it again. 
 
-The vocabulary is a list of all the words which PAW is able to recognise in any input the player types in during the game. Thus any words which aren't in this section will have no effect at all! START.SCE contains about 70 common English words that will be required for most adventures.
-Each entry for a word consists of up to five letters which will either be a complete word e.g. NORTH or the first five letters of a longer word e.g. ASCEN(D), a word value and a word type (e.g. Noun, Verb etc).
+When the compiler finds an error, the line number of the source file and the contents of the line are printed (when appropriate) then the error number and error reason 
 
-The use of only five letters to store a word reduces the amount of memory required to store the entire vocabulary, the amount of typing the player must do and makes PAW faster at looking up words when required. Five letters is also more than adequate to differentiate the majority of important words in the English language from each other.
+If you tried to compile your game you would have notice the compiler returns errors. That's because we have added some words for the objects that have not been added to vocabulary first.
 
-Start editing TUTORIAL.SCE again and find the vocabulary section - /VOC. You should be able to see that each entry consists of a word followed by a word value and a word type e.g.
+### Vocabulary
 
-N    2    noun
-PAW understands 7 types of word i.e. noun, verb, adjective, adverb, preposition, pronoun and conjunction.
+The vocabulary is a list of all the words which ngPAWS is able to recognise in any input the player types in during the game. Thus any words which aren't in this section will have no effect at all! code.txp contains tons of common English words that will be required for most adventures.
+
+Each entry for a word consists of up to ten letters which will either be a complete word e.g. NORTH or the first ten letters of a longer word e.g. COMUNICATI(ON), a word value and a word type (e.g. Noun, Verb etc).
+
+The use of only ten letters to store a word is a PAWS legacy that was used to reduce the amount of memory required to store the entire vocabulary, the amount of typing the player must do and made PAW faster at looking up words when required. ngPAWS keeps the restriction but goes up to ten letters, what is more than adequate to differentiate most english words.
+
+Start editing code.txp again and find the vocabulary section - /VOC. You should be able to see that each entry consists of a word followed by a word value and a word type e.g.
+
+```N    2    noun```
+
+ngPAWs understands 7 types of word i.e. noun, verb, adjective, adverb, preposition, pronoun and conjunction.
+
 If you look at the first part of the vocabulary section you should be able to find all the directions that we used in the connections section (e.g. N & SW). Note that any words with the same word value and the same word type are regarded as synonyms, i.e. they mean the same thing e.g. N & NORTH are synonyms. It does not matter which order the words are defined in the vocabulary section. We have chosen to group all the adverbs together and all the adjectives together etc..
 
-We need to increase the number of Nouns by inserting a word for each of our objects. Now the first free number appears to he 15, but Noun values less than 50 have special meanings thus;
+We need to increase the number of Nouns by inserting a word for each of our objects. Now the first free number appears to he 15, but Noun values less than 50 have special meanings thus; Nouns less than 50 are Proper Nouns, for example people's names or places. More specifically for ngPAWS they are Nouns which will not affect the subject of 'it'. 
 
-Nouns less than 50 are Proper Nouns, for example people's names or places. More specifically for PAW they are Nouns which will not affect the subject of 'it'. Take the sentence:-
+Take the sentence:-
 
-GET THE SWORD AND CLEAN IT
-IT (a word known as a pronoun) refers to the SWORD obviously. PAW will (as long as SWORD is a Noun in the vocabulary with a value greater than 49) know this, and assuming you have dealt with the possibility of cleaning the sword, allow you to do so. But take the following sentence:-
-GET THE SWORD AND KILL THE ORC WITH IT THEN DROP IT.
-Normally PAW assumes 'it' to be the last used Noun but as long as ORC is a Noun in the vocabulary with a word value less than 50, PAW will remember 'it' as being the sword, and carry out the action correctly. This feature is noted in the comments along with mention of word values less than 20. These are Nouns, which if PAW cannot find a Verb in a 'phrase' containing one, will convert temporarily (i.e. it does not change the vocabulary) into a Verb. The major use of this is for things like NORTH which may be typed on their own implying GO NORTH, which in normal English is invalid but is common when playing adventures.
+`GET THE SWORD AND CLEAN IT`
+
+IT (a word known as a pronoun) refers to the SWORD obviously. ngPAWS will (as long as SWORD is a Noun in the vocabulary with a value greater than 49) know this, and assuming you have dealt with the possibility of cleaning the sword, allow you to do so. But take the following sentence:-
+
+`GET THE SWORD AND KILL THE ORC WITH IT THEN DROP IT.`
+
+Normally ngPAWS assumes 'it' to be the last used Noun but as long as ORC is a Noun in the vocabulary with a word value less than 50, PAW will remember 'it' as being the sword, and carry out the action correctly. 
+
+This feature is noted in the comments along with mention of word values less than 20. These are Nouns, which if ngPAWS cannot find a Verb in a 'phrase' containing one, will convert temporarily (i.e. it does not change the vocabulary) into a Verb. The major use of this is for things like NORTH which may be typed on their own implying GO NORTH, which in normal English is invalid but is common when playing adventures.
+
 Finally verbs and nouns less than 14 are assumed to be movement words - any word which is a direction. This merely determines the message that will be printed if PAW cannot do anything with the phrase it has found (i.e. it determines if "I can't" or "I can't go in that direction" is displayed). Note that this tag of 'less than 14 is a movement' applies to both Verbs and conversion Nouns.
 
 Since all our objects are 'its' we must give them word values greater than 49 as follows:-
 
+```
 TORCH       50   noun
 BAG         51   noun
-SANDW(ICH)  52   noun
+SANDWICH    52   noun
 APPLE       53   noun
 BUS         54   noun
-TICKE(T)    54   noun
+TICKET      54   noun
 LEAD        55   noun
-ANORA(K)    56   noun
-Note that there are two words with value 54. This makes BUS and TICKET synonymous so if the player types GET BUS TICKET or GET TICKET, PAW will know they mean the same thing.
-We also need some words to describe the difference between our two torches to PAW. The words that describe a Noun are called Adjectives. We need two extra adjectives LIT and UNLIT as follows: -
+ANORAK      56   noun
+```
 
-LIT         10   adjective
-UNLIT       11   adjective
+Note that there are two words with value 54. This makes BUS and TICKET synonymous so if the player types GET BUS TICKET or GET TICKET, ngPAWS will know they mean the same thing.
+
 All word values from 1 to 254 are available for each type of word and there is no limitation on the number of words with the same word value (synonyms), so the vocabulary can become quite large if you want.
-Alter the vocabulary section to include our extra 8 nouns and 2 adjectives, save TUTORIAL.SCE and compile it again. Correct any errors and recompile until there are no errors or warnings.
+Alter the vocabulary section to include our extra 8 nouns, save code.txp and compile it again. Correct any errors and recompile until there are no errors or warnings.
 
-Play it again...?
+### Play it again...?
 
 OKAY let's try the Interpreter with diagnostics again (PAWINTD TUTORIAL) and type NORTH to get to the Bus Stop. Firstly a bit more about diagnostics (you can enter and leave diagnostics mode by giving a null input i.e. just by pressing ENTER). Do that now... (please!)
 PAW contains 256 of what are known as 'flags'. Each flag can be used to contain a number from 0 to 255 and is used to indicate (or flag!) the state of some part of the game. As an example you could decide that flag 11 when set to 1 meant that the park gate was closed, and when set to 0 meant it was open. We will see examples of the way flags can be set and used in the next section.
