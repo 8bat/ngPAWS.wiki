@@ -21,11 +21,11 @@ While standing at the bus stop the passenger's ticket blows away in the breeze a
 Now you have the idea, it is worth drawing a rough map of the area the game will take place within as we have done.
 
 
-![Map](http://ww.ngpaws.com/wikires/ticket_map.gif)
+![Map](http://www.ngpaws.com/wikires/ticket_map.gif)
 
 An adventure consists of a number of 'discrete' that is separate, 'locations' or places the player can visit. Each location must be allocated a number as in diagram 1. If you are using [txtpaws] (txtpaws) (what is absolutely recommended) you can also define an identifier for each of those locations. We will us a convention where location identifiers start by a lowercase L (lByTree, lByPound, lBusStop, etc.)
 
-![Map](http://ww.ngpaws.com/wikires/ticket_map_id.gif)
+![Map](http://www.ngpaws.com/wikires/ticket_map_id.gif)
 
 Try to make the scale consistent or logical (unless the game is illogical by intent!) as a single step to an airport earlier described as 10 miles away doesn't help the impression of realism. You can introduce a method of transport such as a taxi, etc., if needed. Now location 0 is always reserved as a title screen for a game, and we want location 1 for a special use later, so we have numbered the locations from 2 upwards.
 
