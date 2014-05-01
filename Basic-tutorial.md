@@ -199,7 +199,7 @@ A lead.
 /6
 An anorak.
 ```
-`
+
 Point to note:-
 
 * Ensure that there are no spaces on the end of any of the lines.
@@ -208,19 +208,20 @@ Now find the line that starts with /OBJ i.e. the Object definition section and c
 
 ```
 /OBJ  ;Object Definitions
-/0    CARRIED   1       TORCH       _    attr
-/1    2         3       BAG         _    attr aContainer
-/2    CARRIED   1       SANDWICH    _    attr
-/3    CARRIED   1       APPLE       _    attr
-/4    8         1       TICKET      _    attr
-/5    3         1       LEAD        _    attr
-/6    WORN      3       ANORAK      _    attr aWear
+/0    CARRIED   1       TORCH       _    ATTR
+/1    2         3       BAG         _    ATTR aContainer
+/2    CARRIED   1       SANDWICH    _    ATTR
+/3    CARRIED   1       APPLE       _    ATTR
+/4    8         1       TICKET      _    ATTR
+/5    3         1       LEAD        _    ATTR
+/6    WORN      3       ANORAK      _    ATTR aWear
+```
 
-; -   -   -   -   -   -   -   -   -   -   -   -   -   -
 Points to note:-
 * All the _ characters are underlines (aka underscore)
 * There must be the same number of entries in the object definition section as in the object text section.
 * Notice the torch does not have the attribute "aLight", that is cause it's not lit (yet).
+* Reserved word ATTR must be always uppercase.
 
 What on earth does all that mean I hear you ask. Well...
 
@@ -289,7 +290,11 @@ Note that there are two words with value 54. This makes BUS and TICKET synonymou
 All word values from 1 to 254 are available for each type of word and there is no limitation on the number of words with the same word value (synonyms), so the vocabulary can become quite large if you want.
 Alter the vocabulary section to include our extra 8 nouns, save code.txp and compile it again. Correct any errors and recompile until there are no errors or warnings.
 
+# BELOW THIS POINT THE TUTORIAL HAS NOT BEEN ADAPTED YET
+
 ### Play it again...?
+
+
 
 OKAY let's try the Interpreter with diagnostics again (PAWINTD TUTORIAL) and type NORTH to get to the Bus Stop. Firstly a bit more about diagnostics (you can enter and leave diagnostics mode by giving a null input i.e. just by pressing ENTER). Do that now... (please!)
 PAW contains 256 of what are known as 'flags'. Each flag can be used to contain a number from 0 to 255 and is used to indicate (or flag!) the state of some part of the game. As an example you could decide that flag 11 when set to 1 meant that the park gate was closed, and when set to 0 meant it was open. We will see examples of the way flags can be set and used in the next section.
