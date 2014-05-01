@@ -31,13 +31,16 @@ Try to make the scale consistent or logical (unless the game is illogical by int
 
 For our example we have chosen 7 locations as follows:-
 
-2 The Bus Stop.
-3 On the Grass.
-4 By the Bench.
-5 The Bandstand.
-6 The Ornamental Pond.
-7 By the Tree.
-8 Up the Tree!
+|#|id|description|
+|----|----|----|
+| 2| lBusStop|  The Bus Stop.|
+|3 | lOnGrass| On the Grass.|
+|4 | lByBench| By the Bench.
+|5 |lBandstand|The Bandstand.|
+|6 |lByPond|The Ornamental Pond.|
+|7 |lByTree|By the Tree.|
+|8 |lUpTree| Up the Tree!|
+
 Now we can start to write the textual description of each location. Try not to make them a dry and uninteresting monologue on the state of the nation. Short and snappy is just as effective in creating an atmosphere if a little imagination is brought to bear. Remember to stick to one form of address ('I' or 'You' usually) or the player will suffer a serious identity crisis. Note that if you use 'You' as a form of address you will need to change the system messages - see the technical guide for details.
 
 Start Typing
