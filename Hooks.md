@@ -1,0 +1,72 @@
+Hooks are the way ngPAWS allows the author of plugin libraries and condacts to intervene in some internal process.
+
+For instance, let's say we have a new set of plugin condacts that allow managing attributes for the locations (in the same way ngPAWS have attributes for objects). Probably the librery would include some kind of locationAttributes[] array, and also a locationAttributes_start[] to store the original status of the attributes (so it can be restored if the game/story is restarted)
+
+We have managed to have that information ready and we can play with that extension working, but now when we save the game and restore it, as the SAVE/RESTORE condacts don't know about those attributes, their value is lost.
+
+There is a hook that happens just before saving the game, and another that happens just before restoring it, that will allow the plugin author to intervene, and do his/her stuff there.
+
+The hooks are function that happen at some point in the ngPAWS runtime whose implementation does nothing by default, but you as author can replace them with your own javascript code, in order to get them doing what you want.
+
+To replace a hook, a plugin library can just replace that function, for instance:
+
+```
+var old_writeHook = h_writeText;
+
+var h_writeText = function (text)
+{
+	return text.toUpperCase();
+	old_writeHook();
+}
+``` 
+
+h_writeText is a hook that happens every time ngPAWS is going to print text in screen, it receives the text to be printed and (by default) returns exactly the same text. In the implementation above instead of returning the same text, it returns the text in uppercase, so without having to modify the start database, nor our game code, we can change all output text.
+
+Replacing this text may allow you to change a word for other under some conditions (for instance replace "knife" with "bloody knife" after killing some orc) or implement a profanity filter, so even if the player types something, the ngPAWS output will be hidden.
+
+### The hooks
+
+**var h_init = function()**
+
+Is called first by the start() function that runs when the game starts for the first time
+
+**var h_post =  function()**
+
+Is called last by the start() function that runs when the game starts for the first time
+
+**var h_writeText =  function (text)**
+
+Is called when the engine tries to write any text, receives the text that is about to be printed and should return the text to write (same text of modified version).
+
+**h_playerOrder = function(player_order)**
+
+Is called every time the user types any order, receives the order and should return the order (you can use it to change player order in case the player is supposed to me mind controlled).
+
+**var h_description_init =  function ()**
+
+Is called every time a location is described, just after the location text is written.
+
+**var h_description_post = function()**
+
+Is called every time a location is described, just after the process 1 is executed.
+
+**var h_saveGame = function(savegame_object)**
+
+Is called when the savegame object has been created, in order to be able to add more custom properties. it should return the savegame_object, but you can add new properties 
+
+`savegame_object.locationsAttributes = locationsAttributes;`
+
+**var h_restoreGame = function(savegame_object)**
+
+Is called after the restore game function has restored the standard information in savegame, in order to restore any additional data included in a patched (by h_saveGame) savegame.
+
+**var h_invalidOrder = function(player_order)**
+
+Is called before writing a message about player order beeing impossible to understand. Maybe you can add an ajax call to some server of your in order to know what the players are typing but your game does not understand at all.
+
+### Chaining hooks
+
+It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
+
+
+
