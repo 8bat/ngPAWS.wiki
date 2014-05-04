@@ -25,6 +25,12 @@ This guide will teach you the basics of ngPAWS, it's recommended to read it befo
 * Chapter 7: [The main loop] (The main loop)
 * Chapter 8: [The screen layout] (The screen layout)
 
+## Advanced guide
+
+* [The interrupt process](The interrupt process)
+* [Debugging with the javascript console](Debugging with the javascript console)
+
+
 ### Tutorials
 
 We have two tutorials for ngPAWS: the basic tutorial is based in the original PAWS tutorial, while the tutorial named "The tower" is based in a tutorial made in the 90s for NMP authoring system, that was also used for Superglús later.
@@ -33,12 +39,8 @@ We have two tutorials for ngPAWS: the basic tutorial is based in the original PA
 * ["The tower" tutorial] (Tower tutorial)
 
 
+### Expanding ngPAWS (for javascript developers)
 
-
-### Advanced user's information
-
-* [The interrupt process](The interrupt process)
-* [Debugging with the javascript console](Debugging with the javascript console)
 * [Creating your own condacts](Creating your own condacts) (javascript required)
 * [Expanding ngPAWS libraries](Expanding ngPAWS libraries) (javascript required)
 * [Hooks](Hooks) (javascript required)
