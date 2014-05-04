@@ -33,16 +33,6 @@ We have two tutorials for ngPAWS: the basic tutorial is based in the original PA
 * ["The tower" tutorial] (Tower tutorial)
 
 
-### Quick reference
-
-Now that you know eveything about ngPAWS, you only need some reference tables to remind you how to do some thing without having to look at it in tutorials, here they are:
-
-* [System flags](System flags)
-* [System messages](System messages)
-* [Condacts](Condacts)
-* [Sequence tags](Sequence tags)
-* [Frequently asked questions](FAQ)
-* [Contact and support] (Contact and support)
 
 
 ### Advanced user's information
