@@ -25,7 +25,7 @@ This guide will teach you the basics of ngPAWS, it's recommended to read it befo
 * Chapter 7: [The main loop] (The main loop)
 * Chapter 8: [The screen layout] (The screen layout)
 
-## Advanced guide
+### Advanced guide
 
 * [The interrupt process](The interrupt process)
 * [Debugging with the javascript console](Debugging with the javascript console)
