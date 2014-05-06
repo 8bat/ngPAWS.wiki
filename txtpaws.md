@@ -25,12 +25,26 @@ That will make your code:
 * Objects: `##define obj oKeyring 7` and later do `CARRIED oKeyRing` to check if the player is carrying the keyring.
 * Constants: sometimes you are using a value in many places, for instance the maximum gold the player can carry. If you later want to change the maximum gold, then you have to look for it everywhere in the code (where the player earns gold, steals it, finds it in treasures, or when the players sells something). To avoid that you can `##define const MAXIMUM_GOLD 100`, and later use MAXIMUM_GOLD.
 
+### Multimedia Resources
+
+txtpaws can also be used to define multimedia resources in order to be used later. These are the resource types that can be created:
+
+* Location graphic: `##define pic loc1.jpg 1` where "1" is the location number
+* Standalone graphic: `##define grf escena.gif 1` where "1" is any number, but different for every standalone graphic
+* Location music: `##define msc loc1.ogg 1` where "1"  is the location number
+* Standalone music/sfx: `##define sfx roar.mp3 1` where "1" is any number, but different for every standalone music/sfx.
 
 ### Where can I define identifiers?
 
-### Where identifiers are not replaced?
+Anywhere in your code, whereas it's defined before it's used. So it's not limited to the section before /CTL in your code (but is recommended to group them)
 
-* Strings (if the identifier is between quotes it will not be replaced)
+### When identifiers are not replaced?
+
+Identifiers are not replaced when they are:
+
+* Withing strings like in WRITE condact or messages (if the identifier is between quotes it will not be replaced)
 * As side effect of the previous restriction, you cannot use identifiers within [Sequence tags](Sequence tags).
 
+### Why those strange identifiers in the examples? (oKeyRing, lBridge)
 
+It's just a convention, objects start with an 'o', locations start with an 'l', flags with an 'f' and constants are allways uppercase. Why? It's a convention, if you don't want to use it, don't do it, but it will make your code easier to understand.
