@@ -46,7 +46,10 @@ We have two tutorials for ngPAWS: the basic tutorial is based in the original PA
 * [Hooks](Hooks) (javascript required)
 * [Tweaking the screen layout] (Tweaking the screen layout) (CSS required)
 
-### Freak user's information
+### I want to port an ancient PAWS game...
+
+First you need to know: it won't be as easy as you would expect. Now that you know that, please check the articles below:
+
 * [PAWS to nGPAWS conversion] (PAWS to nGPAWS conversion)
 * [Backwards compatibility](Backwards compatibility)
 
