@@ -47,7 +47,8 @@ We have two tutorials for ngPAWS: the basic tutorial is based in the original PA
 * [Tweaking the screen layout] (Tweaking the screen layout) (CSS required)
 
 ### Freak user's information
-* [Porting Superglus or PAWS games](Backwards compatibility)
+* [PAWS to nGPAWS conversion] (PAWS to nGPAWS conversion)
+* [Backwards compatibility](Backwards compatibility)
 
 ### Credits
 
@@ -61,4 +62,3 @@ I would like to thank...
 * The jQuery Foundation, for creating jQuery
 * dddddd, cause he suggested the name of this tool
 * To others that also suggested names that were not eventually chosen.
-
