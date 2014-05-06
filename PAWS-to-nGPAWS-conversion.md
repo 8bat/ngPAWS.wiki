@@ -96,6 +96,14 @@ Apart of that general information, you wil need to have special care with:
 
 * ANYKEY condact: does nothing in ngPAWS so probably you won't see your game pausing as expected. You will have to replace it with [BLOCK](BLOCK) if it's really needed (or assume there will be no "press play any key" messages).
 
+* Other condacts to check specially are:
+
+  * [BEEP](BEEP) (changes parameters)
+  * [GRAPHIC](GRAPHIC)(changes parameters and utility)
+  * [EXTERN](EXTERN) (check what it is for if you don't know and you will understand how difficult is to fix it)
+
+* There are also other condacts that won't do anything, but you won't notice it (at least not too much): [INPUT](INPUT), [SAVEAT](SAVEAT), [BACKAT](BACKAT), [PRINTAT](PRINTAT), [RESET](RESET),[PROMPT](PROMPT), [PROTECT](PROTECT), [LINE](LINE), [MODE](MODE), [CHARSET](CHARSET),[BORDER](BORDER), [INK](INK), [PAPER](PAPER) and [TIME](TIME).
+
 * Any process that check flags 56 or 57 will be wrong as flags 56 and 57 now contains also the object attributes but in a different way.
 
 *ngPAWS uses flag 12 as system flag. If the game was using flag 12 for some other use, there will be a conflict and you will have to fix it.
