@@ -19,8 +19,8 @@ This guide will teach you the basics of ngPAWS, it's recommended to read it befo
 
 ### Advanced guide
 
-* [The interrupt process](The interrupt process)
-* [Debugging with the javascript console](Debugging with the javascript console)
+* Chapter 8: [The interrupt process](The interrupt process)
+* Chapter 9: [Debugging with the javascript console](Debugging with the javascript console)
 
 
 ### Tutorials
