@@ -14,7 +14,7 @@ Some bulletpoints first:
 
 * **Required tools**
 
-Get inPAWS (http://inpaws.speccy.org/Descargas.html)
+Get inPAWS (http://inpaws.speccy.org/Descargas.html) (page is in spanish, but tool is in english)
 
 * **PAWS game format**
 
@@ -101,6 +101,6 @@ Apart of that general information, you wil need to have special care with:
 
 * **Graphics**
 
-You can extract images from snapshots using PAWGR utility (http://www.caad.es/modulos.php?modulo=descarga&id=588)
+You can extract images from snapshots using PAWGR utility (http://www.caad.es/modulos.php?modulo=descarga&id=588) (page is in spanish, but tool is in english)
 
 Please notice that images will be really small (256x192) and will save the whole Spectrum screen (so the bottom will many times be blank). I suggest using them as base for new images (larger, more colors, etc.)
