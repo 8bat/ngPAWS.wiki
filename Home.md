@@ -15,7 +15,7 @@ This guide will teach you the basics of ngPAWS, it's recommended to read it befo
 * Chapter 5: [Responses] (The response table)
 * Chapter 6: [Unattended events] (Unattended events)
 * Chapter 7: [The main loop] (The main loop)
-* Chapter 8: [The screen layout] (The screen layout)
+
 
 ### Advanced guide
 
