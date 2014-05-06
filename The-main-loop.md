@@ -12,4 +12,3 @@ This is the way ngPAWS works, see below for a diagram where you can see it more 
 ![ngPAWS main loop](http://www.ngpaws.com/wikires/ngpawsloop.png?1)
 
 
-[Go to next chapter: The screen layout] (The screen layout)
