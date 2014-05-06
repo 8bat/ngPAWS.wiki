@@ -6,6 +6,6 @@ If procno is zero, then nothing is called and nothing happens when a key is pres
 
 Please notice that if you want to hide the orders input area you may use [COMMAND](COMMAND) condact.
 
-See also:
+**See also:**
 
-* [SOFTBLOCK](SOFTBLOCK)
+* [BLOCK](BLOCK)
