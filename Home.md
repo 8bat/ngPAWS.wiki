@@ -1,11 +1,3 @@
-# Warning: This documentation is still being constructed, you will find lots of gaps right now.
-
-April 28th 2014
-
-
-***
-
-
 Welcome to the ngPAWS wiki. In the following pages you will find all the information needed to get your own adventure game working. Happy adventure!
 
 ### Get ngPAWS
@@ -32,6 +24,10 @@ This guide will teach you the basics of ngPAWS, it's recommended to read it befo
 
 
 ### Tutorials
+
+```
+Warning: The tutorials are being constructed right now, so you may find wrong information at the moment (May 6th, 2014)
+```
 
 We have two tutorials for ngPAWS: the basic tutorial is based in the original PAWS tutorial, while the tutorial named "The tower" is based in a tutorial made in the 90s for NMP authoring system, that was also used for Superglús later.
 
