@@ -4,5 +4,6 @@ Shows a layer that covers the game screen and draws the picture picno, then writ
 
 If procno is zero, then nothing is called and nothing happens when a key is pressed (the game is hold forever except some hyperlink in "string" prevents it.
 
+See also:
 
-
+* [SOFTBLOCK](SOFTBLOCK)
