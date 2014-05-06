@@ -46,7 +46,7 @@ We have two tutorials for ngPAWS: the basic tutorial is based in the original PA
 * [Hooks](Hooks) (javascript required)
 * [Tweaking the screen layout] (Tweaking the screen layout) (CSS required)
 
-### I want to port an ancient PAWS game...
+### I want to port an old ZX Spectrum PAWS game...
 
 First you need to know: it won't be as easy as you would expect. Now that you know that, please check the articles below:
 
