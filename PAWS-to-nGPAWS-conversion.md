@@ -74,7 +74,7 @@ ngPAWS uses more system messages than original PAWS, that may produce two side e
 
 * A PAWS game will contain less than 66 system messages, ngPAWS needs to have at least those 66 messages (0-65). You can take the extra messages from ngPAWS start database.
 
-* Due to PAWS limits, some spectrum developers where using system messages as user messages (cause they ran out of user messages). If they that, then messages 54 and above may be used by the game, but ngPAWS use those messages (54-65) as system messages, so a conflict arises. You will need to move all system messages from 54 to 66 and above, and then look for all calls to [SYSMESS](SYSMESS) condact and patch the parameter as well.
+* Due to PAWS limits, some spectrum developers where using system messages as user messages (cause they ran out of user messages). If messages 54 and above are used by your game, and ngPAWS use those messages (54-65) as system messages, a conflict arises. You will need to move all system messages from 54 and above, and then look for all calls to [SYSMESS](SYSMESS) condact and patch the parameter as well.
 
 * **Getting the code.txp file**
 
