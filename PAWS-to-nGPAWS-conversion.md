@@ -8,7 +8,7 @@ Some bulletpoints first:
 
 * Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons (as ANYKEY) or have changed their parameters (BEEP). Yo have all that information in the [Backwards compatibility](Backwards compatibility) page.
 
-* Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player order will be missing, and the game may result a bit annoying for people used to recent games (too many "I can't do that." messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
+* Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player orders will just not be there, and the game may result a bit annoying for people used to recent games (too many "I can't do that" messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
 
 ### Step by step conversion
 
