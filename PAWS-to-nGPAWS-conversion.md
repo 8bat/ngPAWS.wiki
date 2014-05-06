@@ -8,7 +8,7 @@ Some bulletpoints first:
 
 * Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons (as ANYKEY) or have changed their parameters (BEEP). Yo have all that information in the [Backwards compatibility](Backwards compatibility) page.
 
-* Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player order will be missing, and the game may result a bit annoying for people used to recent games (too many "I can't do that." messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge.
+* Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player order will be missing, and the game may result a bit annoying for people used to recent games (too many "I can't do that." messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
 
 ### Step by step conversion
 
@@ -64,3 +64,43 @@ LAUNC  128 verb
 LAUNCH  128 verb
 ```
 
+* If you are fixing a spanish game, or any other language where orders verb conjugation differ in imperative and infinitive, make sure you add both (for instance for spanish EMPUJ you need to add EMPUJAR but also EMPUJA).
+
+* If you are not completely sure about a word (5 characters is not enough for you to recognize the word) try to find it in the input file, probably there will be a reference to it somewhere in the code. Also, check the word type (probably knowing if it's a verb or a noun will help)
+
+* **Fixing system messages**
+ngPAWS uses more system messages than original PAWS, that may produce two side effects we have to fix:
+
+* A PAWS game will contain less than 66 system messages, ngPAWS needs to have at least those 66 messages (0-65). You can take the extra messages from ngPAWS start database.
+
+* Due to PAWS limits, some spectrum developers where using system messages as user messages (cause they ran out of user messages). If they that, then messages 54 and above may be used by the game, but ngPAWS use those messages (54-65) as system messages, so a conflict arises. You will need to move all system messages from 54 to 66 and above, and then look for all calls to [SYSMESS](SYSMESS) condact and patch the parameter as well.
+
+* **Getting the code.txp file**
+
+Once we have patched our file.inp file properly, we can export to ngPAWS format using inpaws again this way:
+
+`inpaws ct file.inp`
+
+That will return a file named file.inp.txp that we should rename as code.txp and use it as source for our game.
+
+* **Patching the code.txp file**
+
+You need to check the line that starts with /STX and remove the comment just after (so the line only contains /STX)
+
+* **Things to check**
+
+Now that we have our game as code.txp, is time to check the game. Please have a look at the [Backwards compatibility](Backwards compatibility) tables. 
+
+Apart of that general information, you wil need to have special care with:
+
+* ANYKEY condact: does nothing in ngPAWS so probably you won't see your game pausing as expected. You will have to replace it with [BLOCK](BLOCK) if it's really needed (or assume there will be no "press play any key" messages).
+
+* Any process that check flags 56 or 57 will be wrong as flags 56 and 57 now contains also the object attributes but in a different way.
+
+*ngPAWS uses flag 12 as system flag. If the game was using flag 12 for some other use, there will be a conflict and you will have to fix it.
+
+* **Graphics**
+
+You can extract images from snapshots using PAWGR utility (http://www.caad.es/modulos.php?modulo=descarga&id=588)
+
+Please notice that images will be really small (256x192) and will save the whole Spectrum screen (so the bottom will many times be blank). I suggest using them as base for new images (larger, more colors, etc.)
