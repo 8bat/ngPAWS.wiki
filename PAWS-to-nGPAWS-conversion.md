@@ -69,6 +69,7 @@ LAUNCH  128 verb
 * If you are not completely sure about a word (5 characters is not enough for you to recognize the word) try to find it in the input file, probably there will be a reference to it somewhere in the code. Also, check the word type (probably knowing if it's a verb or a noun will help)
 
 * **Fixing system messages**
+
 ngPAWS uses more system messages than original PAWS, that may produce two side effects we have to fix:
 
 * A PAWS game will contain less than 66 system messages, ngPAWS needs to have at least those 66 messages (0-65). You can take the extra messages from ngPAWS start database.
