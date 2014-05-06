@@ -12,15 +12,15 @@ Some bulletpoints first:
 
 ### Step by step conversion
 
-1. **Required tools**
+* **Required tools**
 
 Get inPAWS (http://inpaws.speccy.org/Descargas.html)
 
-2. **PAWS game format**
+* **PAWS game format**
 
 We will need the game in any format inPAWS can read (i.e. SNA snapshot)
 
-3. **Converting to inPAWS**
+* **Converting to inPAWS**
 
 With inpaws executable file and the sna file in the same folder, let's run:
 
@@ -28,7 +28,7 @@ With inpaws executable file and the sna file in the same folder, let's run:
 
 We will get a file named "file.inp".
 
-4. **Fixing strange characters** (for non english adventures)
+* **Fixing strange characters** (for non english adventures)
 
 If our game is not english, we will find a problem with accented vowels and other special symbols (like spanish Ñ or french Ç). That happens cause the ZX Spectrum didn't have accented characters, and PAWS used a different set of characters to replace them. For most spanish games adding the following code at the beginning of file.inp will do the trick, if it doesn't work for you review the code and make the changes needed:
 
@@ -43,7 +43,7 @@ SUBCHAR "[" "¡";
 SUBCHAR "]" "¿";
 ```
 
-5. **Fixing Vocabulary**
+* **Fixing Vocabulary**
 
 As PAWS only recognized 5 characters per word, but ngPAWS does recognize 10, we need to fix the vocabulary. To do so, follow these bullet points:
 
