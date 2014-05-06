@@ -1,10 +1,9 @@
-ngPAWS is a fork of Superglus, a PAWS clone with extensions tha was forked from Paguaglus, a pure PAW clone. During the years and due to different platforms and features, the compatibility with original PAWS or even Superglus is not 100%. Please see below notes about backwards compatibility.
+### Backwards compatibility, or converting from PAWS to ngPAWS
 
-Please also notice that:
+ngPAWS is a fork of Superglus, a PAWS clone with extensions that was forked from Paguaglus, a pure PAW clone. During the years and due to different platforms and features, the compatibility with original PAWS or even Superglus is not 100%. 
 
-* Original PAWS used only 5 characters per word for word recognition, while Superglus/ngPAWS use 10.
-* Some old ZX Spectrum games ran out of messages, and uses system messages instead. PAW PC and Superglus added more system messages to the original ZX Spectrum PAWS, and now some old ZX Spectrum games are using for user purposes some system messages that are reserver in PAW PC, Superglus or ngPAWS.
-* Porting a ZX Spectrum game is not as straight ahead as it may seem to be, make sure you know PAWS enough and you remember how the game works before starting.
+If you want to convert a PAWS game into a ngPAWS game check this article [PAWS to nGPAWS conversion](PAWS to nGPAWS conversion). You will most probably have to come back to this article later anyway.
+
 
 ### System flags backwards compatibility
 |PAW FLAG|FUNCTION|SUPPORTED|NOTES|
