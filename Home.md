@@ -53,7 +53,7 @@ First you need to know: it won't be as easy as you would expect. Now that you kn
 
 I would like to thank...
 
-* Graeme Yeandle and Tim Gilberts, for creating PAWS. 
+* Graeme Yeandle and Tim Gilberts, Tim Gilberts and Graeme Yeandle, for creating PAWS. 
 * Yokiyoki, for creating Paguaglus, helping with Superglus, and in the end be in the origins of ngPAWS.
 * Baltasarq, por creating txtpaws preprocessor, without it ngPAWS would be really difficult to use.
 * Radin, for expanding... well creating... the spanish start database.
