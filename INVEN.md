@@ -11,3 +11,4 @@ See also:
 
 * [LISTAT](LISTAT)
 * [LISTOBJ](LISTOBJ)
+* [LISTNPC](LISTNPC)
