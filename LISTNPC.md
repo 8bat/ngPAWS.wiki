@@ -7,6 +7,7 @@ Important notes:
 - LISTNPC is affected by bit 6 of Flag 12, regarding wether the list is made with one item per line, or as a continuous listing (comma sepparated).
 - LISTNPC is **not** affected by bit 3 of Flag 12, regarding wether to consider object marked with the NPC attribute as objects to list or not, obviously it always lists NPC objects.
 - If any object is found during LISTNPC action, bit 5 of flag 12 is set to 1. Otherwise is set to zero.
+- LISTNPC does not list NPC objects with the aConcealed attribute.
 
 See also:
 
