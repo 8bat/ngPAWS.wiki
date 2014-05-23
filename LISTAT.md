@@ -13,6 +13,5 @@ See also:
 
 
 * [INVEN](INVEN)
-* [LISTAT](LISTAT)
 * [LISTOBJ](LISTOBJ)
 * [LISTNPC](LISTNPC)
