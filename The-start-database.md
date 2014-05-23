@@ -101,7 +101,7 @@ An object may be referred by just a name  "LATERN" for the object "a lantern" or
 
 Finally, objects may have attributes. An attribute is a feature an object may have or not, so an object is big or nor, is black or not, is flexible or not, but can't be 50% flexible or 20% big. ngPAWS includes some standard attributes to be used, meaning that those attributes are controlled by the system messages and the start database, in order to provide default responses to player's actions on these objects. 
 
-[List of ngPAWS attributes](List of ngPAWS attributes)
+Check here the [list of object attributes](object attributes)
 
 You can set these attributes when defining the objects, and then the start database and the ngPAWS engine use them, or you can use them yourself in your responses, for example checking if an object produces light when player says "ENLIGHTEN CAVE WITH XXXXXXX".
 
