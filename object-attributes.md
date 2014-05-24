@@ -28,3 +28,8 @@
 * aSwitchable (object is switchable)
 * aOn (object is switched on, usually used together with aSwitchable)
 * aDrinkable (object is drinkable)
+
+
+Please notice tha is important to define gender and number of objects, in order to get the proper pronouns used (him/her/it/them) in start database messages. For spanish, it's used to replace the articles properly, so "una antorcha" becomes "la antorcha" when response is "coges la antorcha".
+
+
