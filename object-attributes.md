@@ -1,14 +1,14 @@
-The standard object attributes (inherited from PAWS) are:
+**The standard object attributes (inherited from PAWS) are:**
 
 * aLight (object produces light)
 * aWear (object is wearable)
 * aContainer (object can contain other objects)
 
-Superglus introduced the aNPC attribute:
+**Superglus introduced the aNPC attribute:**
 
 * aNPC (object is actually an NPC)
 
-ngPAWS introduces several more attributes:
+**ngPAWS introduces several more attributes**:
 
 * aConcealed (object is hidden, so it won't be listed by LISTAT, LISTOBJ or LISTNPC, but all other condacts as PRESENT or ABSENT will detect it)
 * aEdible (object is edible, can be eaten)
