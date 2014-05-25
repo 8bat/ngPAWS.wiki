@@ -25,9 +25,12 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {PROCESS&#124;value} | runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
 | {EXTERN&#124;ACCsave()&#124;SAVE} | displays a link "SAVE" that launches the javascript "ACCSave()". If you know how to use javascript you can put whatever javascript code to be run by the link,and you can add new functionalities using libraries (see [expanding ngPAWS libraries](Expanding ngPAWS libraries) section)|
 
-Sequence tags can be nested, what means if for instance we want yellow background and red text we can do:
+Notes:
+
+* Sequence tags can be nested, what means if for instance we want yellow background and red text we can do:
 
 {PAPER|yellow|{INK|red|hello}} that is nesting {INK|red|hello} into  {PAPER|yellow|_____}.
 
+* If you know how to program in javascript (or someone else can help you), you can create your own sequence tags. Plase see the [hooks](hooks) section in order to know how.
 
 
