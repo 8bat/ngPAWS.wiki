@@ -79,12 +79,14 @@ Important notes:
 |objectIsLight(objo)|returns true if objects has light|
 |objectIsWearable(objo)|returns true if objects is wearable|
 |objectIsContainer(objo)|returns true if objects is container|
-|getObjectLowAttributes(objno)|gets first 32 attributes of object objno|
-|getObjectHighAttributes(objno)|gets last 32 attributes of object objno|
-|setObjectLowAttributes(objno, attrs)|sets first 32 attributes of object objno|
-|setObjectHighAttributes(objno, attrs)|sets last32 attributes of object objno|
+|objectIsAttr(objno, attrno)| returns true if object has that attribute (see variables.js for a list of attribute contants|
+|objectIsNPC(objno)| Shortcut for objectIsAttr(objno, ATTR_NPC)|
+|setObjectLowAttributes(objno, attrs)|sets first 32 attributes of object objno alltogether|
+|setObjectHighAttributes(objno, attrs)|sets last32 attributes of object objno alltogether|
+|getObjectLowAttributes(objno)|gets first 32 attributes of object objno alltogether|
+|getObjectHighAttributes(objno)|gets last 32 attributes of object objno alltogether|
 |getObjectLocation(objno)|gets object location|
 |setObjectLocation(objno, locno)|moves object to location|
 |getObjectWeight(objno)|gets weight of an object|
 
-There are many more, look at runtime.js for more info. Also, remember you can call any other condact that may be of use (CNDat, CNDcarried, etc.)
+There are many more, look at runtime.js for more info. Also, remember you can call any other condact that may be of use (CNDat, CNDcarried, ACCprint, ACCoset, etc.)
