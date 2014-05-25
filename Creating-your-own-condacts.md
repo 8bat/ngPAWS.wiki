@@ -69,7 +69,8 @@ Important notes:
 |getConnection(locno, dirno)|gets connection from locno in direction dirno|
 |writeText(text)|writes text|
 |writelnText(text)|writes text, then carriage return|
-|writeObject(objno)|writes object description|
+|writeObject(objno)|writes object description as it's defined in the database|
+|writeText(getObjectFixArticles(objno))| writes object description, replacing articles for more natural speech. i.e. object is named "a pencil", this function returns "the pencil"|
 |writeLocation(locno)|writes location description|
 |clearScreen()|clears the screen|
 |getResourceById(resource_type, id)| gets the filename of a resource by number, or false if not found|
