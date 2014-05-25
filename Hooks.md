@@ -69,6 +69,10 @@ Is called after the restore game function has restored the standard information 
 
 Is called before writing a message about player order beeing impossible to understand. Maybe you can add an ajax call to some server of your in order to know what the players are typing but your game does not understand at all.
 
+**var h_sequencetag = function (tagparams)
+
+Is called when a sequence tag written by the author is unknow, as a last chance for some external function to implement it. Default hook just returns an error. The tagparams is an array that contains an element per each part in a sequence tag. i.e {SUMFLAGS|12|23} will provide ['SUMFLAGS','12','13']. There is a sample hook library in the sample plugins folder that will clarify this much better than any documentation.
+
 ### Chaining hooks
 
 It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
