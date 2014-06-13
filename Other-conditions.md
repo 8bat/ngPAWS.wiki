@@ -1,3 +1,0 @@
-Especial conditions:
-
-* [HOOK](HOOK)
