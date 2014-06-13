@@ -69,11 +69,11 @@ Is called after the restore game function has restored the standard information 
 
 Is called before writing a message about player order beeing impossible to understand. Maybe you can add an ajax call to some server of your in order to know what the players are typing but your game does not understand at all.
 
-**var h_sequencetag = function (tagparams)
+**var h_sequencetag = function (tagparams)**
 
 Is called when a sequence tag written by the author is unknow, as a last chance for some external function to implement it. Default hook just returns an error. The tagparams is an array that contains an element per each part in a sequence tag. i.e {SUMFLAGS|12|23} will provide ['SUMFLAGS','12','13']. There is a sample hook library in the sample plugins folder that will clarify this much better than any documentation.
 
-**var h_code = function (str)
+**var h_code = function (str)**
 
 This is a special hook as is the back link from reponse/processes code to javascript. It is colled whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
 
