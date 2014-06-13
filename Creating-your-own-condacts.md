@@ -88,5 +88,9 @@ Important notes:
 |getObjectLocation(objno)|gets object location|
 |setObjectLocation(objno, locno)|moves object to location|
 |getObjectWeight(objno)|gets weight of an object|
+|getNextFreeAttribute()|gets the number of the first free object attribute (*)|
 
 There are many more, look at runtime.js for more info. Also, remember you can call any other condact that may be of use (CNDat, CNDcarried, ACCprint, ACCoset, etc.)
+
+
+(*) This function is quite useful if you want to implement a plugin library that allows the write to handle a new attribute. If your library is being used to handle a new attribute (i.e. aBig for big objects) and you decide to implement it so the aBig attribute is internally the attribute #44, what happens if another library decides to do the same and use #44 as well?. To avoid that, you can use getNextFreeAttribute() in the initialization part of your library, to get a single free attribute number, and from that very moment use it. Another library trying to implement another attribute (i.e. aLiquid) that does the same will receive a different number every time getNexFreeAttribute is called.
