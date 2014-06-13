@@ -5,7 +5,6 @@
 * [Vocabulary conditions](Vocabulary conditions)
 * [Sound or music conditions](Sound or music conditions)
 * [Random or time conditions](Random or time conditions)
-
-
+* [Other conditions](Other conditions)
 
 
