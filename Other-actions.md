@@ -8,4 +8,3 @@
 * [TIME](TIME)
 * [HELP](HELP)
 * [COMMAND](COMMAND)
-* [HOOK](HOOK)
