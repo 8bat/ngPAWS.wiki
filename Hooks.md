@@ -81,7 +81,8 @@ This is a special hook as is the back link from reponse/processes code to javasc
 * HOOK "RESPONSE_USER" -> At the point in response table where the writer reponses are entered
 * HOOK "RESPONSE_DEFAULT_START" -> At the point in the reponse table where the default reponses start
 * HOOK "RESPONSE_DEFAULT_END" -> At the end of the reponse table (after the default reponses)
-
+* HOOK "PRO1" -> At the start of process 1
+* HOOK "PRO2" -> At the start of process 2
 
 ### Chaining hooks
 
