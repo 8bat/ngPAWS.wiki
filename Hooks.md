@@ -84,6 +84,8 @@ This is a special hook as is the back link from reponse/processes code to javasc
 * HOOK "PRO1" -> At the start of process 1
 * HOOK "PRO2" -> At the start of process 2
 
+Please notice that though there are some predefined code hooks in the start database, the writer or a programmer colleague can enter their own javascript code anywhere just by calling HOOK "something" and provide an implementation in the h_code hook. Though that can be also done using the [EXTERN](EXTERN) condact, the HOOK condact is more powerful.
+
 ### Chaining hooks
 
 It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
