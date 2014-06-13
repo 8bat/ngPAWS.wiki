@@ -10,3 +10,4 @@
 * [QUIT](QUIT)
 * [DESC](DESC)
 * [RESTART](RESTART)
+* [HOOK](HOOK)
