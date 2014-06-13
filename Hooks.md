@@ -73,9 +73,18 @@ Is called before writing a message about player order beeing impossible to under
 
 Is called when a sequence tag written by the author is unknow, as a last chance for some external function to implement it. Default hook just returns an error. The tagparams is an array that contains an element per each part in a sequence tag. i.e {SUMFLAGS|12|23} will provide ['SUMFLAGS','12','13']. There is a sample hook library in the sample plugins folder that will clarify this much better than any documentation.
 
+**var h_code = function (str)
+
+This is a special hook as is the back link from reponse/processes code to javascript. It is colled whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
+
+* HOOK "RESPONSE_START" -> At the beginning of the response table
+* HOOK "RESPONSE_USER" -> At the point in response table where the writer reponses are entered
+* HOOK "RESPONSE_DEFAULT_START" -> At the point in the reponse table where the default reponses start
+* HOOK "RESPONSE_DEFAULT_END" -> At the end of the reponse table (after the default reponses)
+
+
 ### Chaining hooks
 
 It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
-
 
 
