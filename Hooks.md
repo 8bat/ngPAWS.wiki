@@ -34,11 +34,6 @@ Is called first by the start() function that runs when the game starts for the f
 
 Is called last by the start() function that runs when the game starts for the first time
 
-**var h_restart =  function()**
-
-Is called first by the restart() function that runs when the game is restarted
-
-
 **var h_writeText =  function (text)**
 
 Is called when the engine tries to write any text, receives the text that is about to be printed and should return the text to write (same text of modified version).
