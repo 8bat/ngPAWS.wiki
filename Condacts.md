@@ -6,7 +6,7 @@ The condacts are the different orders you can enter in your story to manage situ
 
 * [Special condacts](Special condacts): change the engine status to show the user a response has been given for his/her order.
 
-# Sharpcondacts
+### Condact modifiers
 
-For all the condition condacts, remember that if you append a sharp sign (#) at the end of the condact, that condition will only affect the next condact in the entry, instead of the whole entry.
-
+* [Sharp condacts](Sharp condacts)
+* [Colon condacts](Colon condacts)
