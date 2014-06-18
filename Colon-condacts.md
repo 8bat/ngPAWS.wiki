@@ -17,3 +17,11 @@ SET fShinyKeySeen
 ```
 
 If the key is carried all condacts after the CARRIED: condact and before the block end mark (<<) will be executed, otherwise, execution continues after the mark.
+
+* What if I forget to close a block with the mark?
+
+Don't worry, ngPAWS will close any active block when the current entry finishes.
+
+* Can I nest blocks?
+
+Yes, you can.
