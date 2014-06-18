@@ -4,24 +4,15 @@ Colon condacts are condition codacts modifed with colon sufix:
 
 `NOTZERO:`
 
-You can use them the same whay you use [sharp condacts](sharp condacts) but instead of allowing/impeding the execution of next condact, they will allow/impede the execution of all condacts until the block end mark is found.
+You can use them the same whay you use [sharp condacts](sharp condacts) but instead of evaluating the condition once, it will be evaluated until becomes false, during that time, the condact just after the colon condition will be executed.
 
 See this example:
 
 ```
-CARRIED: oKey
-WRITE "You are carrying a key"
-WRITE "And it's shiny"
-SET fShinyKeySeen
-<<
+NOTZERO: fCount MINUS fCOunt 1
+ PRINT fCount
 ```
 
-If the key is carried all condacts after the CARRIED: condact and before the block end mark (<<) will be executed, otherwise, execution continues after the mark.
+NOTZERO fCount is evaluated, and if successful, then MINUS fCOunt 1 is executed. Then NOTZERO fCount is evaluated, and if successful, then MINUS fCount 1 is executed, etc. Once the fCount value is zero, the condition will fail and PRINT fCount will be executed.
 
-* What if I forget to close a block with the mark?
-
-Don't worry, ngPAWS will close any active block when the current entry finishes.
-
-* Can I nest blocks?
-
-Yes, you can.
+There is a small chance for this to be useful like this, but you will realize it's power when checking the [code blocks](code blocks) section.
