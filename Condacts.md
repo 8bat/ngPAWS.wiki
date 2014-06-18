@@ -8,7 +8,8 @@ The condacts are the different orders you can enter in your story to manage situ
 
 ### Condact modifiers
 
-Condition condacts allow a special character to be added as sufix, and then they work different, please see below:
+Condition condacts allow a special character to be added as sufix, and then they work different. This feature is quite advanced, so maybe you prefer to make sure you understand condacts properly before checking this options.
+
 
 * [Sharp condacts](Sharp condacts)
 * [Colon condacts](Colon condacts)
