@@ -37,4 +37,15 @@ Written the other way:
 CARRIED# oKey ZERO# fLocked WRITE "You are carrying the key."
 WRITE "There is a lock"
 ```
+* What if I want to execute serveral actions if the condition(s) succeeed?
 
+Then you can do it like this:
+
+```
+CARRIED# oKey WRITE  "You are carrying the key."
+CARRIED# oKey WRITE "And it looks shiny."
+CARRIED# oKey SET fShinyKeySeen
+WRITE "There is a lock"
+```
+
+or you can use colon modifier for condition condacts (see "[Colon condacts](Colon condacts)
