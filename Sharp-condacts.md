@@ -30,3 +30,11 @@ WRITE "There is a lock"
 ```
 
 It's like _if key is carried then if flag fLocked is zero then write "...._
+
+Written the other way:
+
+```
+CARRIED# oKey ZERO# fLocked WRITE "You are carrying the key."
+WRITE "There is a lock"
+```
+
