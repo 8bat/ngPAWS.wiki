@@ -43,4 +43,23 @@ First entry will work if the player writes "CRY", but also f he/she writes "CRY 
 
 Note: as you see you allways have to specify verb and noun for an entry, if one of them is nor required you ut an underscore in place.
 
+### Sharp condition condacts
+
+For every condition condact like the one above (AT) there is another one with a trailing sharp sign (#). When using the sharp sign you are telling ngPAWS that the condition only affects next condact, and not the whole entry. So the following code will not display any text if fCount=0
+
+```
+NOTZERO fCount
+WRITE "TEXT 1"
+WRITE "TEXT 2"
+```
+
+But this one will display "TEXT 2"
+
+```
+NOTZERO# fCount
+WRITE "TEXT 1"
+WRITE "TEXT 2"
+```
+
+
 [Go to next chapter: Unattended events] (Unattended events)
