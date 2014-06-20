@@ -1,3 +1,17 @@
 **TRANSCRIPT**
 
-ngPAWS stores all text typed and responses in a transcript buffer. when the TRANSCRIPT condact is execited the buffer is shown in order to be able to copy it. Transcripts are useful for betatesting as betatesters can send the transcript to authors.
+ngPAWS stores all text typed and responses in a transcript buffer. when the TRANSCRIPT condact is executed the buffer is shown so the player can copy contents. 
+
+Transcripts are useful for betatesting as betatesters can send the transcript to authors.
+
+Betatesters can add comments to the transcript file by typing orders starting with sharp sign (#). So they can do something like this:
+
+```
+You can see a carpet.
+>TAKE CARPET
+You can't take that.
+>#It would be nice to be told why I cannot take the carpet.
+>
+```
+As you notice the game does not reply to that command starting by sharp sign, it only goes to transcript file, no turn passes, nothing happens in the game.
+
