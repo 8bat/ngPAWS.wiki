@@ -34,6 +34,10 @@ txtpaws can also be used to define multimedia resources in order to be used late
 * Location music: `##define msc loc1.ogg 1` where "1"  is the location number
 * Standalone music/sfx: `##define sfx roar.mp3 1` where "1" is any number, but different for every standalone music/sfx.
 
+In order for this identifiers to work fine you have to put the multimedia files in the "dat" folder at the location of the txp file. 
+
+Please notice that due to browser differences with music/sfx playing, not all browsers will accept mp3 or ogg files. ngPAWS takes this in consideration and if the browser is not supporting mp3 will try ogg file with same name, so if you want your game to play same music in different browsers, just add file in both formats in the _dat_ folder, and ngPAWS will do the hard work (you just need to define one of them). Have a look at the table [here](http://buzz.jaysalvat.com/documentation/sound/) for details about which modern browser suport which format.
+
 ### Where can I define identifiers?
 
 Anywhere in your code, whereas it's defined before it's used. So it's not limited to the section before /CTL in your code (but is recommended to group them)
