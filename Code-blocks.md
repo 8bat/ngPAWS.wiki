@@ -32,7 +32,7 @@ NOTZERO: fCount
 {
  PRINT fCount
  NEWLINE
- MINUS 100 1
+ MINUS fCount 1
 }
 ```
 
