@@ -7,4 +7,4 @@ See also:
 * [NOUN2](NOUN2)
 * [ADVERB](ADVERB)
 * [PREP](PREP)
-* [ADJECT](ADJECT)
+* [ADJECT1](ADJECT1)
