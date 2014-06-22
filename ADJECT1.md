@@ -1,4 +1,4 @@
-**ADJECT word**
+**ADJECT1 word**
 
 Succeeds if the adjective of the first noun in the current LS is word.
 
