@@ -6,5 +6,5 @@ See also:
 
 * [NOUN2](NOUN2)
 * [PREP](PREP)
-* [ADJECT](ADJECT)
+* [ADJECT1](ADJECT1)
 * [ADJECT2](ADJECT2)
