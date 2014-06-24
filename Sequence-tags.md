@@ -19,7 +19,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {LOCATION&#124;flagno} | displays the location description for location referred by flag flagno contents|
 | {MESSAGE&#124;flagno} | displays the message referred by flag flagno contents|
 | {SYSMESS&#124;flagno} | displays the system message referred by flag flagno contents|
-| {TEXTPIC&#124;sample.jpg} | draws image sample.jpg. Image must be at the "dat" folder.|
+| {TEXTPIC&#124;sample.jpg&#124;orientation} | draws image sample.jpg. Image must be at the "dat" folder. Check [TEXTPIC](TEXTPIC) condact to understand orientation parameter|
 | {ACTION&#124;examine key&#124;key} | Displays a link with text "key" that when clicked automatically sends the order "examine key"|
 | {RESTART&#124;restart} | displays a link with text "restart" that when clicked restarts the game|
 | {PROCESS&#124;value} | runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
