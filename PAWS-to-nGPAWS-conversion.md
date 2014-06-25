@@ -2,11 +2,13 @@ Some bulletpoints first:
 
 * Original PAWS used only 5 characters per word for word recognition, while Superglus/ngPAWS use 10.
 
-* Some old ZX Spectrum games ran out of messages, and programmer used system messages instead. PAW PC and Superglus added more system messages to the original ZX Spectrum PAWS, and now some old ZX Spectrum games are using for user purposes some system messages that are reserver in PAW PC, Superglus or ngPAWS.
+* Some old ZX Spectrum games ran out of user messages, and programmers used system messages instead. PAW PC and Superglus added more system messages to the original ZX Spectrum PAWS, and now some old ZX Spectrum games are using for user purposes some system messages that are reserved in PAW PC, Superglus or ngPAWS.
 
 * PAWS did not support as many object attributes as ngPAWS does, thus everything that affect the old attributes may be a cause of conflict. For instance, the way the flags 57 and 57 work now is different, so every access to those flags should be double-checked.
 
-* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons (as ANYKEY) or have changed their parameters (BEEP). Yo have all that information in the [Backwards compatibility](Backwards compatibility) page.
+* PAWS didn't have an specific attribute for light objects, just made object #0 be a light object by default. In ngPAWS object #0 will be light object if it has the attribute aLight set only.
+
+* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). Yo have all that information in the [Backwards compatibility](Backwards compatibility) page. 
 
 * Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player orders will just not be there, and the game may result a bit annoying for people used to recent games (too many "I can't do that" messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
 
@@ -47,22 +49,7 @@ SUBCHAR "]" "¿";
 
 As PAWS only recognized 5 characters per word, but ngPAWS does recognize 10, we need to fix the vocabulary. To do so, follow these bullet points:
 
-* Don't fix the words except that it's needed, just add the long version as synonyms. That's because some times the short version is used also in the processes, and if you replace the short version with the long one, then you will have to patch the processes too.
-
-So if you have 
-
-`LAUNC  128 verb`
-
-don't change it to:
-
-`LAUNCH  128 verb`
-
-but to 
-
-```
-LAUNC  128 verb
-LAUNCH  128 verb
-```
+* Don't fix the words except that it's needed, just add the long version as synonyms. That's because some times the short version is used also in the processes, and if you replace the short version with the long one, then you will have to patch the processes too. For instance in the processes you maye find "ADVERB SLOWL", so if you replace SLOWL with SLOWLY then you will have to fix the process also "ADVERB SLOWLY", if you just add SLOWLY as SLOWL synomyn, then you don't have to worry about processes.
 
 * If you are fixing a spanish game, or any other language where orders verb conjugation differ in imperative and infinitive, make sure you add both (for instance for spanish EMPUJ you need to add EMPUJAR but also EMPUJA).
 
@@ -92,9 +79,9 @@ You need to check the line that starts with /STX and remove the comment just aft
 
 Now that we have our game as code.txp, is time to check the game. Please have a look at the [Backwards compatibility](Backwards compatibility) tables. 
 
-Apart of that general information, you wil need to have special care with:
+Apart of that general information, you will need to take special care with:
 
-* ANYKEY condact: does nothing in ngPAWS so probably you won't see your game pausing as expected. You will have to replace it with [BLOCK](BLOCK) if it's really needed (or assume there will be no "press play any key" messages).
+* ANYKEY condact: it was difficult to implement in javascript so it is a little tricky. Try to check every use of it and if i doesn't work at some place considre replacing it it with [BLOCK](BLOCK).
 
 * Other condacts to check specially are:
 
@@ -102,7 +89,7 @@ Apart of that general information, you wil need to have special care with:
   * [GRAPHIC](GRAPHIC)(changes parameters and utility)
   * [EXTERN](EXTERN) (check what it is for if you don't know and you will understand how difficult is to fix it)
 
-* There are also other condacts that won't do anything, but you won't notice it (at least not too much): [INPUT](INPUT), [SAVEAT](SAVEAT), [BACKAT](BACKAT), [PRINTAT](PRINTAT), [RESET](RESET),[PROMPT](PROMPT), [PROTECT](PROTECT), [LINE](LINE), [MODE](MODE), [CHARSET](CHARSET),[BORDER](BORDER), [INK](INK), [PAPER](PAPER) and [TIME](TIME).
+* There are also other condacts that won't do anything, but you there won't be any warning  (at least not too much): [INPUT](INPUT), [SAVEAT](SAVEAT), [BACKAT](BACKAT), [PRINTAT](PRINTAT), [RESET](RESET),[PROMPT](PROMPT), [PROTECT](PROTECT), [LINE](LINE), [MODE](MODE), [CHARSET](CHARSET),[BORDER](BORDER), [INK](INK), [PAPER](PAPER) and [TIME](TIME).
 
 * Any process that check flags 56 or 57 will be wrong as flags 56 and 57 now contains also the object attributes but in a different way.
 
