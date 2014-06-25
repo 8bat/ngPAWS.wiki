@@ -83,7 +83,7 @@ If you want to convert a PAWS game into a ngPAWS game check this article [PAWS t
 |[END] (END)|YES||
 |[DONE] (DONE)|YES||
 |[OK] (OK)|YES||
-|[ANYKEY] (ANYKEY)|NO||
+|[ANYKEY] (ANYKEY)|PARTIAL|The implementation was difficult and now it's a bit tricky, check appearances and consider replacing with [BLOCK](BLOCK) or [SOFTBLOCK](SOFTBLOCK) if it doesn't work |
 |[SAVE] (SAVE)|YES||
 |[LOAD] (LOAD)|YES||
 |[TURNS] (TURNS)|YES||
@@ -227,6 +227,6 @@ If you want to convert a PAWS game into a ngPAWS game check this article [PAWS t
 |[RNDWRITE] (RNDWRITE)|YES||
 |[RNDWRITELN] (RNDWRITELN)|YES||
 |[WINSPLIT] (WINSPLIT)|NO||
-|[GETKEY] (GETKEY)|NO||
+|[GETKEY] (GETKEY)|PARTIAL|Implementation of this condact is very difficult in javascript and probably won't work in all cases, check it closely|
 
 
