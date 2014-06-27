@@ -1,6 +1,6 @@
-**FADEOUT channelno**
+**FADEOUT channelno value**
 
-Stops any sound being played in channel channelno. via a fade out of 2 seconds. If no sound was playing does nothing
+Stops any sound being played in channel channelno. via a fade out of "value" milliseconds. If no sound was playing it does nothing
 
 See also:
 
