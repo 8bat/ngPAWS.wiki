@@ -13,6 +13,7 @@
 * [PLACE](PLACE)
 * [SWAP](SWAP)
 * [PUTO](PUTO)
+* [SETWEIGHT](SETWEIGHT)
 
 ###Automatic
 
