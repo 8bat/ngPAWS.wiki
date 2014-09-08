@@ -7,7 +7,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | SEQUENCE TAG        | DESCRIPTION           |
 | ------------- |-------------|
 |{URL&#124;http://www.google.com &#124;google}|displays a link to Google with text "google", opens in a different tab|
-| {CLASS&#124;testclass&#124;hello} | displays "hello" using the "testclass" CSS class |
+| {CLASS&#124;testclass&#124;hello} | displays "hello" using the "testclass" class |
 | {STYLE&#124;display:block;margin:3px&#124;hello}| displays "hello" using the CSS inline style "display:block;margin:3px"|
 | {INK&#124;red&#124;hello} | displays "hello" using text color red. You can use any CSS color (either color names like red, blue, yellow or RGB described color like #77AA89). For details about color selection see: http://www.w3schools.com/cssref/css_colornames.asp and http://www.w3schools.com/cssref/css_colors.asp|
 | {PAPER&#124;blue&#124;texto} | displays "hello" using blue background color. Same rules for color than on INK applies.|
