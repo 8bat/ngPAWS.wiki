@@ -1,6 +1,6 @@
 **ACGE locno.**
 
-Succeeds if the number of current location is greater or equal than locno.
+Succeeds if the number of current player location is greater or equal than locno.
 
 See also:
 
