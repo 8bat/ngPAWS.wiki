@@ -1,4 +1,5 @@
-* [ANYKEY](ANYKEY) (deprecated)
-* [GETKEY](GETKEY) (deprecated)
+* [ANYKEY](ANYKEY) 
+* [GETKEY](GETKEY) 
 * [PAUSE](PAUSE)
 * [BLOCK](BLOCK)
+* [SOFTBLOCK](SOFTBLOCK)
