@@ -1,3 +1,3 @@
 **SYSMESS sysno.**
 
-Prints System Message sysno. 
+Prints system message sysno. 
