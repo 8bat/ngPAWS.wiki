@@ -1,6 +1,6 @@
 **NOTAT locno.**
 
-Succeeds if the current location is different to locno.
+Succeeds if player location is not locno.
 
 See also:
 
