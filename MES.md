@@ -1,3 +1,3 @@
 **MES mesno.**
 
-Prints Message mesno. 
+Prints message mesno. 
