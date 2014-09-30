@@ -1,6 +1,6 @@
 **ACGT locno.**
 
-Succeeds if the number of current location is greater than locno.
+Succeeds if the number of player current location is greater than locno.
 
 See also:
 
