@@ -1,6 +1,6 @@
 **PREP word**
 
-Succeeds if the preposition in the current LS is word.
+Succeeds if the preposition in the current sentence is word.
 
 See also:
 
