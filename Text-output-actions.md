@@ -27,4 +27,4 @@
 
 * [CLS](CLS)
 * [NEWLINE](NEWLINE)
-* [PROMPT](PROMPT)
+* [PROMPT](PROMPT) (deprecated)
