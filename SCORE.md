@@ -1,3 +1,3 @@
 **SCORE**
 
-System messages 21-22 "You have scored x%" is printed where x is Flag 30.
+System messages 21-22 are printed together with [flag 30](Flags) contents in order to show the string "You have scored x%."
