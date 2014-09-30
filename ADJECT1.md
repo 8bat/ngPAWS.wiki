@@ -1,6 +1,6 @@
 **ADJECT1 word**
 
-Succeeds if the adjective of the first noun in the current LS is word.
+Succeeds if the adjective of the first noun in the current order is word.
 
 See also:
 
