@@ -1,11 +1,18 @@
 **PRINT flagno.**
 
-The contents of Flag flagno. are displayed without leading or trailing spaces.  This is a very useful action.  
+The contents of Flag flagno. are displayed.
 
-Say flag 100 contained the number of coins carried by the player, then an entry in a process table of 
+Example:
 
-`WRITE "You have " `
-`PRINT 100 `
-`WRITE " gold coins." `
+If flag 100 contains the number of medals won by the player, then an entry in reponse table to count medals would be:
 
-could be used to display this to the player.
+```
+COUNT MEDALS
+ WRITE "You have won" 
+ PRINT 100 
+ WRITELN " medals." 
+```
+
+
+
+
