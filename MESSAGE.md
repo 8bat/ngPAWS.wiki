@@ -1,3 +1,3 @@
 **MESSAGE msno.**
 
-Prints Message mesno. , then carries out a [NEWLINE](NEWLINE) action.
+Prints message mesno. plus a carriage return.
