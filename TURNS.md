@@ -1,5 +1,5 @@
 **TURNS**
 
-System messages 17-20 "You have taken x turn(s)." is printed where x is:
+System messages 17-20  are shown in order to show the string "You have taken x turn(s)." where x is calculated as
 
-`Flag 31 + 256 x Flag 32`
+`[Flag 31](System flags) + 256 x [Flag 32](System flags)`
