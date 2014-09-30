@@ -1,6 +1,7 @@
 ### Quick links
 
 * [Home] (Home)
+* [Downloads] (Downloads)
 * [System flags](System flags)
 * [System messages](System messages)
 * [Condacts](Condacts)
