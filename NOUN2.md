@@ -1,6 +1,6 @@
 **NOUN2 word**
 
-Succeeds if the second noun in the current LS is word.
+Succeeds if the second noun in the current order is word.
 
 See also:
 
