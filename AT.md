@@ -1,6 +1,6 @@
 **AT locno.**
 
-Succeeds if the current location is the same as locno.
+Succeeds if player current location is locno.
 
 See also:
 
