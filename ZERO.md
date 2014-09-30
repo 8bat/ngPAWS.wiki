@@ -1,3 +1,3 @@
 **ZERO flagno.**
 
-Succeeds if Flag flagno. is set to zero.
+Succeeds if Flag flagno. value is zero.
