@@ -13,7 +13,7 @@
 * aFemale (object is female, this will affect start database messages)
 * aMale (object male, this will affect start database messages)
 * aNeuter (object is neuter, this will affect start database messages)
-* aPluralName (object is plural, this will affect start database messages)
+* aPlural (object is plural, this will affect start database messages)
 
 * aConcealed (object is hidden, so it won't be listed by LISTAT, LISTOBJ or LISTNPC, but all other condacts as PRESENT or ABSENT will detect it). Also, it won't be counted for [DOALL](DOALL) loops.
 * aScenery (at the moment there is no difference between aScenery and aConcealed)
