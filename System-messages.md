@@ -38,5 +38,5 @@ For notes about backwards compatibility with PAW and Superglus please see [backw
 |61| (deprecated)|
 |62| Like system message 6 but when the parser was unable to understand a single word.|
 |63-65|	 Used by [LISTNPC](LISTNPC) condact for listing NPCs.|
-|66|	 Used by [LISTAT](LISTAT) to list contains of transparent containers.|
+|66|	 Used by [LISTAT](LISTAT) to list contents of transparent containers.|
 |67|	 Used by [LISTAT](LISTAT) to list objects over a supporter object.|
