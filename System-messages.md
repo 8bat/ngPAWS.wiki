@@ -27,14 +27,23 @@ For notes about backwards compatibility with PAW and Superglus please see [backw
 |26| Message printed when trying to get an object out of scope.|
 |27| Message printed when trying to get more objects player can get. See [ABILITY](ABILITY) condact and [flag 37](system flags)|
 |28| Messsage printed in several situations when the player tries to use to interact with an object he/she doesn't have: You don't have that.|
-|23 and 29 | are the first of many messages produced by the object manipulating actions.|
+|29 | Printed when player tries to wear an object he/she is already wearing|
 |30 | the positive response expected by [END](END)and [QUIT](QUIT).|
 |31 | the negative response expected by [END](END)and [QUIT](QUIT).|
-|32 | produced when a screen full of text has appeared.|
+|32 | produced when a screen full of text has appeared (deprecated).|
 |33 | (deprecated)|
 |34 | (deprecated)|
 |35 | displayed when a timeout occurs|
-|36 to 45 | are more messages produced by the object manipulating actions.|
+|36| printed when player takes object: you take xxxx|
+|37| printed when player wears object: you put xxx on|
+|38| printed when player removes object: you take xxx off|
+|39| printed when player drops object: you drop xxx |
+|40| printed when player tries to wear a non wearable object: you can't put that on|
+|41| printed when player tries to remove a non wearable object: you can't take that off||
+|42| printed when player tries to remove object but he/she is carrying too many objects already. See [ABILITY](ABILITY) condact and [flag 37](system flags)|
+|43| printed when player tries to pick an object, but the weight of the object alone, or its weigth together with carried objects weights exceeds maximum allowed. See [ABILITY](ABILITY) condact and [flag 52](system flags)|
+|44| printed when user puts an object into a container: you put xxx in yyy|
+|45| printed in several cases when player tries to take some object out of a container but it´s not possible|
 |46 | the link between objects when listing continuously|
 |47 | the final link between the last two objects when listing|
 |48 | the termination of a list of objects (printed by both [LISTOBJ](LISTOBJ) and [LISTAT](LISTAT), so take care.)|
