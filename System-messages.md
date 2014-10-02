@@ -59,3 +59,4 @@ For notes about backwards compatibility with PAW and Superglus please see [backw
 |66|	 Used by [LISTAT](LISTAT) to list contents of transparent containers.|
 |67|	 Used by [LISTAT](LISTAT) to list objects over a supporter object.|
 |68|	 Similar to message 44, but for supporter objects: You put _ on xxxxx.|
+|69|	 Similar to message 45, but for supporter objects: You can't take _ from xxxxx.|
