@@ -21,7 +21,7 @@ For compatibility reasons ngPAWS does as PAWS, but in case you need more of any 
 
 Check this: [PAWS to nGPAWS conversion](PAWS to nGPAWS conversion)
 
-### Are you going to create a GUI?
+### Are you going to create a linux GUI?
 
 Maybe.
 
