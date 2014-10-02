@@ -10,7 +10,8 @@ printed and actions [NEWTEXT](NEWTEXT) [DONE](DONE) are performed.
 If Object objno. is not at the current location, but not carried, then system message 28 ("I don't have one of those.") 
 is printed and actions [NEWTEXT](NEWTEXT) [DONE](DONE) are performed.
 
-Otherwise the position of Object objno. is changed to Location locno. Flag 1 is decremented and system message 44 
-("The _ is in the"), a description of Object locno. and system message 51 (".") is printed.
+Otherwise the position of Object objno. is changed to Location locno. Flag 1 is decremented and system message 44 or 68 ("You put the _ in the " or "You put the _ on the ") is printed, then description of Object locno. and system message 51 (".") are printed.
+
+Note that system message 44 or 68 will be chosen depending on the type of object (68 for supporter objects, 44 for others).
 
 Note that PUTIN doesn't check if the object is present.
