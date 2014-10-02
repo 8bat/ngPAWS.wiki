@@ -47,7 +47,8 @@ For notes about backwards compatibility with PAW and Superglus please see [backw
 |46 | the link between objects when listing continuously|
 |47 | the final link between the last two objects when listing|
 |48 | the termination of a list of objects (printed by both [LISTOBJ](LISTOBJ) and [LISTAT](LISTAT), so take care.)|
-|49 and 50 | yet more object messages|
+|49| Message show when user tries to do something with an object nor carried.|
+|50 | Printed when users tries to remove an object he/she is not wearing|
 |51 | the termination for a compound sentence on [PUTIN](PUTIN) / [TAKEOUT](TAKEOUT) (and [AUTOP](AUTOP) / [AUTOT](AUTOT))|
 |52 | a final object message|
 |53 | message for [LISTAT](LISTAT) action if no objects found.|
