@@ -4,21 +4,29 @@ For notes about backwards compatibility with PAW and Superglus please see [backw
 
 
 
-|Systme message #| Function|
+|System message #| Function|
 |----------|------------|
 |0 | is used instead of the location description when it is dark.|
 |1 | is printed by LISTOBJ if at least one object is present.|
 |2 to 5 | (deprecated) |
-|6 | is produced by the parser when no further phrase can be understood.|
+|6 | is produced by the parser when no phrase can be understood.|
 |7 | is produced if no action was carried out (or [NOTDONE](NOTDONE) was) in Response when the Verb is < 14|
 |8 | is produced if no action was carried out (or [NOTDONE](NOTDONE) was) in Response when the Verb is > 13|
-|9 to 11 | are printed by the [END](END) action.|
+|9 | You are carrying ([INVEN](INVEN) action)|
+|10| Message shown on object lists when the object is worn "(worn)" |
+|11| Message shown on INVEN action when player is carrying nothing.|
 |12 | printed by [QUIT](QUIT)|
 |13 and 14 | are printed by the [END](END)action|
 |15 | the [OK](OK) action message.|
-|16 | (deprecated)|
-|17 to 20 | are the [TURNS](TURNS) action messages.|
-|21 and 22 | are the [SCORE](SCORE) action messages.|
+|16 | "Press any key" message for the [ANYKEY](ANYKEY) condact|
+|17 to 20 | are the [TURNS](TURNS) action messages : You have played xx turns.|
+|21 and 22 | are the [SCORE](SCORE) action messages: You have scored  xx%.|
+|23| Message printed when player tries to remove an object he is not wearing.|
+|24| Message used by several [condacts](condacts) to prevent player to do something with an object because he/she is wearing that object|
+|25| Message printed when player tries to take an object he/she already has.|
+|26| Message printed when trying to get an object out of scope.|
+|27| Message printed when trying to get more objects player can get. See [ABILITY](ABILITY) condact and [flag 37](system flags)|
+|28| Messsage printed in several situations when the player tries to use to interact with an object he/she doesn't have: You don't have that.|
 |23 and 29 | are the first of many messages produced by the object manipulating actions.|
 |30 | the positive response expected by [END](END)and [QUIT](QUIT).|
 |31 | the negative response expected by [END](END)and [QUIT](QUIT).|
