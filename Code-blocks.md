@@ -20,7 +20,7 @@ CARRIED# oKey
 }
 WRITE "There is a lock"
 ```
-That is, if the "CARRIED# oKey condition is successful, then all three actions in between the brackets are run.
+That is, if the "CARRIED# oKey condition is successful, then all three actions in between the curly brackets are run.
 
 * Please notice if one of the instructions is a normal condition (no sharp, no colon) and fails, then the entry is broken just there.
 
