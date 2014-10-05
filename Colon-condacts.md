@@ -1,4 +1,4 @@
-If you have not read [sharp condacts](sharp condacts) first, please do now.
+If you have not read [sharp condacts](sharp condacts) first, please do it first, then read colon condacts details.
 
 Colon condacts are condition codacts modifed with colon sufix:
 
