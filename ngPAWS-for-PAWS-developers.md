@@ -10,11 +10,13 @@ Here are some bulletpoints:
 ```
 #define flg fDragonIsDead 100
 #define loc lDragonslair 4
+#define obj oSword 5
 ...
 ...
 ...
 KILL DRAGON
  AT lDragonsLair
+ CARRIED oSword
  NOZTERO fDragonIsDead
  WRITELN "The Dragon is already dead."
  DONE
