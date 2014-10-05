@@ -15,6 +15,8 @@ NOTZERO: fCount MINUS fCOunt 1
 
 NOTZERO fCount is evaluated, and if successful, then MINUS fCOunt 1 is executed. Then NOTZERO fCount is evaluated, and if successful, then MINUS fCount 1 is executed, etc. Once the fCount value is zero, the condition will fail and PRINT fCount will be executed.
 
+Important: when using colon condacts, make sure the instruction after the conditions will eventually modify the object/flag/location/attribute/etc. checked by the condition in order for it to fail, cause otherwise the game will enter an endless loop and crash.
+
 There is a small chance for this to be useful like this, but you will realize it's power when checking the [code blocks](code blocks) section.
 
 **See also:**
