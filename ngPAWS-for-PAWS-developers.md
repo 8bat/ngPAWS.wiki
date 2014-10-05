@@ -29,6 +29,8 @@ KILL DRAGON
 #define pic DragonsLair.png 4
 ```
 
+Picture for location 0 will be used for dark rooms.
+
 * Object 0 is not a source of light. If you want it to be, assign the aLight attribute in the Objects Data section (ODT). 
 
 *  There are much more [object attributes](object attributes) in ngpaws than in PAWS. The original ones (container, wearable) are still there though.
