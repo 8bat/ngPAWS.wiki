@@ -10,7 +10,7 @@ WRITE "You are carrying the key."
 WRITE "There is a lock"
 ```
 
-You can also write this code like this, probably more clear:
+You can also write this code like this, what is probably clearer:
 
 ```
 CARRIED# oKey WRITE "You are carrying the key."
