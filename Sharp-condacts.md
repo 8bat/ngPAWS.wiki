@@ -19,6 +19,8 @@ WRITE "There is a lock"
 
 Cause it is as _if key carried then write "...._
 
+In this example "There is  lock" will be allways printed, no matter if the key is carried or not, but "You are carrying the key" will only be printed if key is carried.
+
 ### Notes
 * Sharp codacts can be queued one after the other so all the sharp condacts have to succeed in order for the action afterwards to be executed:
 
