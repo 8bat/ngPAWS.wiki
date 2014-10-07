@@ -11,6 +11,6 @@ you write
 Common uses of interrupt process are:
 
 * Changing music, play sfx, etc. based on randomness and player location
-* Making animated location images by using [TEXTPIC](TEXTPIC) condact, though this feature have probably been superseeded by the ability of using GIF animations.
+* Making animated location images by using [PICTUREAT](PICTUREAT) condact, though this feature have probably been superseeded by the ability of using GIF animations.
 * Making events happen depending on time, not on turns.
 
