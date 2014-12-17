@@ -1,6 +1,6 @@
 Welcome to the ngPAWS wiki. In the following pages you will find all the information needed to get your own adventure game working. Happy adventure!
 
-![Español](http://www.ngpaws.com/wikires/spanish.gif) [Click here for spanish documentation](spanish_home).
+![Español](http://www.ngpaws.com/wikires/spanish.gif) [Click here for spanish documentation](Inicio).
 
 This guide will teach you the basics of ngPAWS, it's recommended to read it before checking the tutorials. Please notice you don't need to learn nor understand everything in the guide at first sight, just have a look at it so when you read the tutorials everything looks clearer.
 
