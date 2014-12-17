@@ -9,3 +9,15 @@
 * [Object attributes ](object attributes )
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
+
+### Enlaces rápidos 
+
+* [Inicio] (Inicio)
+* [Descargas] (Descargas)
+* [Flags del sistema](Flags del sistema)
+* [Mensajes del sistema](Mensajes del sistema)
+* [Condactos](Condactos)
+* [Tags de secuencia](Tags de secuencia)
+* [Atributos de objeto](Atributos de objeto)
+* [Preguntas frecuentes](FAQ Español)
+* [Contacto y soporte] (Contacto y soporte)
