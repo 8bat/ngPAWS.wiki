@@ -10,7 +10,8 @@
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
 
-![Español](http://www.ngpaws.com/wikires/spanish.gif) ### Enlaces rápidos 
+
+### Enlaces rápidos ![Español](http://www.ngpaws.com/wikires/spanish.gif) 
 
 * [Inicio] (Inicio)
 * [Descargas] (Descargas)
