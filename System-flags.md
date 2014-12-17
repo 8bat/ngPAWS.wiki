@@ -2,7 +2,7 @@ System flags control the internals of the ngPAWS engine, have a look at them cau
 
 |Flag #| Function|
 |--------|-------|
-| 0 | When non zero indicates game is dark (see also object 0)|
+| 0 | When non zero indicates game is dark|
 | 1 | Holds quantity of objects player is carrying (but not wearing)|
 | 2 | Autodecremented when a location is described|
 | 3 | Autodecremented when a location is described and it's dark (Flag 0 not 0)|
