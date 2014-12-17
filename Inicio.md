@@ -46,7 +46,7 @@ Lo primero que debes saber es que no será tan fácil como esperas. Ahora que sa
 * [Conversión de PAWS a nGPAWS] (Conversión de PAWS a nGPAWS)
 * [Compatibildidad hacia atrás](Compatibildidad hacia atrás)
 
-### Creditos
+### Créditos
 
 Quiero agradecer...
 
