@@ -7,19 +7,30 @@ look at the next condact.  Otherwise the next entry is considered with the new L
 the PSI.  Because it overwrites the current LS it must be used only in a sub-response table, the table will 
 have form of:
 
-`*	*	PARSE			; Always do this entry`
-		`MESSAGE x		; "They don't understand"`
-		`DONE`
 
-`word	word	CondAct list		; Any phrase PSI understands`
+```
+_	_	PARSE			
+		WRITELN "I don't understand" ; No further LS or unparseable one
+		DONE
 
-`_	_	MESSAGE x		; as above or different message`
+word	word	CondAct list		; Any phrase NPC understands
 
-there will be two or more calling entries which will be similar to:
+_	_	WRITELN "I don't understand" ; or similar message for a LS that was parsed but didn't match any entry.
 
-`	SAY	name	SAME		pos 38	; Are they here?`
-			`PROCESS y		; Decode speech..`
-			`DONE			; LS destroyed so always DONE.`
+```
 
-	`SAY	name	MESSAGE	x	; "They are not here!"`
-			`DONE`
+There will be two or more calling entries which will be similar to:
+
+```
+SAY	name	
+ SAME	pos 38	; Is he/she here?
+ PROCESS y	; Decode speech...
+ DONE		; LS destroyed so always DONE
+
+SAY	name	
+ WRITELN "He is not here!"
+ DONE
+```
+
+
+Of course, any phrase the NPC can understand should have its vocabulary present in the vocabulary section.
