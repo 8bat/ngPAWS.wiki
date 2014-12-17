@@ -1,6 +1,11 @@
 Bienvenido al wiki de ngPAWS. En las siguientes páginas encontrarás toda la información necesaria para hacer funcionar tu propio juego de aventuras gráfico/textuales.
 
-Nota: la documentación en español está en construcción, y ahora mismo no existe prácticamente nada hecho. Sin embargo, dado que ngPAWS está fuertemente basado en Superglús, la documentación del Superglús es válida al 99%. Podeís encontrarla aquí: [aquí](http://www.caad.es/superglus)
+
+***
+
+_Nota: la documentación en español está en construcción, y ahora mismo no existe prácticamente nada hecho. Sin embargo, dado que ngPAWS está fuertemente basado en Superglús, la documentación del Superglús es válida al 99%. Podeís encontrarla [aquí](http://www.caad.es/superglus)._
+
+***
 
 A partir de aquí empieza la traducció de la documentación de ngpaws, que puede estar muy incompleta:
 
