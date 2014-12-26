@@ -1,6 +1,6 @@
 **SYNONYM verb noun**
 
-Replaces the curren sentence with the specified by verb noun.
+Replaces the curren sentence with the specified by verb noun. Useful for creating SYNONYM sentences rather than synonym words:
 
 Example:
 
@@ -13,3 +13,7 @@ PLAY ARCADE
  ....
 
 ```
+
+That example will work either if player types "PLAY ARCADE" or "INSERT COIN".
+
+
