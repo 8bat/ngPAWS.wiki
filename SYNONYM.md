@@ -5,9 +5,7 @@ Replaces the curren sentence with the specified by verb noun. Useful for creatin
 Example:
 
 ```
-INSERT COIN
- SYNONYM PLAY ARCADE
-
+INSERT COIN SYNONYM PLAY ARCADE
 PLAY ARCADE
  AT lArcadeMachineCorner
  ....
