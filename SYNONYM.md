@@ -5,13 +5,27 @@ Replaces the curren sentence with the specified by verb noun. Useful for creatin
 Example:
 
 ```
-INSERT COIN SYNONYM PLAY ARCADE
+INSERT COIN 
+ SYNONYM PLAY ARCADE
+
+PRESS START 
+ SYNONYM PLAY ARCADE
+
 PLAY ARCADE
  AT lArcadeMachineCorner
  ....
 
 ```
 
-That example will work either if player types "PLAY ARCADE" or "INSERT COIN".
+That example will work either if player types "PLAY ARCADE", "PRESS START" or "INSERT COIN".
 
+Some people would prefer to type that code like this:
 
+```
+INSERT COIN SYNONYM PLAY ARCADE
+PRESS START  SYNONYM PLAY ARCADE
+PLAY ARCADE
+ AT lArcadeMachineCorner
+ ....
+
+```
