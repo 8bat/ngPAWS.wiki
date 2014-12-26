@@ -14,6 +14,7 @@ PRESS START
 PLAY ARCADE
  AT lArcadeMachineCorner
  ....
+ DONE
 
 ```
 
@@ -27,5 +28,6 @@ PRESS START SYNONYM PLAY ARCADE
 PLAY ARCADE
  AT lArcadeMachineCorner
  ....
+ DONE
 
 ```
