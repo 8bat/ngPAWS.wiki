@@ -23,7 +23,7 @@ Some people would prefer to type that code like this:
 
 ```
 INSERT COIN SYNONYM PLAY ARCADE
-PRESS START  SYNONYM PLAY ARCADE
+PRESS START SYNONYM PLAY ARCADE
 PLAY ARCADE
  AT lArcadeMachineCorner
  ....
