@@ -22,27 +22,27 @@ Para notas sobre compatibilidad hacia atrás con PAW y Superglús tienes estes a
 |17 a 20 | Son los mensaje de la acción [TURNS](TURNS_ES) : Has jugado xx turno(s).|
 |21 y 22 | Son los mensajes para la acción  [SCORE](SCORE_ES) : Tu puntuacion es del xx%.|
 |23| Mensaje mostrado cuando el jugador trata de quitarse un objeto que no lleva puesto.|
-|24| Message used by several [condacts](condacts) to prevent player to do something with an object because he/she is wearing that object|
-|25| Message printed when player tries to take an object he/she already has.|
-|26| Message printed when trying to get an object out of scope.|
-|27| Message printed when trying to get more objects player can get. See [ABILITY](ABILITY) condact and [flag 37](system flags)|
-|28| Messsage printed in several situations when the player tries to use to interact with an object he/she doesn't have: You don't have that.|
-|29 | Printed when player tries to wear an object he/she is already wearing|
-|30 | the positive response expected by [END](END)and [QUIT](QUIT).|
-|31 | the negative response expected by [END](END)and [QUIT](QUIT).|
-|32 | produced when a screen full of text has appeared (deprecated).|
-|33 | (deprecated)|
-|34 | (deprecated)|
-|35 | displayed when a timeout occurs|
-|36| printed when player takes object: you take xxxx|
-|37| printed when player wears object: you put xxx on|
-|38| printed when player removes object: you take xxx off|
-|39| printed when player drops object: you drop xxx |
-|40| printed when player tries to wear a non wearable object: you can't put that on|
-|41| printed when player tries to remove a non wearable object: you can't take that off||
-|42| printed when player tries to remove object but he/she is carrying too many objects already. See [ABILITY](ABILITY) condact and [flag 37](system flags)|
-|43| printed when player tries to pick an object, but the weight of the object alone, or its weigth together with carried objects weights exceeds maximum allowed. See [ABILITY](ABILITY) condact and [flag 52](system flags)|
-|44| printed when user puts an object into a container: you put xxx in yyy|
+|24| Mensaje usado por varios [condactos](condactos) para evitar que el jugador haga algo con ese objeto mientras lo lleva puesto.|
+|25| Mensaje mostrado cuando el jugador trata de tomar un objeto que ya tiene.|
+|26| Mensaje mostrado cuando el jugador trata de tomar un objeto que no está accesible o simplemente no está presente.|
+|27| Mensaje mostrado cuando el jugador trata de tomar más objetos de los que puede llevar. Ver la acción [ABILITY](ABILITY_ES)y el [flag 37](flags del sistema)|
+|28| Mensaje mostrado en varias situaciones en las que el jugador trata de interactuar con un objeto que no tiene: No tienes eso.|
+|29 | Mostrado cuando el jugador trata de ponere un objeto que ya lleva puesto.|
+|30 | La respuesta positiva esperada por [END](END_ES) y [QUIT](QUIT_ES).|
+|31 | La respuesta negativa esperada por [END](END_ES) y [QUIT](QUIT_ES).|
+|32 | Mostrado cuando se llena la pantalla de texto (obsoleto).|
+|33 | (obsoleto)|
+|34 | (obsoleto)|
+|35 | Mostrado cuando ocurre un timeout|
+|36| Mostrado cuando el jugador toma un objeto: Tomas xxxx|
+|37| Mostrado cuando el jugador se pone un objeto: Te pones xxxx|
+|38| Mostrado cuando el jugador se quita un objeto:Te quitas xxxx|
+|39| Mostrado cuando el jugador deja un objeto: Dejas xxxx |
+|40| Mostrado cuando el jugador trata de ponerse un objeto que no es una prenda: : No te puedes poner eso|
+|41| Mostrado cuando el jugador trata de quitarse un objeto que no es una prenda: No te puedes quitar eso|
+|42| Mostrado cuando el jugador trata de quitarse un objeto pero ya lleva demasiadas cosas en las manos. Ver la acción [ABILITY](ABILITY_ES) y el [flag 37](flags del sistema)|
+|43| Mostrado cuando el jugador trata de tomar un objeto, pero el peso del objeto, o del objeto combinado con los objetos que el jugador ya lleva, excede del peso máximo soportado por el jugador. Ver la acción [ABILITY](ABILITY_ES) y el [flag 37](flags del sistema)|
+|44| Mostrado cuando el jugador pone un objeto en un contenedor o superficie: pones xxxx en yyyy|
 |45| printed in several cases when player tries to take some object out of a container but it´s not possible|
 |46 | the link between objects when listing continuously|
 |47 | the final link between the last two objects when listing|
