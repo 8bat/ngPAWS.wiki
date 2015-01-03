@@ -83,7 +83,7 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[END] (END_ES)|SI||
 |[DONE] (DONE_ES)|SI||
 |[OK] (OK_ES)|SI||
-|[ANYKEY] (ANYKEY_ES)|PARTIAL|The implementation was difficult and now it's a bit tricky, check appearances and consider replacing with [BLOCK](BLOCK_ES) or [SOFTBLOCK](SOFTBLOCK_ES) if it doesn't work |
+|[ANYKEY] (ANYKEY_ES)|PARCIAL|La implementación en Jacascript es complicada y ahora es un poco precaria. Comprueba cada aparición y si no fucniona bien considera utilizar [BLOCK](BLOCK_ES) o [SOFTBLOCK](SOFTBLOCK_ES)|
 |[SAVE] (SAVE_ES)|SI||
 |[LOAD] (LOAD_ES)|SI||
 |[TURNS] (TURNS_ES)|SI||
@@ -94,7 +94,7 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[AUTOD] (AUTOD_ES)|SI||
 |[AUTOW] (AUTOW_ES)|SI||
 |[AUTOR] (AUTOR_ES)|SI||
-|[PAUSE] (PAUSE_ES)|See notes|It works as in PAWS, but holds he game completely, so even music will stop|
+|[PAUSE] (PAUSE_ES)|Ver notas| Funciona como en PAWS, pero bloquea el juego completamente, por lo que hasta la música de fondo o sonidos se pararán|
 |[TIMEOUT] (TIMEOUT_ES)|SI||
 |[GOTO] (GOTO_ES)|SI||
 |[MESSAGE] (MESSAGE_ES)|SI||
@@ -120,13 +120,13 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[COPYFO] (COPYFO_ES)|SI||
 |[COPYFF] (COPYFF_ES)|SI||
 |[LISTOBJ] (LISTOBJ_ES)|SI||
-|[EXTERN] (EXTERN_ES)|See notes|Obviously it doesn't call machine code routines, it can call javascript code instead. Syntax has changed.|
+|[EXTERN] (EXTERN_ES)|Ver notas|Obviamente no funciona porque llama a código máquina de ZX Specturm El nuevo condacto usa javascript ensu luga y la sintaxis ha cambiado|
 |[RAMSAVE] (RAMSAVE_ES)|SI||
 |[RAMLOAD] (RAMLOAD_ES)|SI||
-|[BEEP] (BEEP_ES)|See notes|It plays sound files now, it has three parameters (channel, resource_id and iterations_ES)|
-|[PAPER] (PAPER_ES)|NO|It makes no sense, to be performed by CSS or escape sequences|
-|[INK] (INK_ES)|NO|It makes no sense, to be performed by CSS or escape sequences|
-|[BORDER] (BORDER_ES)|NO|It makes no sense, border does not exist (except that you create it using HTML/CSS_ES)|
+|[BEEP] (BEEP_ES)|Ver notas|Ahora reproduce ficheros de sonido y tiene tres parámetros en lugar de dos.|
+|[PAPER] (PAPER_ES)|NO|No tiene sentido, para ser aplicado por CSS o tags de secuencia|
+|[INK] (INK_ES)|NO|No tiene sentido, para ser aplicado por CSS o tags de secuencia|
+|[BORDER] (BORDER_ES)|NO|No tiene sentido, para ser aplicado y creado por CSS o tags de secuencia|
 |[PREP] (PREP_ES)|SI||
 |[NOUN2] (NOUN2_ES)|SI||
 |[ADJECT2] (ADJECT2_ES)|SI||
@@ -137,16 +137,16 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[PROCESS] (PROCESS_ES)|SI||
 |[SAME] (SAME_ES)|SI||
 |[MES] (MES_ES)|SI||
-|[CHARSET] (CHARSET_ES)|NO|You can use CSS styles and escape sequences|
+|[CHARSET] (CHARSET_ES)|NO|Puedes usar CSS para cambiar la fuente|
 |[NOTEQ] (NOTEQ_ES)|SI||
 |[NOTSAME] (NOTSAME_ES)|SI||
-|[MODE] (MODE_ES)|See notes|Flag 40 is changed, but it's value is ignored (flag use is deprecated_ES).|
-|[LINE] (LINE_ES)|NO|It makes no sense in html|
-|[TIME] (TIME_ES)|See notes|The flags are updated, but only first value is used. ngPAWS does not produce timeouts on ANYKEY or More..|
+|[MODE] (MODE_ES)|See notes|El flag 40 es modificado Flag 40 pero su uso es ignorado.|
+|[LINE] (LINE_ES)|NO|No tiene sentido en HTML|
+|[TIME] (TIME_ES)|See notes|Los flags son actualizados, pero solo el primer valor es usado, el otro es ignorado|
 |[PICTURE] (PICTURE_ES)|SI||
 |[DOALL] (DOALL_ES)|SI||
-|[PROMPT] (PROMPT_ES)|See notes|Flag 42 is changed, but it's value is ignored (flag use is deprecated_ES)|
-|[GRAPHIC] (GRAPHIC_ES)|See notes|Only 0-1, and works as a graphics on/off condact. Flag 29 is not affected |
+|[PROMPT] (PROMPT_ES)|Ver notas|Se cambia el Flag 42 pero su valor es ignorado|
+|[GRAPHIC] (GRAPHIC_ES)|Ver notas|Solo 0-1, y funciona como una condacto de gráficos on/off. El Flag no se ve afectado|
 |[ISNOTAT] (ISNOTAT_ES)|SI||
 |[WEIGH] (WEIGH_ES)|SI||
 |[PUTIN] (PUTIN_ES)|SI||
@@ -155,21 +155,21 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[ABILITY] (ABILITY_ES)|SI||
 |[WEIGHT] (WEIGHT_ES)|SI||
 |[RANDOM] (RANDOM_ES)|SI||
-|[INPUT] (INPUT_ES)|NO|It makes no sense in html|
-|[SAVEAT] (SAVEAT_ES)|NO|It makes no sense in html|
-|[BACKAT] (BACKAT_ES)|NO|It makes no sense in html|
-|[PRINTAT] (PRINTAT_ES)|NO|It makes no sense in html|
+|[INPUT] (INPUT_ES)|NO|No tiene sentido en HTML|
+|[SAVEAT] (SAVEAT_ES)|NO|No tiene sentido en HTML|
+|[BACKAT] (BACKAT_ES)|NO|No tiene sentido en HTML|
+|[PRINTAT] (PRINTAT_ES)|NO|No tiene sentido en HTML|
 |[WHATO] (WHATO_ES)|SI||
-|[RESET] (RESET_ES)|NO|For multi part games, not likely to be of any use anymore|
+|[RESET] (RESET_ES)|NO|Para juegos multiparte, probablemente innecesario actualmente|
 |[PUTO] (PUTO_ES)|SI||
 |[NOTDONE] (NOTDONE_ES)|SI||
 |[AUTOP] (AUTOP_ES)|SI||
 |[AUTOT] (AUTOT_ES)|SI||
 |[MOVE] (MOVE_ES)|SI||
-|[PROTECT] (PROTECT_ES)|NO|It makes no sense in html|
+|[PROTECT] (PROTECT_ES)|NO|No tiene sentido en HTML|
 
 
-|Superglus Condacts|STATUS|NOTES|
+|Condactos de Superglús|ESTADO|NOTAS|
 |-----------|-----------|----------|
 |[SOUND] (SOUND_ES)|SI||
 |[OZERO] (OZERO_ES)|SI||
@@ -178,7 +178,7 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[OCLEAR] (OCLEAR_ES)|SI||
 |[ISLIGHT] (ISLIGHT_ES)|SI||
 |[ISNOTLIGHT] (ISNOTLIGHT_ES)|SI||
-|[DEBUG] (DEBUG_ES)|NO|See [Debugging with the javascript console](Debugging with the javascript console_ES)|
+|[DEBUG] (DEBUG_ES)|NO|Ver [Depurando con la consola javascript](Depurando con la consola javascript)|
 |[WRITE] (WRITE_ES)|SI||
 |[TRANSCRIPT] (TRANSCRIPT_ES)|SI||
 |[VERSION] (VERSION_ES)|SI||
@@ -223,9 +223,9 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[WHATOX] (WHATOX_ES)|SI||
 |[WHATOX2] (WHATOX2_ES)|SI||
 |[ZONE] (ZONE_ES)|SI||
-|[STRETCH] (STRETCH_ES)|See notes|Pending|
+|[STRETCH] (STRETCH_ES)|Ver notas|Pendiente|
 |[RNDWRITE] (RNDWRITE_ES)|SI||
 |[RNDWRITELN] (RNDWRITELN_ES)|SI||
 |[WINSPLIT] (WINSPLIT_ES)|NO||
-|[GETKEY] (GETKEY_ES)|PARTIAL|Implementation of this condact is very difficult in javascript and probably won't work in all cases, check it closely|
+|[GETKEY] (GETKEY_ES)|PARTIAL|La implementación del condacto en javascript es muy difícil y probablemente no funcionará. Comprobar cada caso con detalle|
 
