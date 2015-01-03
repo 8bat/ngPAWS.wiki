@@ -178,7 +178,7 @@ Si quieres convetir un juego PAWS a ngPAWS echa un ojo al articulo "[Conversión
 |[OCLEAR] (OCLEAR_ES)|SI||
 |[ISLIGHT] (ISLIGHT_ES)|SI||
 |[ISNOTLIGHT] (ISNOTLIGHT_ES)|SI||
-|[DEBUG] (DEBUG_ES)|NO|Ver [Depurando con la consola javascript](Depurando con la consola javascript)|
+|[DEBUG] (DEBUG_ES)|NO|Ver [Depurando errores con la consola javascript](Depurando errores con la consola javascript)|
 |[WRITE] (WRITE_ES)|SI||
 |[TRANSCRIPT] (TRANSCRIPT_ES)|SI||
 |[VERSION] (VERSION_ES)|SI||
