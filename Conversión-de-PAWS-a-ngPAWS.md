@@ -55,48 +55,48 @@ Como PAWS solo reconocía 5 caracteres pero ngPAWS necesit 10, es necesario alar
 
 * Si no estás conpletamente seguro de una palabra (5 letras no te permiten reconocerlas)trata de encontrarla ene l fichero inp, probablemente hay una referencia a ella en  e código. También puedes mirar el tipo de palabra (probablemente saber si es un nombre, verbo, adjetivo, etc. puede ayudar)
 
-* **Fixing system messages**
+* **Arreglando los mensajes del sistema**
 
-ngPAWS uses more system messages than original PAWS, that may produce two side effects we have to fix:
+ngPAWS utiliza más mensajes que el PAW original, lo que puede provocar dos cosas:
 
-* A PAWS game will contain less than 66 system messages, ngPAWS needs to have at least those 66 messages (0-67). You can take the extra messages from ngPAWS start database.
+* Un juego de PAWS contiene menos de los 66 mensajes del sistema que tiene ngPAWS. Los mensajes que falten puedes extraerlos de la base de datos de inicio de ngPAWS.
 
-* Due to PAWS limits, some spectrum developers where using system messages as user messages (cause they ran out of user messages). If messages 54 and above are used by your game, and ngPAWS use those messages (54-67) as system messages, a conflict arises. You will need to move all system messages from 54 and above, and then look for all calls to [SYSMESS](SYSMESS) condact and patch the parameter as well.
+* Debido a los limites de PAWS, algunos programadores de Spectrum usaron mensajes del sistema como mensajes (porque se les acabaron los mensajes de usuario). Si los mensajes del sistema 54 y susperiores son usados por tu juego , y ngPAWS usa los mensajes 54-67, aparece un conflicto. Tendrás que mover manualmente esos mensajes a la tabla de mensajes de usauario (que en ngPAWS admite más de 25%) y luego buscar donde aparezcan las llamadas a los mensajes antiguos con [SYSMESS](SYSMESS) y sustituirlas con MESSAGE y el nuevo número del mensaje. Después, traernos los mensajes de la base de datos de ngpaws (punto anterior).
 
-* **Getting the code.txp file**
+* **Obteniendiendo el fichero code.txp **
 
-Once we have patched our file.inp file properly, we can export to ngPAWS format using inpaws again this way:
+Una vez parchado nuestro fichero fichero.inp, podemos exportar a ngPAWS usando inpaws así:
 
-`inpaws ct file.inp`
+`inpaws ct fichero.inp`
 
-That will return a file named file.inp.txp that we should rename as code.txp and use it as source for our game.
+Esto devolverá un fichero llamado fichero.inp.txp que debe ser renombrado como code.txp and y usado como código fuente para nuestra aventura:
 
-* **Patching the code.txp file**
+* **Parcheando el code.txp**
 
-You need to check the line that starts with /STX and remove the comment just after (so the line only contains /STX)
+Tienes que buscar la linea /STX y quitar el comentario que hay justo detrás para que ponga solo /STX.
 
-* **Things to check**
+* **Cosas a comprobar**
 
-Now that we have our game as code.txp, is time to check the game. Please have a look at the [Backwards compatibility](Backwards compatibility) tables. 
+Ahora que tenemos nuestro juego en ngPAWS , es hora de chequear el juego. EChale un ojo a la [Compatibilidad hacia atrás](Compatibilidad hacia atrás). 
 
-Apart of that general information, you will need to take special care with:
+Aparte de otras cosas generales, deberás tener especial cuuidado con: 
 
-* ANYKEY condact: it was difficult to implement in javascript so it is a little tricky. Try to check every use of it and if i doesn't work at some place considre replacing it it with [BLOCK](BLOCK).
+* Condacto ANYKEY : es dificil de implementar en javascript asi que ngPAWS lo hace de una manera un tanto precaria. Intenta comprobar cada uso del mismo y si no fucniona trata de usar  [BLOCK](BLOCK_ES) en su lugar.
 
-* Other condacts to check specially are:
+* Otros condactos a comprobar especialmente son:
 
-  * [BEEP](BEEP) (changes parameters)
-  * [GRAPHIC](GRAPHIC)(changes parameters and utility)
-  * [EXTERN](EXTERN) (check what it is for if you don't know and you will understand how difficult is to fix it)
+  * [BEEP](BEEP_ES) (sus parámetros cambian)
+  * [GRAPHIC](GRAPHIC_ES)(sus parámetros y uso cambian)
+  * [EXTERN](EXTERN_ES) (por su contenido diseñado explícitamente para el ZX Spectrum, portarlo no es posible )
 
-* There are also other condacts that won't do anything, but you there won't be any warning  (at least not too much): [INPUT](INPUT), [SAVEAT](SAVEAT), [BACKAT](BACKAT), [PRINTAT](PRINTAT), [RESET](RESET),[PROMPT](PROMPT), [PROTECT](PROTECT), [LINE](LINE), [MODE](MODE), [CHARSET](CHARSET),[BORDER](BORDER), [INK](INK), [PAPER](PAPER) and [TIME](TIME).
+* También hay otros condatos que no harán nada, pero no recibirás ningún aviso: : [INPUT](INPUT_ES), [SAVEAT](SAVEAT_ES), [BACKAT](BACKAT_ES), [PRINTAT](PRINTAT_ES), [RESET](RESET_ES),[PROMPT](PROMPT_ES), [PROTECT](PROTECT_ES), [LINE](LINE_ES), [MODE](MODE_ES), [CHARSET](CHARSET_ES),[BORDER](BORDER_ES), [INK](INK_ES), [PAPER](PAPER_ES) and [TIME](TIME_ES).
 
-* Any process that check flags 56 or 57 will be wrong as flags 56 and 57 now contains also the object attributes but in a different way.
+* Cualquier proceso que compruebe los flags 56 o 57 encontrarán diferentes datos (ver [mensajes del sistema](mensajes del sistema) y la definicion de los mismos en PAWS para entender la diferencia).
 
-*ngPAWS uses flag 12 as system flag. If the game was using flag 12 for some other use, there will be a conflict and you will have to fix it.
+*ngPAWS usa el flag 12 como flag del sistema. Si el juego usa el flag 12 para sus propios asuntos habrá un conflicto que hay que solucionar.
 
-* **Graphics**
+* **Gráficos**
 
-You can extract images from snapshots using PAWGR utility (http://www.caad.es/modulos.php?modulo=descarga&id=588) (page is in spanish, but tool is in english)
+Puedes extraer los gráficos del snapshot usando PAWGR (http://www.caad.es/modulos.php?modulo=descarga&id=588) 
 
-Please notice that images will be really small (256x192) and will save the whole Spectrum screen (so the bottom will many times be blank). I suggest using them as base for new images (larger, more colors, etc.)
+Eso sí, las imágenes extraidas son realmente pequeñas (256x192) y contienen la pantalla completa del Spectrum por lo que las filas de abajo estarán en blanco. Sugiero que las uses más como base para nuevos gráficos que tal cual, porque a resoluciones actuales serán casi como thumbnails.
