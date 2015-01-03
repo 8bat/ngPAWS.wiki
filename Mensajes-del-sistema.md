@@ -8,20 +8,20 @@ Para notas sobre compatibilidad hacia atrás con PAW y Superglús tienes estes a
 |----------|------------|
 |0 | aparece en lugar de la descripción de localidad si la localidad está oscura.|
 |1 | aparece si la lista escrita por [LISTBOBJ](LISTOBJ_ES) tiene al menos un objeto.|
-|2 to 5 | (deprecated) |
-|6 | is produced by the parser when no phrase can be understood.|
-|7 | is produced if no action was carried out (or [NOTDONE](NOTDONE) was) in Response when the Verb is < 14|
-|8 | is produced if no action was carried out (or [NOTDONE](NOTDONE) was) in Response when the Verb is > 13|
-|9 | You are carrying ([INVEN](INVEN) action)|
-|10| Message shown on object lists when the object is worn "(worn)" |
-|11| Message shown on INVEN action when player is carrying nothing.|
-|12 | printed by [QUIT](QUIT)|
-|13 and 14 | are printed by the [END](END)action|
-|15 | the [OK](OK) action message.|
-|16 | "Press any key" message for the [ANYKEY](ANYKEY) condact|
-|17 to 20 | are the [TURNS](TURNS) action messages : You have played xx turns.|
-|21 and 22 | are the [SCORE](SCORE) action messages: You have scored  xx%.|
-|23| Message printed when player tries to remove an object he is not wearing.|
+|2 to 5 | (obsoletos, no se usan) |
+|6 | aparece cuando el parser no puede entender nada de lo tecleado por el jugador.|
+|7 | aparece cuando no se ha ejecutado ningun acción (o se ejecutó [NOTDONE](NOTDONE_ES)) en la tabla de respuesta y el verbo es inferior al verbo 14|
+|8 | aparece cuando no se ha ejecutado ningun acción (o se ejecutó [NOTDONE](NOTDONE_ES)) en la tabla de respuesta y el verbo es superior o igual al verbo 14|
+|9 | Llevas (acción [INVEN](INVEN_ES) )|
+|10 | Mensaje mostrado al listar objetos si el objeto lo llevamos puesto "(puesto)" |
+|11 | Mensaje mostrado por la acción INVEN cuando el jugador no lleva nada.|
+|12 | Mostrado por [QUIT](QUIT_ES)|
+|13 y 14 | mostrados por la acción [END](END_ES)|
+|15 | El mensaje de la acción [OK](OK_ES).|
+|16 | "Pulsa una tecla", el mensaje para la acción [ANYKEY](ANYKEY_ES)|
+|17 a 20 | Son los mensaje de la acción [TURNS](TURNS_ES) : Has jugado xx turno(s).|
+|21 y 22 | Son los mensajes para la acción  [SCORE](SCORE_ES) : Tu puntuacion es del xx%.|
+|23| Mensaje mostrado cuando el jugador trata de quitarse un objeto que no lleva puesto.|
 |24| Message used by several [condacts](condacts) to prevent player to do something with an object because he/she is wearing that object|
 |25| Message printed when player tries to take an object he/she already has.|
 |26| Message printed when trying to get an object out of scope.|
