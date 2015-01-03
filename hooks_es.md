@@ -74,18 +74,23 @@ Este hook es llamado cada vez que se pulsa una tecla, por lo que es muy potente 
 
 **var h_code = function (str)**
 
-This is a special hook as is the back link from reponse/processes code to javascript. It is colled whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
+Este es un hook muy especial, porque permite un enlace hacia atrñas desde la tabla de respuestas/procesos hacia javascript.
 
-* HOOK "RESPONSE_START" -> At the beginning of the response table
-* HOOK "RESPONSE_USER" -> At the point in response table where the writer reponses are entered
-* HOOK "RESPONSE_DEFAULT_START" -> At the point in the reponse table where the default reponses start
-* HOOK "RESPONSE_DEFAULT_END" -> At the end of the reponse table (after the default reponses)
-* HOOK "PRO1" -> At the start of process 1
-* HOOK "PRO2" -> At the start of process 2
+Es le llama cada vez que en dichas tablas aparece el condacto HOOK, seguido de un string, que se recibe como parámetro. Por ejemplo si en la tabla hay un HOOK "HELLO" se recibirá el parámetro "HELLO" en este hook. Puede utilizarse desde librerías plugin, para implementar algunas respuestas o comportamientos en las tablas de respuesta, al margen del código propiamente ngPAWS.
 
-Please notice that though there are some predefined code hooks in the start database, the writer or a programmer colleague can enter their own javascript code anywhere just by calling HOOK "something" and provide an implementation in the h_code hook. Though that can be also done using the [EXTERN](EXTERN) condact, the HOOK condact is more powerful.
+Por ejemplo una librería que implemente una manera de mezclar objetos que son liquidos, puede implementar sus propias respuetas en javascript mediante este hook.
 
-### Chaining hooks
+Notese que hay varias llamadas ya en la base de datos de inicio, aunque ninguna hace nada:
 
-It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
+
+* HOOK "RESPONSE_START" -> Al principio de la tabla de respuestas
+* HOOK "RESPONSE_USER" -> En la zona de la tabla de respuestas donde las respuestas el programador empiezan
+* HOOK "RESPONSE_DEFAULT_START" -> En la zona de la tabla de respuestas donde las respuestas por defecto empiezan
+* HOOK "RESPONSE_DEFAULT_END" -> Al final de la tabla de respuestas
+* HOOK "PRO1" -> Al principio del proceso 1
+* HOOK "PRO2" -> Al principio del proceso 2
+
+### Hooks en cadena
+
+Es posible que varias librerías usen el mismo hook para sus funciones, siempre que cada nueva librería, llame al hook que se encontró al ejecutarse, de la manera que se ve en el código al principio de esta página.
 
