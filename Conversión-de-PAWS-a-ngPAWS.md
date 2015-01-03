@@ -51,9 +51,9 @@ Como PAWS solo reconocía 5 caracteres pero ngPAWS necesit 10, es necesario alar
 
 * No arregles las palabras excepto si es necesario, simplemente añade sinónimos con el mismo número y tipo de palabra. Esto es así porque a veces la palabra es también usada en los procesos, y si reemplazas la version corta (CALEN) por la larga (CALENDARIO) al final dará error donde ponía "MIRAR CALEN". Solo reemplazalas si hacerlo genera una ambigüedad.
 
-* If you are fixing a spanish game, or any other language where orders verb conjugation differ in imperative and infinitive, make sure you add both (for instance for spanish EMPUJ you need to add EMPUJAR but also EMPUJA).
+* Si estás convirtiendo un juego en español, o cualquier otro idioma donde la conjugación del verbo difiere en imperativo e infinitico, asegúrate de añadir ambos:  (por ejemplo para EMPUJ deberás añadir EMPUJAR y EMPUJA).
 
-* If you are not completely sure about a word (5 characters is not enough for you to recognize the word) try to find it in the input file, probably there will be a reference to it somewhere in the code. Also, check the word type (probably knowing if it's a verb or a noun will help)
+* Si no estás conpletamente seguro de una palabra (5 letras no te permiten reconocerlas)trata de encontrarla ene l fichero inp, probablemente hay una referencia a ella en  e código. También puedes mirar el tipo de palabra (probablemente saber si es un nombre, verbo, adjetivo, etc. puede ayudar)
 
 * **Fixing system messages**
 
