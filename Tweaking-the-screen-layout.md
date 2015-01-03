@@ -18,5 +18,7 @@ This is the way the layout looks when there is no picture:
 
 For instance you can change CSS so the graphic zone is left and the text is right, but then you have to change the half_text, all_text, hidden and half_graphics classes accordignly (i.e. affect to width, not height).
 
+Also, we can add our own DIVs to the HTML file while we keep the original ones. Think in a layout like this where the side DIVs are used for displaying some fancy graphics, or (if you you know how to use javascript) to display something else like a graphic view of the inventory or whatever:
 
+![ngpaws layout 3](http://www.ngpaws.com/wikires/ngpaws_layout3.png)
 
