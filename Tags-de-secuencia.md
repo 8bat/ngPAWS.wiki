@@ -24,13 +24,13 @@ Aquí hay una tabla con las diferentes tags de secuencia disponibles, cada una i
 | {RESTART&#124;reiniciar} | Muestra un link con el texto "reiniciar" que al pulsarlo se reinicia el juego|
 | {PROCESS&#124;valor} | Ejecuta el proceso de número "valor". Tengase en cuenta que no es recomendable que el proceso imprima ningún texto dardo que será mostrado antes de que el mensaje que contenía el tag de secuencia es escrito. El uso habitual de esta acción es asegurarse de que cada vez que un determinado mensaje es escrito alguna acción es ejecutada también.|
 | {EXTERN&#124;ACCsave()&#124;GRABAR} | muestra un linke "GRABAR" que lanza el javascript "ACCSave()". Si sabes como funciona javscript puedes poner cualquier código para ser ejecutado al lanzar el link, o puedes añadir nuevas funcionalidades usando librerias (ver [ampliando ngPAWS](ampliando ngPAWS))|
-| {OPRO}| It's replaced by the pronoun that may referr the currently referenced object. In general is used for sentences like "You don't think punching {OPRO} is a good idea", where {OPRO} would be replaced by him/her/it/them depending on [object attributes](object attributes) (aMale, aFemale/aNeuter/aPlural).
+| {OPRO}| Es reemplazado por el pronombre correspondiente al objeto referenciado por la frase actual. En españolo no tiene mucho uso, pero en inglés es usado profusamente.
 
-Notes:
+Notas:
 
-* Sequence tags can be nested, what means if for instance we want yellow background and red text we can do:
+* Las secuencias de escape pueden anidarse, así por ejemplo si queremos un texto con fondo amarillo y texto rojo podemos hacer esto:
 
-{PAPER|yellow|{INK|red|hello}} that is nesting {INK|red|hello} into  {PAPER|yellow|_____}.
+{PAPER|yellow|{INK|red|hola}} que es anidar {INK|red|hola} dentro de {PAPER|yellow|_____}.
 
-* If you know how to program in javascript (or someone else can help you), you can create your own sequence tags. Plase see the [hooks](hooks) section in order to know how.
+* Si sabes programar en javascript, o conoces a alguien quesepa, puedes crear tus propios tags de secuencia. Por favor mira la seccion [hooks](hooks_es) para saber como.
 
