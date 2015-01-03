@@ -43,20 +43,20 @@ Para notas sobre compatibilidad hacia atrás con PAW y Superglús tienes estes a
 |42| Mostrado cuando el jugador trata de quitarse un objeto pero ya lleva demasiadas cosas en las manos. Ver la acción [ABILITY](ABILITY_ES) y el [flag 37](flags del sistema)|
 |43| Mostrado cuando el jugador trata de tomar un objeto, pero el peso del objeto, o del objeto combinado con los objetos que el jugador ya lleva, excede del peso máximo soportado por el jugador. Ver la acción [ABILITY](ABILITY_ES) y el [flag 37](flags del sistema)|
 |44| Mostrado cuando el jugador pone un objeto en un contenedor o superficie: pones xxxx en yyyy|
-|45| printed in several cases when player tries to take some object out of a container but it´s not possible|
-|46 | the link between objects when listing continuously|
-|47 | the final link between the last two objects when listing|
-|48 | the termination of a list of objects (printed by both [LISTOBJ](LISTOBJ) and [LISTAT](LISTAT), so take care.)|
-|49| Message show when user tries to do something with an object nor carried.|
-|50 | Printed when users tries to remove an object he/she is not wearing|
-|51 | the termination for a compound sentence on [PUTIN](PUTIN) / [TAKEOUT](TAKEOUT) (and [AUTOP](AUTOP) / [AUTOT](AUTOT))|
-|52 | a final object message|
-|53 | message for [LISTAT](LISTAT) action if no objects found.|
-|54-60 | used for several save/restore game actions|
-|61| (deprecated)|
-|62| Like system message 6 but when the parser was unable to understand a single word.|
-|63-65|	 Used by [LISTNPC](LISTNPC) condact for listing NPCs.|
-|66|	 Used by [LISTAT](LISTAT) to list contents of transparent containers.|
-|67|	 Used by [LISTAT](LISTAT) to list objects over a supporter object.|
-|68|	 Similar to message 44, but for supporter objects: You put _ on xxxxx.|
-|69|	 Similar to message 45, but for supporter objects: You can't take _ from xxxxx.|
+|45| Mostrado en varios casos en los que el jugador trata de sacar algo de un contendor o tomarlo de una superficie y no es posible|
+|46 | el nexo de unión en las listas de objetos cuando se listan en una sola fila (generalmente una coma)|
+|47 | el nexo de unión entre los dos últimos elementos de una lista ("y")|
+|48 | la terminación de una lista de objetos (usado por [LISTOBJ](LISTOBJ_ES) y [LISTAT](LISTAT_ES))|
+|49|  Mensaje mostrado cuando el usuario trata de hacer algo con un objeto que no lleva.|
+|50 | Mostrado cuando el jugador trata de quitarse un objeto que no lleva puesto.|
+|51 | La terminación para una frase compuesta en [PUTIN](PUTIN_ES) / [TAKEOUT](TAKEOUT_ES) and [AUTOP](AUTOP_ES) / [AUTOT](AUTOT_ES))|
+|52 | Fin de frase para los mensajes que empiezan por el 51|
+|53 | Mensaje para [LISTAT](LISTAT_ES) si no hay objetos.|
+|54-60 | Varios mensajes para las acciones de LOAD/SAVE|
+|61| (obsoleto)|
+|62| Mensaje similar al mensaje 6, pero para cuando el parser no solo no entendio ninguna frase, sino que fue incapaz de entender una sola palabra.|
+|63-65|	 Usados por  [LISTNPC](LISTNPC_ES) para listar NPCs.|
+|66| Usado por [LISTAT](LISTAT_ES) para listar los contenidos de contenedores transparentes: "dentro puedes ver"|
+|67| Usado por [LISTAT](LISTAT_ES) para listar los objetos sobre superficies: "encima puede ver"|
+|68| Similar al mensaje 44, pero para objetos superficie: Pones xxxx sobre yyyy|
+|69| Similar al mensaje 45, pero para objetos superficies: No puedes coger xxxx de encima de yyyy.|
