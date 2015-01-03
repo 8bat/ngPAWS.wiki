@@ -40,7 +40,7 @@ Tenemos dos tutoriales para ngPAWS: el tutorial básico, basado en el tutorial o
 Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, pero para ello es necesario saber programar en javascript. Si eres nuevo en ngPAWS olvídate de esto por ahora, porque es muy probable que no lo necesites nunca.
 
 * [Creando tus propios condactos](Creando tus propios condactos) (se necesita saber javascript)
-* [Expandiendo las librerías de ngPAWS](Expandiendo las librerías de ngPAWS) (se necesita saber javascript)
+* [Expandiendo ngPAWS](Expandiendo ngPAWS) (se necesita saber javascript)
 * [Ganchos](Ganchos) (se necesita saber javascript)
 * [Cambiando la configuración de la pantalla] (Cambiando la configuración de la pantalla) (se necesita saber CSS)
 
