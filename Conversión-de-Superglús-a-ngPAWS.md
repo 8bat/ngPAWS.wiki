@@ -12,8 +12,6 @@ La conversión de juegos hechos con Superglús a ngPAWS es casi directa, pero la
 
 * Formatos de sonido: ngPAWS necesita tener los ficheros de sonido en formato ogg y mp3 (cada fichero debe tener el mismo nombre y las dos extensiones, dado que algunos navegadores soportan ogg y otros mp3).
 
-* Formatos de imagen: las imagenes jpg y png soportadas por Superglús pasan sin problemas a ngPAWS. ngPAWS soporta además GIF (incluso GIFs animados).
-
 * Todos los parámetros de formato de texto que se ponían en la primera sección de Superglús no valen para ngPAWS, se hace todo por CSS.
 
 * ngPAWS tiene nuevos atributos de objeto, y su librería base a veces hace referencia a los mismos para determinar como hacer ciertas cosas, en concreto es importante diferenciar género y número. Por eso es importante repasar la lista de objetos y si alguno es femenino, plural o ambas cosas, ponerle los atributos correctos (aPlural, aFemale o ambos) para evitar ver mensajes como  "Dejas un llave." al entender ngPAWS que por defecto los objetos son singular y neutro. Con los masculinos no hay graves problemas porque en español el neutro es idéntico al masculino. Si la aventura estuviera en inglés (hasta donde yo se no hay ninguna pero bueno) sería importante también marcar el masculino aMale para evitar que objetos o NPCs masculinos fueran referenciados por "IT" en lugar de "HIM".
