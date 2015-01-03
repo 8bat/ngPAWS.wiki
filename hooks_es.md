@@ -92,5 +92,5 @@ Notese que hay varias llamadas ya en la base de datos de inicio, aunque ninguna 
 
 ### Hooks en cadena
 
-Es posible que varias librerías usen el mismo hook para sus funciones, siempre que cada nueva librería, llame al hook que se encontró al ejecutarse, de la manera que se ve en el código al principio de esta página.
+Es posible que varias librerías usen el mismo hook para sus funciones, siempre que cada nueva librería, llame al hook que se encontró al ejecutarse, de la manera que se ve en el código al principio de esta página. Si una librería no lo hiciera así, es posible que otras librerías que usen el mismo hook y se carguen antes no funcionen.
 
