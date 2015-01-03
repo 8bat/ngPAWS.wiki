@@ -41,7 +41,7 @@ Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, per
 
 * [Creando tus propios condactos](Creando tus propios condactos) (se necesita saber javascript)
 * [Expandiendo ngPAWS](Expandiendo ngPAWS) (se necesita saber javascript)
-* [Ganchos](Ganchos) (se necesita saber javascript)
+* [Hooks](hooks_es) (se necesita saber javascript)
 * [Cambiando la configuración de la pantalla] (Cambiando la configuración de la pantalla) (se necesita saber CSS)
 
 ### Quiero portar un antiguo juego de ZX Spectrum...
