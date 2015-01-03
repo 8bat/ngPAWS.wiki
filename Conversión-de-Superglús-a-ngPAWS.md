@@ -1,0 +1,20 @@
+La conversión de juegos hechos con Superglús a ngPAWS es casi directa, pero lamentablemente hay algunas cosas a tener en cuenta que no ha sido posible replicar en ngPAWS y sí tenía Superglús. Estos son los puntos a examinar:
+
+* Condacto ANYKEY: en general debería funcionar bien, aunque hay determinados casos, en los que el ANYKEY pueda estar tras una condición y tras otro ANYKEY donde podría no funcionar bien. Tras compilar comprobar todos los casos en los que se usaba para ver que va bien. Si algo no va bien quizá sea mejor cambiarlo por [BLOCK](BLOCK_ES) o [SOFTBLOCK](SOFTBLOCK_ES).
+
+* Condacto PAUSE: realiza la pausa, pero para el juego 100%, música o efectos sonando incluidos, por lo que no vale para temporizaciones de intros y cosas similares.
+
+* Condacto DEBUG: no está soportado, pero no hace ninguna falta, el depurador de la consola de los navegadores Chrome, Firefox, Explorer, etc. es mil veces más potente que el de Superglús.
+
+* Condacto GETKEY: se verá afectado por lo mismo que ANYKEY pero es aún más difícil que funcione. Si lo usáis, probar bien cada caso. La alternativa viene por el uso del condacto [COMMAND](COMMAND_ES) para esconder el input, y del [hook](hooks_es) h_keydown. Es complejo pero por suerte no es un condacto muy usado. 
+
+* Secuencias de escape: ngPAWS no soporta ninguna secuencia de escape de Superglús, excepto el carácter de subrayado (_), todos los demás se mostrarán tal cual. Conviene repasar todos los mensajes y writes para detectarlos y substituirlos por [tags de secuencia](tags de secuencia). Afortunadamente al compilar ngPAWS genera un fichero spellcheck que contiene todos los textos de la aventura, por lo que buscarlos es fácil.
+
+* Formatos de sonido: ngPAWS necesita tener los ficheros de sonido en formato ogg y mp3 (cada fichero debe tener el mismo nombre y las dos extensiones, dado que algunos navegadores soportan ogg y otros mp3).
+
+* Formatos de imagen: las imagenes jpg y png soportadas por Superglús pasan sin problemas a ngPAWS. ngPAWS soporta además GIF (incluso GIFs animados).
+
+* Todos los parámetros de formato de texto que se ponían en la primera sección de Superglús no valen para ngPAWS, se hace todo por CSS.
+
+* ngPAWS tiene nuevos atributos de objeto, y su librería base a veces hace referencia a los mismos para determinar como hacer ciertas cosas, en concreto es importante diferenciar género y número. Por eso es importante repasar la lista de objetos y si alguno es femenino, plural o ambas cosas, ponerle los atributos correctos (aPlural, aFemale o ambos) para evitar ver mensajes como  "Dejas un llave." al entender ngPAWS que por defecto los objetos son singular y neutro. Con los masculinos no hay graves problemas porque en español el neutro es idéntico al masculino. Si la aventura estuviera en inglés (hasta donde yo se no hay ninguna pero bueno) sería importante también marcar el masculino aMale para evitar que objetos o NPCs masculinos fueran referenciados por "IT" en lugar de "HIM".
+
