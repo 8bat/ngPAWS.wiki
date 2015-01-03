@@ -10,7 +10,7 @@ As you see there is a 5% intentionally left.
 
 If you know how to work with CSS, you can change everything in the css file and thus manage to change colors, backgrounds, etc. but you need to know one important thing:
 
-When ngPAWS finds there is no text in a given location, it will assign the class "hidden" to the graphics DIV, and the class "all_text" to the text DIV. If there is a picture, the "half_text" class will be assigned to the text DIV and the "half_graphics" class to the graphics windows. So in case you need to change anyhting make sure those classes, some of them not used in the index.html file, are updated as well.
+When ngPAWS finds there is no picture in a given location, it will assign the class "hidden" to the graphics DIV, and the class "all_text" to the text DIV. If there is a picture, the "half_text" class will be assigned to the text DIV and the "half_graphics" class to the graphics windows. So in case you need to change anyhting make sure those classes, some of them not used in the index.html file, are updated as well.
 
 This is the way the layout looks when there is no picture: 
 
