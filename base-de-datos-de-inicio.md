@@ -29,45 +29,79 @@ Algunas notas sobre el vocabulario:
 
 * Puedes dejar huecos en el vocabulario, es decir, no es necesario que los números del mismo sean consecutivos.
 
-### The system messages section (STX)
+### Los mensajes del sistema (/STX)
 
-The system messages section is a list of texts starting by a slash and a number, defining the message number. Is not usual nor recommended to add more system messages that those that already exist, but you can change them to fit your game needs (in order to make them less or more serious, more funny, etc. depending on your game style). System message numbers don't need to be consecutive.
+Los mensajes del sistema son una serie de mensajes comenzando por un caracter "/" y un número, que definen el número de mensaje. Se trata de respuestas por defecto del sistema, en general heredadas de PAW y otros sistemas anteriores. Puedes modificarlos si crees que son demasiado serios o demasiado poco serios, o que simplemente no encajan con el tono de tu aventura, pero asegurate de que mantienen el sentido.
 
-### The user messages section (MTX)
+Normalmente no tiene sentido añadir más mensajes del sistema que los que hay, de hecho es poco recomendable porque podrían entrar en conflicto con futuras expansiones de ngPAWS.
 
-In a similar way to system messages, they must be consecutive. User messages is a legacy feature that will not be used too much in ngPAWS, now if you want to write  a text as a response you can do it directly
+### Los mensajes de usuario (/MTX)
+
+Son mensajes como los anteriores pero que pueden ser definidos por el usuario. En realidad este legado de PAWS es muy poco usado en ngpAWS, porque puedes hacer directamente WRITE:
 
 `WRITE "You open the door."`
 
-before, you had to create a user message  "message 50 = You open the door" and the print it:
+Antes, definias el mensaje 50 en la tabla de mensajes, y luego ponías:
 
 `MESSAGE 50`
 
-Message numbers don't need to be consecutive.
+En cualquier caso, hoy en día aún hay casos en los que puede ser útil un mensaje de este tipo, pero no es el momento de explicarlo, por ser bastante avanzado.
 
-### The objects texts section (OTX)
+Los números de mensajes no tienen por que ser consecutivos, puede haber huecos.
 
-Similar to messages sections, but referred to the objects, this section contains the way the objects will be listed when appearing in a location, inventory, or as part of a system message. In this case the numbers must be consecutive (there should be no gaps among objects).
+### La seccion de objetos (/OTX)
 
-### The locations section (LTX)
-
-Similar to messages sections, but referred to the locations, this section contains the way the locations are described when the players enter each of them. In this case the numbers must be consecutive (there should be no gaps among locations).
-
-### The connections section (CON)
-
-This section details the connections existing when the game starts. Basically there will be a list of locations similar to the one in the LTX section, but for every location instead of the description you will find a list of directions and destination locations:
+Es similar a las secciones de mensajes, pero los textos se refieren a cada objeto, quedando así los objetos numerados.
 
 ```
+/0
+una antorcha
 /1
-NORTH 7
-EAST 2
-
-/2
-WEST 1
-
-/7
-S 1
+una caja
 ```
+
+En este caso NO puede haber huecos en el listado, los números deben ser consecutivos
+
+### La sección de localidades (/LTX)
+
+Similar a las secciones anteriores, pero para los textos de las localidades, que igualmente quedan numeradas y no puede haber huecos.
+
+```
+/0
+Estás en tu casa, puedes ver una puerta al este.
+/1
+Estás en tu jardín, puedes ver la puerta de entrada al oeste.
+```
+
+Importante: los objetos que son contenedores (una caja) o superficies (una mesa) utilizan la localidad de igual número para depositar los objetos que tienen dentro o encima. Es por eso que no debe usarse como localidad, aquellas que compartan número con un objeto de ese tipo, o todo objeto puesto en el contenedor o superficie aparecería allí. Como "no usar un número de localidad es incompatible con que los números sean consecutivos, simplemente definiremos una localidad "en blanco". Por ejemplo en los casos anteriores el objeto "caja" es el objeto 1, y la localida 1 es el jardín. Si lo dejaramos así todo lo que metieramos en la caja aparecería en el jardín. Lo que hacemos es "saltarnos" la localida 1 así:
+
+```
+/0
+Estás en tu casa, puedes ver una puerta al este.
+/1
+/2
+Estás en tu jardín, puedes ver la puerta de entrada al oeste.
+```
+
+### La sección de conexiones (/CON)
+
+Esta seccion detalla las conexiones existentes entre localidades al inicio del juego (luego pueden cambiarse si por ejemplo abrimos una puerta o dinamitamos una pared).
+
+La seccion es similar a la de localidades, excepto que tras cada número de localidad, hay una serie de conexiones. Los números de localidad deben ser consecutivos, si una localidad no tiene conexiones simplemente se pone su número y se deja en blanco.
+
+```
+/0
+SALIR 2
+ESTE 2
+/1
+/2
+OESTE 0
+ENTRAR 0
+
+```
+
+Como véis, nada impide poner más de una conexión que lleve al mismo sitio (ESTE o SALIR, OESTE o ENTRAR)
+
 ### The objects section (OBJ)
 
 To define an object in ngPAWS, you will need to provide the following information:
