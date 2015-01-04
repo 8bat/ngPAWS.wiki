@@ -6,6 +6,9 @@ Al inicio de tu juego añade la linea siguiente para asignar la imagen imgBosque
 
 `##define pic imgBosque.jpg 7`
 
+Luego, añade el fichero imgBosque.jpg a la carpeta "dat" que habrá dentro de la carpeta donde está tu aventura.
+
+
 ### Cuantas localidades, objetos, mensajes, etc.... son soportados por ngPAWS?
 
 Por razones de compatibilidad ngPAWS tiene lo que PAWS en la mayoría de los casos, sin embargo es bastante fácil cambiar estos limites por defecto, si lo necesitas pregunta. Los valores "de fábrica" son:
