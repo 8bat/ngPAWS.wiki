@@ -48,7 +48,7 @@ Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, per
 
 Lo primero que debes saber es que no será tan fácil como esperas. Ahora que sabes eso, echa un ojo a los siguientes artículos: 
 
-* [Conversión de PAWS a nGPAWS] (Conversión de PAWS a nGPAWS)
+* [Conversión de PAWS a ngPAWS] (Conversión de PAWS a ngPAWS)
 * [Compatibildidad hacia atrás](Compatibildidad hacia atrás)
 
 ### Créditos
