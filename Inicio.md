@@ -3,15 +3,15 @@ Bienvenido al wiki de ngPAWS. En las siguientes páginas encontrarás toda la in
 
 ***
 
-_Nota: la documentación en español está en construcción, y ahora mismo no existe prácticamente nada hecho. Sin embargo, dado que ngPAWS está fuertemente basado en Superglús, la documentación del Superglús es válida al 99%. Podeís encontrarla [aquí](http://www.caad.es/superglus)._
+_Nota: la documentación en español está en construcción, y ahora mismo no está hecho solo alrededor del 30%, por lo que es muy posible que encuentres enlaces rotos. Sin embargo, dado que ngPAWS está fuertemente basado en Superglús, la documentación del Superglús es válida al 99%. Podéis encontrarla [aquí](http://www.caad.es/superglus)._
 
 ***
 
-A partir de aquí empieza la traducció de la documentación de ngpaws, que puede estar muy incompleta:
+A partir de aquí empieza la traducción de la documentación de ngpaws, que puede estar muy incompleta:
 
 Esta guía te enseñará los conceptos básicos de ngPAWS, y es recomendable leerla aunque sea por encima antes de mirar los tutoriales. Piensa que no tienes que entender todo lo que hay en esta guía a la primera, simplemente leerlo brevemente de modo que al llegar al tutorial haya cosas que te suenene.
 
-Antes de empezar, si eres of fuiste un usuario de PAW, aun te recomiendo leer la documentación, pero si o puedes esperar, quizá simplemente echarle un artículo a este enlace pueda servirte: [ngPAWS para programadores PAWS] (ngPAWS para programadores PAWS).
+Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la documentación, pero si no puedes esperar, quizá simplemente echarle un artículo a este enlace pueda servirte: [ngPAWS para programadores PAWS] (ngPAWS para programadores PAWS).
 
 * Capítulo 1: [¿Qué es ngPAWS?](Introducción)
 * Capítulo 2: [Instalación] (Instalación)
