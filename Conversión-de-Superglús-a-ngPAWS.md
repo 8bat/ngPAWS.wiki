@@ -19,7 +19,7 @@ La conversión de juegos hechos con Superglús a ngPAWS es casi directa, pero la
 
 Hay una lista  completa de compatibilidades en este artículo, aunque habla también de las de PAW (de hecho el 90% del artículo es de PAW): [Compatibilidad hacia atrás](Compatibilidad hacia atrás).
 
-### ¿Y como empiezo?
+### ¿Por dónde empiezo?
 
 Sencillo, sigue estos pasos:
 
