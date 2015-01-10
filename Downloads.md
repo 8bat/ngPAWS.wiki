@@ -1,5 +1,12 @@
-You can always download code at Github and compile your own solution, there are some precompiled packages for Windows though:
+You can always download code at Github and compile your own solution, there are some precompiled packages:
 
-* [ngPAWS beta 5 with english Database](http://www.ngpaws.com/downloads/ngpaws_beta5_win32_EN.zip)
-* [ngPAWS beta 5 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta5_win32_ES.zip)
+### Windows (win32)
+
+* [ngPAWS beta 6 with english Database](http://www.ngpaws.com/downloads/ngpaws_beta6_win32_EN.zip)
+* [ngPAWS beta 6 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta6_win32_ES.zip)
+
+### Linux (x86)
+
+* [ngPAWS beta 6 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta6_linux_x86_ES.tar.gz)
+* For ngPAWS with English Database download spanish version and follow instructions in the readme file.
 
