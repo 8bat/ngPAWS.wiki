@@ -51,6 +51,13 @@ Lo primero que debes saber es que no será tan fácil como esperas. Ahora que sa
 * [Conversión de PAWS a ngPAWS] (Conversión de PAWS a ngPAWS)
 * [Compatibildidad hacia atrás](Compatibildidad hacia atrás)
 
+
+### Quiero portar un antiguo juego de Superglús
+
+En este caso es más fácil. Ver:
+
+* [Conversión de Superglús a ngPAWS](Conversión de Superglús a ngPAWS)
+
 ### Créditos
 
 Quiero agradecer...
