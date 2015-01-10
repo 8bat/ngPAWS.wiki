@@ -19,3 +19,13 @@ La conversión de juegos hechos con Superglús a ngPAWS es casi directa, pero la
 
 Hay una lista  completa de compatibilidades en este artículo, aunque habla también de las de PAW (de hecho el 90% del artículo es de PAW): [Compatibilidad hacia atrás](Compatibilidad hacia atrás).
 
+### ¿Y como empiezo?
+
+Sencillo, sigue estos pasos:
+
+* Mira como se llama el .TXP de tu aventura en Superglús, y crea en ngPAWS una juego de igual nombre (con su carpeta particular).
+* Copia el .TXP de tu juego Superglús en esa carpeta (reemplazando al que hay por defecto)
+* Copia todos los recursos gráficos y sonoros (si los hay) en la carpeta "dat"
+* Compila, y si no da errores, prueba la aventura a fondo (podría haber problemas ocultos). Si da errores repasa los puntos comentados en este artículo.
+
+
