@@ -10,9 +10,9 @@ Para crear tu propio juego o historia, tendrás que instalar ngPAWS primero. Por
 
 3. Para crear una nueva aventura simplemente selecciona el menú File, luego "New" y elige un sitio donde grabar tu aventura. Tendrás que elegir un nombre, y te recomiendo que crees una carpeta específica para cada aventura que crees, para que los datos estén separados.
 
-### Linux (x86)
+### Linux
 
-1. Descarga el instalable desde la [página de descargas](descargas) y extraelo en alguna carpeta de tu equipo (por ejemplo ~/ngpaws). Asegúrate que dicha carpeta se añade al path en tu fichero .bashrc o similar.
+1. Descarga el instalable desde la [página de descargas](descargas) y extraelo en alguna carpeta de tu equipo (por ejemplo ~/ngpaws). Asegúrate de que dicha carpeta se añade al path en tu fichero .bashrc o similar.
 
 2. Copia la carpeta new_game_pack folder en alguna otra carpeta. Cada vez que quieras crear un juego nuevo tienes que copiar esa carpeta en otro sitio, digamos que esa carpeta es la base para empezar cualquier aventura. 
 
@@ -23,12 +23,8 @@ Para crear tu propio juego o historia, tendrás que instalar ngPAWS primero. Por
 Cada vez que hagas cambios en code.txp tendrás que ejecutar txtpaws y ngpc para obtener un code.js actualizado.
 
 Notas:
-- Si prefieres otro nombre para el fichero code.txp (por ejemplo GranCaverna.txp) puedes renombrarlo, pero en ese caso tienes que editar el fichero index.html y reemplazar "code.js" por "GranCaverna..js", y obviamente llamar a txtpaws y ngpc con los nombre adecuados (txtpaws GranCaverna.txp , ngpc GranCaverna.sce)
+- Si prefieres otro nombre para el fichero code.txp (por ejemplo GranCaverna.txp) puedes renombrarlo, pero en ese caso tienes que editar el fichero index.html y reemplazar "code.js" por "GranCaverna.js", y obviamente llamar a txtpaws y ngpc con los nombre adecuados (txtpaws GranCaverna.txp , ngpc GranCaverna.sce)
 
-
-### Linux (arm)
-
-No hay binarios generados para linux arm, pero debe ser posible compilarlos sin problemas si hay demanda (por ejemplo para ejecutar ngpaws en una Raspberry Pi).
 
 ### Mac
 
