@@ -65,38 +65,36 @@ Notas importantes:
 * Si tus condactos contienen datos que necesitan ser grabados cuando se graba la partida, echale un ojo a la seccion [hooks] (Hooks_ES).
 * En general, trata no acceder a objetos, localidades, flasg leyendo directamente los arrays que contienen sus datos. Ha varias funciones creadas para hecer eso, y aunque ahora no hacen nada en especial (la función setFlag se limita a grabar el valor en el flag) en el futuro podrían hacer algo diferente, y tu plugin puede quedar anticuado o ser incompatible.
 
-### Useful functions
+### Funciones útiles
 
-|function|used for|
+|función|útil para|
 |----|----|
-|getFlag(flagno)| gets value of a flag|
-|setFlag(flagno, value)| sets valur of a flag|
-|loc_here()|gets current player location|
-|setConnection(locno1, dirno, locno2)| sets connection from locno1 to locno2 via direction dirno|
-|getConnection(locno, dirno)|gets connection from locno in direction dirno|
-|writeText(text)|writes text|
-|writelnText(text)|writes text, then carriage return|
-|writeObject(objno)|writes object description as it's defined in the database|
-|writeText(getObjectFixArticles(objno))| writes object description, replacing articles for more natural speech. i.e. object is named "a pencil", this function returns "the pencil"|
-|writeLocation(locno)|writes location description|
-|clearScreen()|clears the screen|
-|getResourceById(resource_type, id)| gets the filename of a resource by number, or false if not found|
-|objectIsNPC(objo)|returns true if objects is NPC|
-|objectIsLight(objo)|returns true if objects has light|
-|objectIsWearable(objo)|returns true if objects is wearable|
-|objectIsContainer(objo)|returns true if objects is container|
-|objectIsAttr(objno, attrno)| returns true if object has that attribute (see variables.js for a list of attribute contants|
-|objectIsNPC(objno)| Shortcut for objectIsAttr(objno, ATTR_NPC)|
-|setObjectLowAttributes(objno, attrs)|sets first 32 attributes of object objno alltogether|
-|setObjectHighAttributes(objno, attrs)|sets last32 attributes of object objno alltogether|
-|getObjectLowAttributes(objno)|gets first 32 attributes of object objno alltogether|
-|getObjectHighAttributes(objno)|gets last 32 attributes of object objno alltogether|
-|getObjectLocation(objno)|gets object location|
-|setObjectLocation(objno, locno)|moves object to location|
-|getObjectWeight(objno)|gets weight of an object|
-|getNextFreeAttribute()|gets the number of the first free object attribute (*)|
+|getFlag(flagno)| obtiene el valor de un flag|
+|setFlag(flagno, value)| establece el valor de un flag|
+|loc_here()|obtiene la localidad actual del jugador|
+|setConnection(locno1, dirno, locno2)| establece la localidad desde locno1 a locno2 via la dirección dirno|
+|getConnection(locno, dirno)|obtiene la conexión entre de la localidad locno en la dirección dirno|
+|writeText(text)|escribe texto|
+|writelnText(text)|excribe texto, luego un retorno de carro|
+|writeObject(objno)|escibre la descripción del objeto objno tal|
+|writeText(getObjectFixArticles(objno))| escribe la descripción del objeto objno, remplazando el artículo indeterminado por determinado (Ej. "una llave"-->"la llave")|
+|writeLocation(locno)|escribe el texto de descripción del la localidad locno|
+|clearScreen()|borra la pantalla|
+|getResourceById(resource_type, id)| obtiene el nombre de fichero para el recurso id, o false si no existe|
+|objectIsNPC(objno)|devuelve true si el objeto objno es un NPC|
+|objectIsLight(objo)|devuelve true si el objeto objno es una fuente de luz|
+|objectIsWearable(objo)|devuelve true si el objeto objno es una prenda|
+|objectIsContainer(objo)|devuelve true si el objeto objno es un contenenedor|
+|objectIsAttr(objno, attrno)| devuelve true si el objeto objno tiene el atributo especificado|
+|setObjectLowAttributes(objno, attrs)|establece los primeros 32 atirbutos de un objeto todos de una vez|
+|setObjectHighAttributes(objno, attrs)|establece los segundos 32 atirbutos de un objeto todos de una vez|
+|getObjectLowAttributes(objno)|obtiene los primeros 32 atirbutos de un objeto todos de una vez|
+|getObjectHighAttributes(objno)|obtiens los segundos 32 atirbutos de un objeto todos de una vez|
+|getObjectLocation(objno)|obtiene la localidad de un objeto|
+|setObjectLocation(objno, locno)|mueve un objeto a una localidad dada|
+|getObjectWeight(objno)|obtiene el peso de un objeto|
+|getNextFreeAttribute()|obtiene el número del primer atributo de objeto no usado (*)|
 
-There are many more, look at runtime.js for more info. Also, remember you can call any other condact that may be of use (CNDat, CNDcarried, ACCprint, ACCoset, etc.)
+Hay más, si quieres saber de todos mira en runtime.js para más información. También recuerda que puedes llamar a cualquier condacto existente llamando a su función (CNDat, CNDcarried, ACCprint, ACCoset, etc.)
 
-
-(*) This function is quite useful if you want to implement a plugin library that allows the write to handle a new attribute. If your library is being used to handle a new attribute (i.e. aBig for big objects) and you decide to implement it so the aBig attribute is internally the attribute #44, what happens if another library decides to do the same and use #44 as well?. To avoid that, you can use getNextFreeAttribute() in the initialization part of your library, to get a single free attribute number, and from that very moment use it. Another library trying to implement another attribute (i.e. aLiquid) that does the same will receive a different number every time getNexFreeAttribute is called.
+(*) Esta función es bastante útil para implementar una librería plugin que incorpore un nuevo atributo de objeto. Si tu librería va a manejar un nuevo atrubuto (por ejemplo a Big para objetos grandes) y haces que el atributo aBig sea el 44, ¿que pasaría si otra librería decide usar el mismo? La solución es que la librería llame a esta funcion que le da un atributo libre, y la otra librería si hace lo mismo se asegurará de que no sea el mismo.
