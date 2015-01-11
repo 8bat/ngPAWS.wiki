@@ -35,7 +35,7 @@ Tenemos dos tutoriales para ngPAWS: el tutorial básico, basado en el tutorial o
 * [Tutorial básico] (Tutorial básico)
 * [Tutorial "La Torre"] (Tutorial "La Torre")
 
-Además, tenemos una serie de "micro-tutoriales" que explican como hacer tareas habituales, desde las más sencillas (crear una localidad, crear un bjeto) hasta algunas más complicadas (crear un NPC que se mueve).
+Además, tenemos una serie de "[micro-tutoriales](micro-tutoriales)" que explican como hacer tareas habituales, desde las más sencillas (crear una localidad, crear un bjeto) hasta algunas más complicadas (crear un NPC que se mueve).
 
 ### Expandiendo ngPAWS (solo para programadores javascript)
 
