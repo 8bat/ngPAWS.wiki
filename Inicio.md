@@ -20,12 +20,14 @@ Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la
 * Capítulo 5: [Respuestas] (La tabla de respuestas)
 * Capítulo 6: [Eventos] (Eventos)
 * Capítulo 7: [El bucle principal] (El bucle principal)
+* Capítulo 8: [Los flags] (Los flags)
+
 
 
 ### Guía avanzada
 
-* Capítulo 8: [El proceso interrupción](El proceso interrupción)
-* Capítulo 9: [Depurando errores con la consola javascript](Depurando errores con la consola javascript)
+* Capítulo 9: [El proceso interrupción](El proceso interrupción)
+* Capítulo 10: [Depurando errores con la consola javascript](Depurando errores con la consola javascript)
 
 
 ### Tutoriales
