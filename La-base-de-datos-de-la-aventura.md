@@ -12,4 +12,4 @@ Para crear nuestro propio mundo tendremos que detallar ciertos datos acerca del 
 
 * Respuestas: finalmente, tendrñas que añadir respuestas para las órdenes que el jugador teclee. COmo en muchos casos las respuestas dependerán de la situacion actual, hay una serie de comandos que llamamos [condactos](condactos) (condiciones y actos) que te permitirán que la respuesta a "LANZAR CUCHILLO" no se a la misma si llevas el cuchillo o no lo llevas, o si hay un ogro presente o solo amigos.
 
-[It al siguiente capítulo: la base de datos de inicio](base de datos de inicio)
+[It al siguiente capítulo: la base de datos de inicio](la base de datos de inicio)
