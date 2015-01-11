@@ -6,7 +6,7 @@ Aquí hay una tabla con las diferentes tags de secuencia disponibles, cada una i
 
 | TAG DE SECUENCIA        | DESCRIPCION           |
 | ------------- |-------------|
-|{URL&#124;http://www.google.com &#124;google}|muestra un link a Google con el texto "google", es abre en otra pestaña o ventana del navegador|
+|{URL&#124;http://www.caad.es &#124;CAAD} muestra un link a CAAD con el texto "CAAD" que abre en otra pestaña o ventana del navegador|
 | {CLASS&#124;testclass&#124;hola} | mustra el texto "hola" usando la clase css "testclass" |
 | {STYLE&#124;display:block;margin:3px&#124;hola}| muestra el texto "hola" usando CSS inline "display:block;margin:3px"|
 | {INK&#124;red&#124;hola} | muestra el texto "hola" usando el color rojo. Puedes usar cualquier color CSS (tnto usando nombres de color como red, blue, yellow o usando un color descrito mediante RGB como #77AA89). Para dealles sobre los colores en HTML/CSS ver: http://www.w3schools.com/cssref/css_colornames.asp y http://www.w3schools.com/cssref/css_colors.asp|
