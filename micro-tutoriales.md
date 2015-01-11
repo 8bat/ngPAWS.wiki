@@ -1,0 +1,10 @@
+### Micro tutoriales
+
+* Cómo definir localidades e interconectarlas
+* Cómo definir objetos para las aventuras
+* Cómo poner un  gráfico en una localidad
+* Cómo cambiar el gráfico de una localidad
+* Cómo hacer sonar un efecto o música
+* Cómo cambiar el tipo de letra de la aventura
+* Cómo cambiar el tipo de letra en parte del texto
+* Como hablar con un NPC
