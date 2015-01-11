@@ -8,5 +8,11 @@ Siempre puedes descargar el código de Github y compilar ngPAWS, pero para comod
 
 ### Linux (x86)
 
-* [ngPAWS beta 6 con base de datos de inicio en español](http://www.ngpaws.com/downloads/ngpaws_beta6_linux_x86_ES.tar.gz)
-* Para ngPAWS con base de datos en inglés descargar la versión española y seguir las instrucciones del fichero readme.
+* [ngPAWS beta 6 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta6_linux_x86_ES.tar.gz)
+* For ngPAWS with English Database download spanish version and follow instructions in the readme file.
+
+### Linux (arm - Raspberry Pi)
+
+* [ngPAWS beta 6 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta6_linux_arm_ES.tar.gz)
+* For ngPAWS with English Database download spanish version and follow instructions in the readme file.
+
