@@ -11,7 +11,7 @@ A partir de aquí empieza la traducción de la documentación de ngpaws, que pue
 
 Esta guía te enseñará los conceptos básicos de ngPAWS, y es recomendable leerla aunque sea por encima antes de mirar los tutoriales. Piensa que no tienes que entender todo lo que hay en esta guía a la primera, simplemente leerlo brevemente de modo que al llegar al tutorial haya cosas que te suenene.
 
-Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la documentación, pero si no puedes esperar, quizá simplemente echarle un artículo a este enlace pueda servirte: [ngPAWS para programadores PAWS] (ngPAWS para programadores PAWS).
+Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la documentación, pero si no puedes esperar, quizá simplemente echarle un ojo este enlace pueda servirte: [ngPAWS para programadores PAWS] (ngPAWS para programadores PAWS).
 
 * Capítulo 1: [¿Qué es ngPAWS?](Introducción)
 * Capítulo 2: [Instalación] (Instalación)
