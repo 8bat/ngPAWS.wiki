@@ -52,6 +52,8 @@ These are the different types for the parameters. Shoud you have any questions, 
 |12|preposition|
 |13|noun|
 |14|string|
+|15|verb|
+
 
 Important notes:
 
