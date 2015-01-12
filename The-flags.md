@@ -4,7 +4,7 @@ Sometimes in a game/story we need to know if something has already happened. For
 
 A flag us like a box, where we can put a ball with a number on it. At the beginning all flags contain "0" ball, but we can replace it with some other at any time. 
 
-There are 256 flags, from flag 0 to flag 255, though ngPAWS uses some of them for its own tasks (see [systems flags](system flags). 
+There are 256 flags, from flag 0 to flag 255, though ngPAWS uses some of them for its own tasks (see [systems flags](system flags)). 
 
 So if we kill the dragon we could use flag 255 to mark that we have already done it, so when we enter his lair we can see his corpse, or so we can go to the castle to claim the reward for killing him.
 
