@@ -10,3 +10,7 @@ Los condactos acción ejecutan una acción, a veces cambiando algo internamente,
 * [Acciones de pausa](Acciones de pausa)
 * [Acciones con conexiones](Acciones con conexiones)
 * [Otras acciones](Otras acciones)
+
+
+
+
