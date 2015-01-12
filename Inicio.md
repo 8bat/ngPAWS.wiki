@@ -39,12 +39,12 @@ Tenemos dos tutoriales para ngPAWS: el tutorial básico, basado en el tutorial o
 
 Además, tenemos una serie de "[micro-tutoriales](micro-tutoriales)" que explican como hacer tareas habituales, desde las más sencillas (crear una localidad, crear un bjeto) hasta algunas más complicadas (crear un NPC que se mueve).
 
-### Expandiendo ngPAWS (solo para programadores javascript)
+### Mejorando ngPAWS (solo para programadores javascript)
 
 Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, pero para ello es necesario saber programar en javascript. Si eres nuevo en ngPAWS olvídate de esto por ahora, porque es muy probable que no lo necesites nunca.
 
 * [Creando tus propios condactos](Creando tus propios condactos) (se necesita saber javascript)
-* [Expandiendo ngPAWS](Expandiendo ngPAWS) (se necesita saber javascript)
+* [[Expandiendo las funcionalidades de ngPAWS]] (se necesita saber javascript)
 * [Hooks](hooks_es) (se necesita saber javascript)
 * [Cambiando la configuración de la pantalla] (Cambiando la configuración de la pantalla) (se necesita saber CSS)
 
