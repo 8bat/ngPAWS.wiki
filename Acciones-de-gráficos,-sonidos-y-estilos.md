@@ -24,4 +24,4 @@
 * [PAPER](PAPER_ES) (obsoleta)
 * [INK](INK_ES) (obsoleta)
 * [BORDER](BORDER_ES) (obsoleta)
-* [CHARSET](CHARSET_ES) (obsoleta)
+* [[CHARSET|CHARSET_ES]] (obsoleta)
