@@ -31,4 +31,4 @@ Notas:
 No hay binarios generados para Mac, y no poseo un Mac personalmente, por lo que no puedo generarlos, pero cualquier que tenga un Mac puede descargar las fuentes de ngpc y txtpaws y compilarlas.
 
 
-[Ir al siguiente capítulo: La base de datos de inicio] (base de datos de inicio)
+[[Ir al siguiente capítulo: La base de datos de inicio|la base de datos de inicio]]
