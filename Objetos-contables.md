@@ -1,1 +1,0 @@
-llevas xxx monedas de oro.
