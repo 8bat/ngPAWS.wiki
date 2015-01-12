@@ -10,3 +10,4 @@ Así es como funciona ngPAWS. Abajo hay un diagrama que permite verlo más visua
 
 ![ngPAWS main loop](http://www.ngpaws.com/wikires/ngpawsloop_es.png?1)
 
+[[Ir al siguiente capítulo: los flags|los flags]]
