@@ -43,6 +43,6 @@ Ten en cuanta que la imagen que utilices para la localidad 0 será usada para la
 
 * ngPAWS te permite hacer cierto programación estructuradas, usando [[condactos sharp]], [[condactos colon]]y [[bloques de código]].
 
-* ngPAWS no es expandible usando EXTERN para ejecutar código máquina del Z80. En su lugar usa javascript. Si sabes javascript puedes crear condactos (ver [[creando tus propios condactos]]) o añadiendo librerías (ver [[expandiendo ngPAWS]].)
+* ngPAWS no es expandible usando EXTERN para ejecutar código máquina del Z80. En su lugar usa javascript. Si sabes javascript puedes crear condactos (ver [[creando tus propios condactos]]) o añadiendo librerías (ver [[Expandiendo las funcionalidades de ngPAWS]].)
 
 
