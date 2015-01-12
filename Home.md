@@ -13,12 +13,13 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 * Chapter 5: [Responses] (The response table)
 * Chapter 6: [Unattended events] (Unattended events)
 * Chapter 7: [The main loop] (The main loop)
+* Chapter 8: [The flags](The flags)
 
 
 ### Advanced guide
 
-* Chapter 8: [The interrupt process](The interrupt process)
-* Chapter 9: [Debugging with the javascript console](Debugging with the javascript console)
+* Chapter 9: [The interrupt process](The interrupt process)
+* Chapter 10: [Debugging with the javascript console](Debugging with the javascript console)
 
 
 ### Tutorials
