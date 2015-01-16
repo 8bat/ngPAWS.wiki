@@ -1,7 +1,7 @@
 Action condacts produce an action, that sometimes changes something internally and other times produce an output as text, image, sound, etc.
 
 * [Text output actions](Text output actions)
-* [Style, graphics and sound options](Style, graphics and sound actions)
+* [[Multimedia actions]]
 * [Flags actions](Flags actions)
 * [Object actions](Object actions)
 * [Parser control actions](Parser control actions)
