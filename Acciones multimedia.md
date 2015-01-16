@@ -7,7 +7,10 @@
 * [MODE](MODE_ES) (obsoleta)
 
 ### Acciones de vídeo
-
+* [[PLAYVIDEO|PLAYVIDEO_ES]]
+* [[PAUSEVIDEO|PAUSEVIDEO_ES]]
+* [[RESUMEVIDEO|RESUMEVIDEO_ES]]
+* [[VOLUMEVIDEO|VOLUMEVIDEO_ES]]
 * [YOUTUBE](YOUTUBE_ES) 
 
 ### Acciones de sonido
