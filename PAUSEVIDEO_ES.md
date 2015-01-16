@@ -1,3 +1,8 @@
-** PAUSEVIDEO **
+**PAUSEVIDEO**
 
 Si hay algún video reproduciéndose, se pausará.
+
+* [[PLAYVIDEO|PLAYVIDEO_ES]]
+* [[RESUMEVIDEO|RESUMEVIDEO_ES]]
+* [[VOLUMEVIDEO|VOLUMEVIDEO_ES]]
+* [[ISVIDEO|ISVIDEO_ES]]
