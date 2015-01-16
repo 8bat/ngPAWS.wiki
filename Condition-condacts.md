@@ -3,7 +3,7 @@
 * [Object attributes conditions](Object attributes conditions)
 * [Flag conditions](Flag conditions)
 * [Vocabulary conditions](Vocabulary conditions)
-* [Sound or music conditions](Sound or music conditions)
+* [Sound, music and video conditions](Sound or music conditions)
 * [Random or time conditions](Random or time conditions)
 
 
