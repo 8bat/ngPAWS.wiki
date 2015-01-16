@@ -1,8 +1,8 @@
-**RANDOMX flagno. value**
+**RANDOMX flagno. VALOR**
 
-Flag flagno. is set to a number from the Pseudo-random sequence from 0 to value -1.  This could be useful 
-to allow random decisions to be made in a more flexible way than with the CHANCE condition.
+eL FLAG flagno. toma un valor aleatorio entre 0 y "valor" - 1.  Puede ser útil para manejar decisiones aleatorias de una manera más flexible que con la condición [[CHANCE|CHANCE_ES]]
 
-See also:
 
-* [RANDOM](RANDOM)
+Ver también:
+
+* [RANDOM](RANDOM_ES)
