@@ -15,6 +15,9 @@
 
 ### Bitswise control of flags
 
+Si eres nuevo en ngPAWS, probablemente esto no será muy interesante pero... a veces necesitamos acceder a un flag a nivel de bit, o simplemente nos estamos quedando sin flags libres, y queremos usar alguno a nivel de bit. Podemos hacerlo con:
+If you are new to ngPAWS, probably this will not be very intersting but.. sometimes we may need to access an 
+
 * [[BSET|BSET_ES]]
 * [[BCLEAR|BCLEAR_ES]]
 * [[BNEG|BNEG_ES]]
