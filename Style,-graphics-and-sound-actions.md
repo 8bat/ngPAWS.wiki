@@ -6,13 +6,6 @@
 * [TEXTPIC](TEXTPIC)
 * [MODE](MODE) (deprecated)
 
-### Video actions
-
-* [[PLAYVIDEO]]
-* [[PAUSEVIDEO]]
-* [[RESUMEVIDEO]]
-* [[VOLUMEVIDEO]]
-* [YOUTUBE](YOUTUBE) 
 
 ### Sound actions
 
@@ -22,6 +15,14 @@
 * [FADEIN](FADEIN)
 * [VOLUME](VOLUME)
 * [SOUND](SOUND)
+
+### Video actions
+
+* [[PLAYVIDEO]]
+* [[PAUSEVIDEO]]
+* [[RESUMEVIDEO]]
+* [[VOLUMEVIDEO]]
+* [YOUTUBE](YOUTUBE) 
 
 ### Style actions 
 
