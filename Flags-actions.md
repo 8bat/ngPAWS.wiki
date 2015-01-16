@@ -13,11 +13,6 @@
 * [RANDOM](RANDOM)
 * [RANDOMX](RANDOMX)
 
-### Bitswise control of flags
-
-* [BSET](BSET)
-* [BCLEAR](BCLEAR)
-* [BNEG](BNEG)
 
 ### Actions that affect both flags and objects
 
@@ -29,3 +24,12 @@
 * [WHATOX2](WHATOX2)
 * [OBJAT](OBJAT)
 * [NPCAT](NPCAT)
+
+
+### Bitswise control of flags
+
+If you are new to ngPAWS, probably this will not be very intersting but.. sometimes we may need to access an specific bit of a flag, or if we are running out of flags, use some of them bitwise, you can do it with the following condacts:
+
+* [BSET](BSET)
+* [BCLEAR](BCLEAR)
+* [BNEG](BNEG)
