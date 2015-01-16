@@ -1,6 +1,6 @@
 **SYNONYM verb noun**
 
-Replaces the curren sentence with the specified by verb noun. Useful for creating SYNONYM sentences rather than synonym words:
+Replaces the current sentence with the specified by verb noun. Useful for creating SYNONYM sentences rather than synonym words:
 
 Example:
 
