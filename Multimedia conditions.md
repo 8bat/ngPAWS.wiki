@@ -4,4 +4,8 @@ These conditions succeed based in the music/sfx being played:
 * [ISNOTMUSIC](ISNOTMUSIC)
 * [ISSOUND](ISSOUND)
 * [ISNOTSOUND](ISNOTSOUND)
+
+
+This condition succeed based in the video being played:
+
 * [[ISVIDEO]]
