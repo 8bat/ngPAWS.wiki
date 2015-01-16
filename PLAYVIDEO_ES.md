@@ -14,3 +14,14 @@ El valor de Settings, por ahora solo puede tener dos valores:
 Ten en cuenta que al parar un video con ESC solo lo pausas, de la misma manera que con [[PAUSEVIDEO|PAUSEVIDEO_ES]], por lo que se quedará en el ultimo frame mostrado y no se esconderá.
 
 Si quieres que pase algo cuando el video es interrumpido o finaliza, tendrás que hacerlo tú mismo (puedes comprobar si el video está siendo reproducido desde el [[proceso interrupción|el proceso interrupción]]usando el condacto [[ISVIDEO|ISVIDEO_ES]] ).
+
+**RESUMEVIDEO**
+
+Si hay algún vídeo pausado, se continuará la reproducción.
+
+Ver también:
+
+* [[PAUSEVIDEO|PAUSEVIDEO_ES]]
+* [[RESUMEVIDEO|RESUMEVIDEO_ES]]
+* [[VOLUMEVIDEO|VOLUMEVIDEO_ES]]
+* [[ISVIDEO|ISVIDEO_ES]]
