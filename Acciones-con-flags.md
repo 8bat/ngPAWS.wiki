@@ -21,7 +21,7 @@
 
 ### Actions that affect both flags and objects
 
-* [[COPYFO|COPYFF_ES]]
+* [[COPYFO|COPYFO_ES]]
 * [[COPYOF|COPYOF_ES]]
 * [[WEIGH|]WEIGH_ES]]
 * [[WHATO|]WHATO_ES]]
