@@ -29,8 +29,7 @@
 * [OCLEAR](OCLEAR)
 * [OSET](OSET)
 * [ONEG](ONEG)
-* [[OBJFOUND]]
-* [[OBJNOTFOUND]]
+
 
 ### Actions that affect both flags and objects
 
