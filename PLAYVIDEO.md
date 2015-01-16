@@ -11,6 +11,6 @@ Settings, for the time being, can only be two values:
 1 : Video can be stopped by player by pressing Esc key.
 2 : Video can not be stopped by player
 
-Please notice that stopping a video with ESC key will just pause it the same way than using [[VIDEOPAUSE]] condact, so you will just see the last frame shown before pressing ESC, but it won't be hidden. 
+Please notice that stopping a video with ESC key will just pause it the same way than using [[PAUSEVIDEO]] condact, so you will just see the last frame shown before pressing ESC, but it won't be hidden. 
 
-If you want to do something when video is interrupted, you will have to do it on your own (you can check if video is being played from [[interrupt process]] by using [[ISVIDEO]] condact.
+If you want to do something when video is interrupted, you will have to do it on your own (you can check if video is being played from [[interrupt process|the interrupt process]] by using [[ISVIDEO]] condact.
