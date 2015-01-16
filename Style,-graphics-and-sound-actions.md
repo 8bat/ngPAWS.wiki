@@ -8,6 +8,10 @@
 
 ### Video actions
 
+* [[PLAYVIDEO]]
+* [[PAUSEVIDEO]]
+* [[RESUMEVIDEO]]
+* [[VOLUMEVIDEO]]
 * [YOUTUBE](YOUTUBE) 
 
 ### Sound actions
