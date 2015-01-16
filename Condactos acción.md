@@ -1,7 +1,7 @@
 Los condactos acción ejecutan una acción, a veces cambiando algo internamente, a veces escribiendo texto, reproduciendo sonidos, imágenes, etc.
 
 * [[Acciones de salida de texto]]
-* [[Acciones de gráficos, sonidos y estilos]]
+* [[Acciones multimedia]]
 * [[Acciones con flags]]
 * [[Acciones con objetos]]
 * [[Acciones de control del parser]]
