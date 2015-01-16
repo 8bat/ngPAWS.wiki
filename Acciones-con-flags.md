@@ -13,15 +13,6 @@
 * [[RANDOM|RANDOM_ES]]
 * [[RANDOMX|RANDOMX_ES]]
 
-### Bitswise control of flags
-
-Si eres nuevo en ngPAWS, probablemente esto no será muy interesante pero... a veces necesitamos acceder a un flag a nivel de bit, o simplemente nos estamos quedando sin flags libres, y queremos usar alguno a nivel de bit. Podemos hacerlo con:
-If you are new to ngPAWS, probably this will not be very intersting but.. sometimes we may need to access an 
-
-* [[BSET|BSET_ES]]
-* [[BCLEAR|BCLEAR_ES]]
-* [[BNEG|BNEG_ES]]
-
 ### Actions that affect both flags and objects
 
 * [[COPYFO|COPYFO_ES]]
@@ -32,3 +23,12 @@ If you are new to ngPAWS, probably this will not be very intersting but.. someti
 * [[WHATOX2|WHATOX2_ES]]
 * [[OBJAT|OBJAT_ES]]
 * [[NPCAT|NPCAT_ES]]
+
+### Bitswise control of flags
+
+Si eres nuevo en ngPAWS, probablemente esto no será muy interesante pero... a veces necesitamos acceder a un flag a nivel de bit, o simplemente nos estamos quedando sin flags libres, y queremos usar alguno a nivel de bit. Podemos hacerlo con:
+If you are new to ngPAWS, probably this will not be very intersting but.. sometimes we may need to access an 
+
+* [[BSET|BSET_ES]]
+* [[BCLEAR|BCLEAR_ES]]
+* [[BNEG|BNEG_ES]]
