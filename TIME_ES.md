@@ -1,4 +1,4 @@
-TIME duración opción
+**TIME duración opción**
 
 Permite que el input sea "timed-out" tras una duración específica en intervalos de 1,28 segundos (aprox 1/50 de minuto).
 
