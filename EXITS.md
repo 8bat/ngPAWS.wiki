@@ -1,6 +1,6 @@
 **EXITS locno mesno**
 
-EXITS is a strong condact, a bit complicated to set up, but easy to use in the end.
+EXITS is a powerful condact, a bit complicated to set up, but easy to use in the end.
 
 EXITS prints a list of exits from current location.
 
