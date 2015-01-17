@@ -8,7 +8,7 @@ Aquí están los enlaces a los capítulos:
 
 Capítulo 2: [[La habitación oculta|http://www.youtube.com/watch?v=Bz7ZPibqQ5U]]
 
-Capítulo 3: [Cerrando la puerta y creando objetos|http://www.youtube.com/watch?v=tSW0CMxdFDE]]
+Capítulo 3: [[Cerrando la puerta y creando objetos|http://www.youtube.com/watch?v=tSW0CMxdFDE]]
 
 Capítulo 4 (parte I): [[Encontrando objetos y descripciones variables|http://www.youtube.com/watch?v=KNO9OcYBgWI]]
 
