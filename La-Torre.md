@@ -499,4 +499,4 @@ DESATAR FUNDA
 ```
 
 
-Dejamos aquí disponible el [[http://www.caad.es/superglus/ficheros/other/latorre.TXP|Código Fuente]] de esta aventura tal como está.
+Dejamos aquí disponible el [código fuente|http://www.caad.es/superglus/ficheros/other/latorre.TXP] de esta aventura tal como está.
