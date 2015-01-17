@@ -32,6 +32,10 @@ Además, tenemos una serie de micro-tutoriales que explican como hacer tareas ha
 * [[micro-tutoriales]]
 * [[Tutorial clásico|http://www.ngpaws.com/wikires/PAWS_Introduccion.pdf]] (empezar a leer en el punto "El Guion inicial")
 
+### Tutorial en vídeo
+
+ngPAWS no tiene un tutorial en vídeo, pero dado que el compatible al 95% con su predecesor Superglús, sin duda el tutorial de Superglús puede ser de gran ayuda si queréis disfrutar de un [[tutorial en vídeo]].
+
 
 ### No me apetece mucho programar los puzzles
 
