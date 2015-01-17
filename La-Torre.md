@@ -155,9 +155,9 @@ La siguiente instrucción ([[GETEXIT|GETEXIT_ES]]) nos devuelve el número de lo
 
 "[[EQ|EQ_ES]] fConex 255": De nuevo una condición, que de no cumplirse impedirá la ejecución de las ordenes siguientes. Esta se cumple si el flag flgConex contiene un valor de 255, lo cual será así si no hay salida al oeste (la puerta cerrada), pues GETEXIT habrá puesto un 255 en el flag fConex. 
 
-Ahora ya hemos comprobado que todo está en regla, por lo que no tenemos más que informar al jugador y abrir la puerta, para lo cual primero se usa [[SETEXIT|SETEXIT_ES]], que crea una salida al OESTE (definida según el verbo de vocabulario, accesible mediante _voc_OESTE) en la localidad actual y que tiene por destino la localidad lCelda, y luego muestra el mensaje adecuado. 
+Ahora ya hemos comprobado que todo está en regla, por lo que no tenemos más que informar al jugador y abrir la puerta, para lo cual primero se usa [[SETEXIT|SETEXIT_ES]], que crea una salida al OESTE (definida según el verbo de vocabulario, accesible mediante _voc_OESTE) en la localidad actual y que tiene por destino la localidad lCelda, y luego muestra el mensaje adecuado usando [[WRITELN|WRITELN_ES]]. 
 
-La orden DONE final indica que ya se ha contestado al jugador, por lo que no sigue buscando más entradas que coincidan con lo que el jugador tecleo (EMPUJAR ANTORCHA), así que no llega a la siguiente entrada: 
+La orden [[DONE|DONE_ES]] final indica que ya se ha contestado al jugador, por lo que no sigue buscando más entradas que coincidan con lo que el jugador tecleo (EMPUJAR ANTORCHA), así que no llega a la siguiente entrada: 
 
 La segunda entrada está pensada para que responda al jugador si este trata de empujar más aún la antorcha, su estructura es muy similar, excepto en que comprueba que el flag fConex *no* es 255 (es decir, que hay una salida al oeste) y pone el mensaje en ese caso. 
 
@@ -278,9 +278,9 @@ HIERRO 10 adjective
 
 Bien, ahora viene la explicación: 
 
-Para cada objeto ponemos primero su número y seguidamente su nombre, todo ello en la solapa Objetos, también les asignamos a cada uno una "etiqueta" para poder referirnos a ellos. Después, en la tabla Objetos [2] volvemos a teclear primeramente su numero (o etiqueta en este caso), después la localidad inicial en la cual se encontrará el objeto, seguimos colocando ahora el peso del objeto indicados en unidades de peso. 
+Para cada objeto ponemos primero su número y seguidamente su nombre, todo ello en la solapa Objetos (Objects, OTX) y les asignamos a cada uno una "etiqueta" para poder referirnos a ellos en el apartado de definiciones. Después, en la tabla "Objetos [2]" (Object Data, OBJ) volvemos a teclear primeramente su numero (o etiqueta en este caso), después la localidad inicial en la cual se encontrará el objeto, seguimos colocando ahora el peso del objeto indicados en unidades de peso. 
 
-Tras esto viene el nombre que identifica al objeto y que será el que el jugador habrá de teclear para referirse a el. También podemos añadir un adjetivo como en el caso de la barra u omitirlo utilizando el carácter especial _. Una vez descrito todo eso sólo nos quedan las 64 propiedades de objeto que están repartidas en dos bloques de 32 para una mayor legibilidad. No vamos a entrar en describir esto ahora, se quedan todas a cero.
+Tras esto viene el nombre que identifica al objeto y que será el que el jugador habrá de teclear para referirse a el. También podemos añadir un adjetivo como en el caso de la barra u omitirlo utilizando el carácter especial _ si no necesitamos especificar adjetivo. Una vez descrito todo eso sólo nos quedan los [[atributos de objeto]], cuya funcionalidad la podéis ver en en esté link: [[atributos de objeto]].
 
 Ademas de las localidades definidas por el programador hay tres números asignados a localidades especiales que son las siguientes: 
 
@@ -290,7 +290,7 @@ Ademas de las localidades definidas por el programador hay tres números asignad
 
 Como podéis ver todos los objetos de nuestra aventura son inaccesibles de primeras. 
 
-Para finalizar este capítulo vamos a hacer aparecer el trozo de carbón, que está en la chimenea. Comencemos añadiendo en la tabla de respuestas: 
+Para finalizar este capítulo vamos a hacer aparecer el trozo de carbón, que está en la chimenea. Comencemos añadiendo en la tabla de respuestas, justo detrás de la última entrada de "TIRAR ANTORCHA": 
 
 ```
 EXAMINAR CHIMENEA        
@@ -310,17 +310,17 @@ EXAMINAR CHIMENEA
 Añadimos también, al vocabulario, la palabra chimenea:
 
 ```
-chimenea 56 noun
+CHIMENEA 56 noun
 ```
 
 Bien, ¿cómo funciona esto?: 
-Primero al examinar la chimenea comprobamos que estamos en la localidad correcta (AT lHall), en cuyo caso ponemos la descripción general de la misma pero usando WRITE en lugar de WRITELN, de modo que el cursor no pase a la siguiente línea. 
+Primero al examinar la chimenea comprobamos que estamos en la localidad correcta (AT lHall), en cuyo caso ponemos la descripción general de la misma pero usando [[WRITE|WRITE_ES]] en lugar de WRITELN, de modo que el cursor no pase a la siguiente línea. 
 
 Luego comprobamos que el objeto oCarbon está en la localidad 252, siguiendo la ejecución de esta entrada sólo en ese caso.
 
-Bien, en caso de que el carbón estuviera inaccesible lo que haremos será poner el otro mensaje (que aparecerá justo tras el anterior, no en la siguiente línea), crear el objeto (CREATE oCarbon), poniéndolo de este modo en la localidad actual y dar por concluido (DONE). 
+Bien, en caso de que el carbón estuviera inaccesible lo que haremos será poner el otro mensaje (que aparecerá justo tras el anterior, no en la siguiente línea), crear el objeto ([[CREATE|CREATE_ES]] oCarbon), poniéndolo de este modo en la localidad actual y dar por concluido (DONE). 
 
-Si el objeto no estaba en la localidad 252 nos saldremos de esa entrada para caer irremisiblemente en la segunda, en la que pasaremos el cursor a la línea siguiente (NEWLINE) y finalizaremos (DONE). Esta entrada es fundamental, pues de no existir nos encontraríamos con que si el objeto no está en la 252 nos pondría: "La chimenea está muy sucia y no hay fuego en ella. No puedes hacer eso. ". 
+Si el objeto no estaba en la localidad 252 nos saldremos de esa entrada para caer irremisiblemente en la segunda, en la que pasaremos el cursor a la línea siguiente ([[NEWLINE|NEWLINE_ES]]) y finalizaremos (DONE). Esta entrada es fundamental, pues de no existir nos encontraríamos con que si el objeto no está en la 252 nos pondría: "La chimenea está muy sucia y no hay fuego en ella. No puedes hacer eso. ". 
 
 Bien, pues aquí llega a su fin esta segunda entrega. En la próxima veremos como interactuar con otros objetos y desvelaré el secreto de las instrucciones de más. Hasta pronto. 
 
