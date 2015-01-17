@@ -9,4 +9,4 @@ También hay una lista de códigos especiales aquí:
 
 [http://www.javascripter.net/faq/keycodes.htm]
 
-**Nota importante:** Debido a como funciona javascript, implementar este condactoDue to javascript way of working, implementing this condact is a lot of tricky. As consequence it works, but won't work within a [code blocks](code blocks). Using the condact within a block will make that block enter an unwanted status and the game/story will freeze. It won't either work fine in a [RESTART](RESTART) loop.
+Nota importante: debido al modo de funcionar de javascript, implementar este condacto es complicado Como consecuencia funciona, pero no dentro de bloques de código. Usarlo dentro de un bloque hará el bloque entrar en un estado indeseado y el juego/historia puede colgarse. Tampoco funcionará bien dentro de un bucle RESTART.
