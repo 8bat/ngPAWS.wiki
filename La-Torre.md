@@ -345,7 +345,7 @@ TIRAR ANTORCHA
  DONE
 ```
 
-Como véis he marcado las dos instrucciones sobrantes. ¿Y por qué sobran? Pues bien, dado que el código se va ejecutando de arriba a abajo en el caso de que estemos en la localidad lEscalera2 y el jugador teclee "TIRAR DE ANTORCHA" entraremos en la primera entrada, en la cual se guarda en el flag fConex la conexión al oeste y se comprueba que no es 255, en cuyo caso la matamos y se muestra el mensaje, pero lo fundamental es que la entrada acaba con DONE, por lo que el resto del proceso (o tabla de respuestas en este caso) es ignorado. 
+Como veis he marcado las dos instrucciones sobrantes. ¿Y por qué sobran? Pues bien, dado que el código se va ejecutando de arriba a abajo en el caso de que estemos en la localidad lEscalera2 y el jugador teclee "TIRAR DE ANTORCHA" entraremos en la primera entrada, en la cual se guarda en el flag fConex la conexión al oeste y se comprueba que no es 255, en cuyo caso la destruimosy se muestra el mensaje, pero lo fundamental es que la entrada acaba con DONE, por lo que el resto del proceso (o tabla de respuestas en este caso) es ignorado. 
 
 Por tanto si el programa está ejecutando la segunda entrada, y tras el AT lEscalera2, podemos estar seguros de que la conexión de la localidad está a 255 (o sea, la puerta está cerrada), porque de otro modo nunca habríamos llegado hasta allí. Es por esto que guardar de nuevo el valor de la conexión en el flag fConex y comprobar su valor carece de sentido y por eso sobran ambas órdenes. Lo cierto es que no es que esté mal, es que simplemente, es redundante. 
 
@@ -353,7 +353,7 @@ Por tanto si el programa está ejecutando la segunda entrada, y tras el AT lEsca
 
 Bien, vimos en el capítulo anterior la forma de hacer aparecer el carbón (oCarbon), veamos ahora dónde está el cuchillo (oCuchillo). El cuchillo resultará estar entre los huesos del esqueleto de la habitación oculta, para encontrarlos por supuesto que deberemos examinar dicho esqueleto. Como veremos estas órdenes serán muy similares a las de encontrar el carbón. 
 
-Pongamos las siguientes ordenes en la tabla de respuestas: 
+Pongamos las siguientes ordenes en la tabla de respuestas, detrás de las entradas de "EXAMINAR CHIMENEA": 
 
 ```
 EXAMINAR ESQUELETO       
@@ -380,7 +380,9 @@ de modo que la palabra esqueleto quede añadida al vocabulario.
 
 **VOLVIENDO A LA PUERTA**
 
-Vamos a continuar viendo la utilidad de una sección de procesos que no es la tabla de respuestas, en concreto la sección procesos 1, que ya hemos usado brevemente para saltar de la pantalla de presentación a la localidad lHall. Este proceso se ejecuta tras describir las localidades, por lo cual es ideal para describir cosas de las mismas que no sean fijas, como por ejemplo el estado de la puerta que se abre con la antorcha. Añadamos esto en el proceso 1 (Alt-1): 
+Vamos a continuar viendo la utilidad de una sección de procesos que no es la tabla de respuestas, en concreto la sección procesos 1, que ya hemos usado brevemente para saltar de la pantalla de presentación a la localidad lHall.
+
+Este proceso se ejecuta tras describir las localidades, por lo cual es ideal para describir cosas de las mismas que no sean fijas, como por ejemplo el estado de la puerta que se abre con la antorcha. Añadamos esto al final del proceso 1 (Alt-1, Process 1 o  seccion "PRO 1" si no usamos el editor): 
 
 ```
 _ _
@@ -391,20 +393,21 @@ _ _
  NOTDONE
 ```
 
-Bien, ¿qué es lo que hacemos aquí?. Pues de nuevo usamos la orden GETEXIT para saber a que localidad nos lleva la direción OESTE en la localidad locEscalera2. En caso de que ésta no sea 255 quiere decir que la puerta secreta está abierta, en cuyo caso mostramos el texto indicándolo, que aparecerá justo tras la descripción de la localida tal que así: 
+Bien, ¿qué es lo que hacemos aquí?. Pues de nuevo usamos la orden GETEXIT para saber a que localidad nos lleva la direción OESTE en la localidad locEscalera2. En caso de que ésta no sea 255 quiere decir que la puerta secreta está abierta, en cuyo caso mostramos el texto indicándolo, que aparecerá justo tras la descripción de la localidad tal que así: 
+
 "Los desgastados peldaños de piedra resbalan en ocasiones. A mitad de la escalera una antorcha en la pared impide que la oscuridad sea completa. Cierta porción de la pared se ha movido dando acceso a otra sala." 
 
 En caso de que la puerta esté cerrada, el texto adicional no aparece. 
 
 **LOS FLAGS**
 
-En los ejemplos anteriores hemos tenido la primera toma de contacto con un flag. Los flags nos servirán para controlar cosas en nuestra aventura, y algunos como el flag número 38 contienen un valor dado por el parser.
+En los ejemplos anteriores hemos tenido la primera toma de contacto con un flag. Los flags nos servirán para controlar cosas en nuestra aventura, y algunos como el flag número 38, llamados [[flags del sistema]] contienen un valor dado por el parser.
 
 El flag 38, por ejemplo, contiene siempre el número de localidad en que estamos. 
 
 A su vez el signo @ es el signo de indirección, que hace que lo que le siga sea tomado como un número de flag y substituye el conjunto "@número" por el contenido del flag que tiene ese número. Que lío ¿no? Para que se vea más claro ahí va esto: 
 
-Supongamos que estamos en la localidad locBarracon (número 2), por tanto el flag 38 contiene un dos, y entonces la orden EXITS @38 68 la traducirá el parser por: 
+Supongamos que estamos en la localidad locBarracon (número 2), por tanto el flag 38 contiene un dos, y entonces la orden [[EXITS|EXITS_ES]] @38 68 la traducirá el parser por: 
 
 ```
       EXITS 2 1000
@@ -412,9 +415,7 @@ Supongamos que estamos en la localidad locBarracon (número 2), por tanto el fla
       
 mostrando de este modo las salidas de la localidad locBarracon (número 2 ).
 
-Supongamos que nos vamos a la localidad locCelda (4), por lo que el flag 1 pasa a valer 4, pues entonces la misma orden (EXITS @38 1000) sería traducida por EXITS 4 68, puesto que ahora el flag 38 vale 4, y listaría las salidas de la localidad locCelda. 
-
-Nota: El 1000 es el segundo parametro de EXITS, que le dice de donde tomar los textos del mensaje de salidas, si queréis saber más, podeis buscar EXITS en esta documetación.
+Supongamos que nos vamos a la localidad locCelda (4), por lo que el flag 38 pasa a valer 4, pues entonces la misma orden (EXITS @38 1000) sería traducida por EXITS 4 68, puesto que ahora el flag 38 vale 4, y listaría las salidas de la localidad locCelda. 
 
 ## Capítulo 4 (y último)
  
