@@ -1,6 +1,6 @@
 ### Tutorial en Video
 
-Existe un tutorial por capítulos en Youtube, para su mejor visualización recomendamos verlos a pantalla completa y con la mejor resolución disponible (720p).
+Existe un tutorial por capítulos en Youtube, para su mejor visualización recomendamos verlos a pantalla completa y con la mejor resolución disponible (720p). Tened en cuenta que se trata de un tutorial para Superglús, el precursor de ngPAWS, y por tanto es posible que alguna cosa no encaje del todo, pero en definitiva puede ser de gran ayuda.
 
 Aquí están los enlaces a los capítulos:
 
@@ -21,7 +21,3 @@ Capítulo 6 (parte I): [[Puzzles sin saber programar|http://www.youtube.com/watc
 Capítulo 6 (parte II): [[Puzzles sin saber programar|http://www.youtube.com/watch?v=Kk5NAn78WVM]]
 
 Capítulo 7: [[Sonidos|http://www.youtube.com/watch?v=ZavlaDdDoG8]]
-
-Capítulo 8 (parte I): [[Agradecimientos y Pagina de Superglus|http://www.youtube.com/watch?v=1_6D1mbyOFo]]
-
-Capítulo 8 (parte II): [[Agradecimientos y Pagina de Superglus|http://www.youtube.com/watch?v=PGx_8n6JOIA]]
