@@ -33,6 +33,12 @@ Además, tenemos una serie de micro-tutoriales que explican como hacer tareas ha
 * [[Tutorial clásico|http://www.ngpaws.com/wikires/PAWS_Introduccion.pdf]] (empezar a leer en el punto "El Guion inicial")
 
 
+### No me apetece mucho programar los puzzles
+
+Bueno, el editor de ngPAWS trae incorporado un "generador de código" que aunque no te evitará tener que poner el código en su sitio, si te evitará tener que programar, al menos para puzzles sencillos. Aquí tenéis un tutorial de como usarlo:
+
+[[El generador automático de código]]
+
 ### Mejorando ngPAWS (solo para programadores javascript)
 
 Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, pero para ello es necesario saber programar en javascript. Si eres nuevo en ngPAWS olvídate de esto por ahora, porque es muy probable que no lo necesites nunca.
