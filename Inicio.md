@@ -25,10 +25,13 @@ Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la
 
 Tenemos dos tutoriales para ngPAWS: el tutorial "La Torre", basado en el tutorial hecho en los 90s para el parser NMP, que también fue usado más tarde para el parser Superglús, y que es muy fácil de enteder (ha sido incluso usado para otros parsers  como AGE o InformATE) y un enlace al tutorial clásico de PAWS. Este tutorial clásico no hace de ser necesariamente compatible con ngPAWS al 100%, pero da más ideas de como hacer cosas que el tutorial "La Torre". Recomiendo su lectura solo después del primero.
 
+Además, tenemos una serie de micro-tutoriales que explican como hacer tareas habituales, desde las más sencillas (crear una localidad, crear un objeto) hasta algunas más complicadas (crear un NPC que se mueve). También lo recomiendo antes que el clásico.
+
+
 * [[La Torre]]
+* [[micro-tutoriales]]
 * [[Tutorial clásico|http://www.ngpaws.com/wikires/PAWS_Introduccion.pdf]] (empezar a leer en el punto "El Guion inicial")
 
-Además, tenemos una serie de "[[micro-tutoriales]]" que explican como hacer tareas habituales, desde las más sencillas (crear una localidad, crear un objeto) hasta algunas más complicadas (crear un NPC que se mueve).
 
 ### Mejorando ngPAWS (solo para programadores javascript)
 
