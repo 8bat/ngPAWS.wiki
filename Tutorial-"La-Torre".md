@@ -1,14 +1,13 @@
-{{:tutoriales:latorre.jpg|}}
-===== Tutorial: La Torre =====
+### Tutorial: La Torre
 
 
-Este tutorial fue originalmente creado para el parser NMP, y editado en un fanzine, por lo que fue creado en varios capítulos. Dichos capitulos se mantienen en esta documentación.
+Este tutorial fue originalmente creado para el parser NMP, y editado en un fanzine, por lo que fue creado en varios capítulos. Dichos capítulos se mantienen en esta documentación.
 
-**//Nota: Esta serie de artículos se realizaron para el parser NMP y han sido adaptados a Superglús. Dado que la serie original quedó incompleta este tutorial tampoco finaliza. No obstante esperamos que lo visto hasta aquí os sirva de ayuda para entender Superglús y que vosotros mismos podáis finalizar esta aventura.
+**//Nota: Esta serie de artículos se realizaron para el parser NMP y han sido adaptados a ngPAWS. Dado que la serie original quedó incompleta este tutorial tampoco finaliza. No obstante esperamos que lo visto hasta aquí os sirva de ayuda para entender ngpAWS y que vosotros mismos podáis finalizar esta aventura.
 //**
 
 
-==== Capítulo 1 ====
+## Capítulo 1
 
 
 Esta serie de artículos esta dedicada a todos aquellos que nunca habéis programado vuestra propia aventura, y que pensáis que crear una incluso con un parser ha de ser difícil, por ello comienzo estos artículos en los que enseñaré, paso a paso, el modo de crear una aventura con Superglús.
