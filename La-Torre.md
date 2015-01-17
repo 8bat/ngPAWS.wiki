@@ -31,33 +31,48 @@ Nuestro siguiente cometido es crear las descripciones, aunque si aún no las ten
 
 Por otro lado, te darás cuenta de que no hemos escogido el mismo nombre directo como etiqueta para cada una de las localidades. Esto es debido a que, si se encuentra el mismo nombre en otro lugar (un mensaje, por ejemplo), también será sustituido, lo cuál no es lo que pretendemos. Así, debemos ponerle un prefijo ("l", en el listado más abajo), o un sufijo (por ejemplo, "_loc"), eso es preferencia de cada uno. Ésto se hará también para los mensajes, objetos, ...
 
+
+
 Para poner las descripciones en ngPAWS pulsamos sobre la pestaña de la parte superior identificada como Localidades (o el apartado LTX en el fichero TXP si no usas el editor) y sustituir los textos que aparecen por los siguientes:
 
 ```
-/0 = lIntro
+/0
 La Torre
 Buscas fama y gloria, pero la fama y la gloria cuestan ...
 ¿Cuánto estás dispuesto a pagar?
 
-/1 = lHall
+/1
 Estás junto a la puerta principal. A su lado puedes una mesa de guardia y en la pared norte hay una chimenea.
 
-/2 = lBarracon
+/2
 Varios maltrechos catres se amontonan en esta habitación.
 
-/3 = lEscalera
+/3
 El viento ulula a través de la empinada escalera de caracol, una vieja armadura parece vigilar la escalera.
 
-/4 = lCelda
+/4
 Una silenciosa estancia débilmente alumbrada por los rayos de luna que se filtran a través de un pequeño ventanuco. El suelo está lleno de paja, colgando de unos grilletes en la pared observas un esqueleto humano.
 
-/5 = lEscalera2
+/5
 Los desgastados peldaños de piedra resbalan en ocasiones. A mitad de la escalera una antorcha en la pared impide que la oscuridad sea completa.
 
-/6 = lDormitorio
+/6
 Una gran cama preside la estancia, los gruesos barrotes no permiten la salida por la ventana, aunque de todos modos estaría demasiado alta.
 </code>
 ```
+
+Además, para poder después referenciar a las localidades por su nombre si tener que acordarnos de su número, vamos a las solapa "Definiciones" ("Definitions", o si no usamos el editor, la zona al principio del código anterior a la sección "CTL") y ponemos esto al final de la misma:
+
+```
+#define loc lIntro 0
+#define loc lHall 1
+#define loc lBarracon 2
+#define loc lEscalera 3
+#define loc lCelda 4
+#define loc lEscalera2 5
+#define loc lDormitorio 6
+```
+
 
 Ahora nos dirigimos a la pestaña _Conexiones_ y sustituimos el texto existente por el que sigue a continuación:
 
@@ -251,7 +266,7 @@ Para cada objeto ponemos primero su número y seguidamente su nombre, todo ello 
 
 Tras esto viene el nombre que identifica al objeto y que será el que el jugador habrá de teclear para referirse a el. También podemos añadir un adjetivo como en el caso de la barra u omitirlo utilizando el carácter especial _. Una vez descrito todo eso sólo nos quedan las 64 propiedades de objeto que están repartidas en dos bloques de 32 para una mayor legibilidad. No vamos a entrar en describir esto ahora, se quedan todas a cero.
 
-Ademas de las localidades definidas por el programador hay tres números asignados a localidades especiales que son las siguientes (ver también [[varios:localidades especiales]]: 
+Ademas de las localidades definidas por el programador hay tres números asignados a localidades especiales que son las siguientes: 
 
   * 252: El objeto no está en ninguna parte (de momento no es visible).
   * 253: El objeto lo llevamos puesto (es una prenda).
