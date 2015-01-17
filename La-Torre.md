@@ -541,4 +541,4 @@ DESATAR FUNDA
 
 _Bien, pues aquí termina el tutorial tal y como se creó. Como veis está incompleto, pero espero que haya servido para que tengáis una buena iniciación en la programación en ngPAWS.
 
-Dejamos aquí disponible el [código fuente|http://www.ngpaws.com/wikires/tuturial_la_torre.txp] de esta aventura tal como está.
+Dejamos aquí disponible el [código fuente|http://www.ngpaws.com/wikires/tutorial_la_torre.txp] de esta aventura tal como está.
