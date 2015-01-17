@@ -431,6 +431,7 @@ Bien, nuestra mini-aventura está casi terminada, al menos en su esqueleto princ
 Como veréis he dejado de lado las sábanas, mas que nada por simplificar el código y que resulte más fácil de entender, así que las sabanas no aparecerán nunca. 
 
 Bien, vayamos por partes: 
+
 Para que el jugador sepa que hay una funda deberá examinar la cama, por lo que añadiremos las siguientes entradas en la tabla de respuestas: 
 
 ```
@@ -463,11 +464,9 @@ Bien, primeramente, y ya sin otra salida posible, tendremos que usar un flag. Ta
 
 Si el flag vale 0 (que es el valor por defecto), querrá decir que las ataduras están intactas. Si vale 1 querrá decir que las ligaduras han sido cortadas. 
 
-Añadamos las siguientes entradas en la tabla de respuestas, colocando el vocabulario que fuera necesario (espero que ya sepáis hacerlo) en la tabla de vocabulario: 
+Añadamos las siguientes entradas en la tabla de respuestas: 
 
 ```
-#define flg fFundaAtada = 255
-
 COGER FUNDA        
  AT lDormitorio
  ISAT oFunda 252   ; Funda está en la cama.
@@ -476,30 +475,38 @@ COGER FUNDA
  DONE
 ```
 
+Añadir esto también en la zona de definiciones:
+
+```
+#define flg fFundaAtada = 255
+```  
+
+No necesitamos añadir la palabra FUNDA al vocabulario porque ya lo hicimos cuando creamos los objetos (Está como `FUNDA         55       noun`).
 
 El condacto "DONE" es muy importante, puesto que evita que se siga ejecutando la tabla de respuestas, impidiendo así que se llegue a la entrada por defecto "COGER _", que está más abajo, cosa que no nos interesa. Así hemos impedido que el jugador coja la funda, a pesar de que con un EXAMINAR la ve.
+
+Añadamos esto para poder coger la funda si ya no está atada:
 
 ```
 COGER FUNDA        
  AT lDormitorio
  ISAT oFunda 252
- NOTZERO fFundaAtada
+ NOTZERO fFundaAtada ; No está atada
  CREATE oFunda  ; Creamos la funda
  GET oFunda     ; La cogemos, ahora la
                   ; funda ya es un objeto
  DONE             ; normal.
 ```
 
+¿pero como la desatamos?
  
-Y ahora veamos como haremos para cortar las ligaduras.
-
-En el vocabulario: 
+Vamos a añadir la palabra ligaduras al vocabulario: 
 
 ```
 LIGADURAS 59 noun
 ```
 
-En la tabla de respuestas pongamos: 
+Y en la tabla de respuestas añadimos: 
 
 ```
 CORTAR LIGADURAS       
@@ -512,16 +519,18 @@ CORTAR LIGADURAS
  DONE
 ```
 
-Algunos autores de aventuras obligan al jugador a teclear la orden completa "CORTAR LIGADURAS CON CUCHILLO", pero yo considero que eso es restar jugabilidad, puesto que el jugador, si lleva el cuchillo, se da por supuesto que lo usará en lugar de usar las uñas o los dientes no?. En todo caso, si lo preferís, bastará con añadir las condiciones: 
+Algunos autores de aventuras obligan al jugador a teclear la orden completa "CORTAR LIGADURAS CON CUCHILLO", en mi opinión resta jugabilidad, puesto que el jugador, si lleva el cuchillo, se da por supuesto que lo usará en lugar de usar las uñas o los dientes ¿no?. En todo caso, si lo preferís, bastará con añadir las condiciones: 
 
 ```
  PREP CON
  NOUN2 CUCHILLO
 ```
 
-... después de "AT lDormitorio". Es necesario añadir, por supuesto, las palabras del vocabulario necesarias, si no lo están ya. En este caso, debemos comprobar que "con" y "cuchillo" está en la sección de vocabulario, el primero como preposición, y el segundo como nombre.
+... después de "AT lDormitorio". 
 
-Añadamos la entrada para el caso de que el jugador quisiera desatar la funda: 
+Además, si forzáis a que escriba "con cuchillo" Es necesario añadir, por supuesto, las palabras del vocabulario necesarias, si no lo están ya. En este caso, debemos comprobar que "con" y "cuchillo" está en la sección de vocabulario, el primero como preposición, y el segundo como nombre. Lo cierto es que ambas están, porque la preposición CON viene ya puesta de serie, y el nombre CUCHILLO lo añadimos cuando pusimos los objetos.
+
+Añadamos justo debajo la entrada para el caso de que el jugador quisiera desatar la funda pero falle en alguna de las condiciones: 
 
 ```
 DESATAR FUNDA           
@@ -530,5 +539,6 @@ DESATAR FUNDA
  DONE
 ```
 
+_Bien, pues aquí termina el tutorial tal y como se creó. Como veis está incompleto, pero espero que haya servido para que tengáis una buena iniciación en la programación en ngPAWS.
 
-Dejamos aquí disponible el [código fuente|http://www.caad.es/superglus/ficheros/other/latorre.TXP] de esta aventura tal como está.
+Dejamos aquí disponible el [código fuente|http://www.ngpaws.com/wikires/tuturial_la_torre.txp] de esta aventura tal como está.
