@@ -74,7 +74,7 @@ Además, para poder después referenciar a las localidades por su nombre si tene
 ```
 
 
-Ahora nos dirigimos a la pestaña _Conexiones_ ("Connections" o el apartado CNX si no usamos el editor) y sustituimos el texto existente por el que sigue a continuación:
+Ahora nos dirigimos a la pestaña _Conexiones_ ("Connections" o el apartado CON si no usamos el editor) y sustituimos el texto existente por el que sigue a continuación:
 
 ```
 /0
