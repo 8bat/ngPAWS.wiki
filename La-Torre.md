@@ -58,7 +58,7 @@ Los desgastados peldaños de piedra resbalan en ocasiones. A mitad de la escaler
 
 /6
 Una gran cama preside la estancia, los gruesos barrotes no permiten la salida por la ventana, aunque de todos modos estaría demasiado alta.
-</code>
+
 ```
 
 Además, para poder después referenciar a las localidades por su nombre si tener que acordarnos de su número, vamos a las solapa "Definiciones" ("Definitions", o si no usamos el editor, la zona al principio del código anterior a la sección "CTL") y ponemos esto al final de la misma:
@@ -136,7 +136,7 @@ EMPUJAR ANTORCHA
  NOTZERO flgConex
  WRITELN "La antorcha no cede más."
  DONE    
-</code>
+
 ```
 
 Explicaciones: 
