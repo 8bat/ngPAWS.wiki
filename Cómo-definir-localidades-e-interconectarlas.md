@@ -23,7 +23,7 @@ Además, es recomendable que en el apartado "Definitions" (Definiciones, o al pr
 #define loc lTiovivo 3
 ```
 
-Así después cada vez que queramos hacer referencia a la localidad del parque (que sería la localidad 1) lo haremos poniendo lParque en lugar de 1 (que es más difícil de recordad).
+Así después cada vez que queramos hacer referencia a la localidad del parque (que sería la localidad 1) lo haremos poniendo lParque en lugar de 1 (que es más difícil de recordar).
 
 ### Conexiones
 
