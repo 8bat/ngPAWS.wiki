@@ -74,7 +74,7 @@ Además, para poder después referenciar a las localidades por su nombre si tene
 ```
 
 
-Ahora nos dirigimos a la pestaña _Conexiones_ y sustituimos el texto existente por el que sigue a continuación:
+Ahora nos dirigimos a la pestaña _Conexiones_ ("Connections" o el apartado CNX si no usamos el editor) y sustituimos el texto existente por el que sigue a continuación:
 
 ```
 /0
@@ -97,7 +97,7 @@ Ahora nos dirigimos a la pestaña _Conexiones_ y sustituimos el texto existente 
 
 Veamos que es todo esto: a la primera localidad (0, ó lInicial) no se le pone una descripción como a las otras, pues será la empleada para presentar el juego. Supongo que no os será demasiado difícil ver como se describen las conexiones, baste decir que no hay más que poner cada una de las salidas de la localidad seguida de la localidad a la que se llega por ellas. Como podéis ver no he puesto la salida que esta tachada en el plano (la de la equis o cruz), pues en un principio no existe.
 
-Como hemos dicho, la localidad 0 o lInicial, la usaremos de presentación, para ello, copiaremos este código en la solapa P1 (Proceso 1), al final (sin substituir lo que hay ya):
+Como hemos dicho, la localidad 0 o lInicial, la usaremos de presentación, para ello, copiaremos este código en la solapa Process 1 (Proceso 1, o sección PRO 1 si no usamos el editor), al final (sin substituir lo que hay ya):
 
 ```
 _ _
@@ -111,13 +111,15 @@ Este código, básicamente hace que tras describirse la localidad, si estamos en
 
 Bien, hecho esto si ejecutamos el test del juego (F5), podremos ya movernos por la torre, excepto por la localidad lCelda (ó 4).
 
+En la pantalla de presentacion veremos un mensaje que pone que podemos ver una antorcha. Esto es así porque ngPAWS trae un objeto de ejemplo en la aventura "base" de la que partimos, la antorcha, que precisamente está en la localidad 0. Nos libraremos de ese mensaje más tarde.
+
 **LA PUERTA SECRETA**
 
 Bien, ahora quizá debería empezar a hablar de los objetos, pero entonces no veríais nada de programación en esta entrega, por lo que lo que voy a hacer es las órdenes encargadas de permitirnos el acceso a la localidad de la celda. Para ello debéis saber que (como muchos habréis ya supuesto), la antorcha que hay en mitad de la escalera sirve para abrir una puerta secreta, que nos da acceso a la localidad lCelda. 
 
 En primer lugar bastará con que empujemos la antorcha para que la puerta se abra, y tirar de ella para cerrarla.
 
-Bien, vamos allá: abramos la tabla de respuestas (Alt+R) y escribamos lo siguiente justo debajo de la linea que pone "Coloca aquí tus propias respuestas": 
+Bien, vamos allá: abramos la tabla de respuestas (Alt+R, o sección PRO 0 si no usamos el editor) y escribamos lo siguiente justo debajo de la linea que pone "Coloca aquí tus propias respuestas". Todas nuestras respuestas deben situarse en esa zona, que está a mitad del código de esa solapa, el resto de código conforma las respuestas por defecto que ya da ngPAWS a un montón de frases del jugador. Bien, pues ponemos esto:
 
 ```
 #define flg flgConex = 100
@@ -145,21 +147,24 @@ Explicaciones:
 
 Realizamos la entrada EMPUJAR ANTORCHA, por lo que las siguientes instrucciones sólo se ejecutarán si el jugador teclea eso. 
 
-Luego comprobamos que estamos en la localidad adecuada (AT lEscalera2), si no es así tampoco se ejecutarán las siguientes ordenes. 
+Luego comprobamos que estamos en la localidad adecuada ([[AT|AT_ES]] lEscalera2), si no es así tampoco se ejecutarán las siguientes ordenes. 
 
 _voc_OESTE aparece en el ejemplo varias veces. Todo el vocabulario se almacena en identificadores, que no interfieren con los identificadores del usuario porque llevan como prefijo “_voc_”. Así, por ejemplo, el verbo empujar puede ser referenciado como el identificador _voc_EMPUJAR (en mayúsculas o minúsculas según se haya definido en el juego), con el valor del número asignado al citado verbo. En este caso, se trata de poder indicar, en los condactos [[GETEXIT|GETEXIT_ES]] y [[SETEXIT|SETEXIT_ES]], como se verá a continuación, la dirección de una salida. 
 
-La siguiente instrucción (GETEXIT) nos devuelve el número de localidad al que nos lleva determinada salida (en este caso, la OESTE) de la localidad actual, o 255 si esa salida no existe, por tanto lo usaremos para saber si la entrada secreta está abierta. El valor será almacenado en el flag fConex, que es el flag 100, porque así se ha definido antes. 
+La siguiente instrucción ([[GETEXIT|GETEXIT_ES]]) nos devuelve el número de localidad al que nos lleva determinada salida (en este caso, la OESTE) de la localidad actual, o 255 si esa salida no existe, por tanto lo usaremos para saber si la entrada secreta está abierta. El valor será almacenado en el flag fConex, que es el flag 100, porque así se ha definido antes. 
 
 "[[EQ|EQ_ES]] fConex 255": De nuevo una condición, que de no cumplirse impedirá la ejecución de las ordenes siguientes. Esta se cumple si el flag flgConex contiene un valor de 255, lo cual será así si no hay salida al oeste (la puerta cerrada), pues GETEXIT habrá puesto un 255 en el flag fConex. 
 
-Ahora ya hemos comprobado que todo está en regla, por lo que no tenemos más que informar al jugador y abrir la puerta, para lo cual primero se usa SETEXIT, que crea una salida al OESTE (definida según el verbo de vocabulario, accesible mediante _voc_OESTE) en la localidad actual y que tiene por destino la localidad lCelda, y luego muestra el mensaje adecuado. 
+Ahora ya hemos comprobado que todo está en regla, por lo que no tenemos más que informar al jugador y abrir la puerta, para lo cual primero se usa [[SETEXIT|SETEXIT_ES]], que crea una salida al OESTE (definida según el verbo de vocabulario, accesible mediante _voc_OESTE) en la localidad actual y que tiene por destino la localidad lCelda, y luego muestra el mensaje adecuado. 
 
 La orden DONE final indica que ya se ha contestado al jugador, por lo que no sigue buscando más entradas que coincidan con lo que el jugador tecleo (EMPUJAR ANTORCHA), así que no llega a la siguiente entrada: 
 
 La segunda entrada está pensada para que responda al jugador si este trata de empujar más aún la antorcha, su estructura es muy similar, excepto en que comprueba que el flag fConex *no* es 255 (es decir, que hay una salida al oeste) y pone el mensaje en ese caso. 
 
 Bueno, pues por esta entrega nada más, en la siguiente trataremos acerca de los objetos y veremos como cerrar esta puerta secreta (cosa que ya podéis ir pensando por vuestra cuenta, no es muy diferente a la manera de abrirla). 
+
+Solo un último detalle: la definición del flag fConex en la tabla de respuestas es posible, porque siempre que no se use fConex antes de definirlo funcionará, sin embargo es preferible tener todas las definiciones juntas en un mismo sitio, para poder revisarlas si es necesario, por eso vamos a tomar la línea
+`#define flg flgConex = 100` y la vamos a mover al apartado de definiciones (donde pusimos los "define" de las localidades) y la ponemos justo debajo.
 
 ## Capítulo 2
 
