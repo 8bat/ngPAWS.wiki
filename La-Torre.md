@@ -122,11 +122,11 @@ En primer lugar bastará con que empujemos la antorcha para que la puerta se abr
 Bien, vamos allá: abramos la tabla de respuestas (Alt+R, o sección PRO 0 si no usamos el editor) y escribamos lo siguiente justo debajo de la linea que pone "Coloca aquí tus propias respuestas". Todas nuestras respuestas deben situarse en esa zona, que está a mitad del código de esa solapa, el resto de código conforma las respuestas por defecto que ya da ngPAWS a un montón de frases del jugador. Bien, pues ponemos esto:
 
 ```
-#define flg flgConex = 100
+#define flg fConex = 100
 
 EMPUJAR ANTORCHA        
  AT lEscalera2
- GETEXIT _voc_OESTE flgConex
+ GETEXIT _voc_OESTE fConex
  EQ flgConex 255
  SETEXIT _voc_OESTE lCelda
  WRITELN "Al empujar la antorcha una porción de pared se abre al oeste dando acceso a una estancia."
@@ -134,7 +134,7 @@ EMPUJAR ANTORCHA
 
 EMPUJAR ANTORCHA
  AT lEscalera2
- GETEXIT _voc_OESTE flgConex
+ GETEXIT _voc_OESTE fConex
  NOTZERO flgConex
  WRITELN "La antorcha no cede más."
  DONE    
@@ -164,11 +164,11 @@ La segunda entrada está pensada para que responda al jugador si este trata de e
 Bueno, pues por esta entrega nada más, en la siguiente trataremos acerca de los objetos y veremos como cerrar esta puerta secreta (cosa que ya podéis ir pensando por vuestra cuenta, no es muy diferente a la manera de abrirla). 
 
 Solo un último detalle: la definición del flag fConex en la tabla de respuestas es posible, porque siempre que no se use fConex antes de definirlo funcionará, sin embargo es preferible tener todas las definiciones juntas en un mismo sitio, para poder revisarlas si es necesario, por eso vamos a tomar la línea
-`#define flg flgConex = 100` y la vamos a mover al apartado de definiciones (donde pusimos los "define" de las localidades) y la ponemos justo debajo.
+`#define flg fConex = 100` y la vamos a mover al apartado de definiciones (donde pusimos los "define" de las localidades) y la ponemos justo debajo.
 
 ## Capítulo 2
 
-Seguimos con esta serie de artículos dedicados a enseñar a los que nunca habéis programado una aventura a hacerlo. En esta entrega hablaremos de los siempre necesarios objetos y de como cerrar aquella dichosa puerta de la que hablabamos en el número anterior. 
+En esta entrega hablaremos de los siempre necesarios objetos y de como cerrar aquella dichosa puerta de la que hablábamos en el número anterior. 
 
 **LA PUERTA** 
 
@@ -197,21 +197,21 @@ Explicaciones:
 
 Añadimos la entrada TIRAR ANTORCHA, por lo que las siguientes instrucciones sólo se ejecutarán si el jugador teclea eso. 
 
-Luego comprobamos que estamos en la localidad adecuada (AT lEscalera2), si no es así tampoco se ejecutarán las siguientes ordenes. 
+Luego comprobamos que estamos en la localidad adecuada ([[AT|AT_ES]] lEscalera2), si no es así tampoco se ejecutarán las siguientes ordenes. 
 
-Obtenemos con GETEXIT la localidad a la que iríamos al oeste. 
+Obtenemos con [[GETEXIT|GETEXIT_ES]] la localidad a la que iríamos al oeste. 
 
 Comprobamos que no es 255 (en cuyo caso la puerta ya está cerrada). 
 
-Ahora ya hemos comprobado que todo está en regla, por lo que no tenemos más que informar al jugador y cerrarla, para ello lo primero es usar CLEAREXIT, para destruir la salida. 
+Ahora ya hemos comprobado que todo está en regla, por lo que no tenemos más que informar al jugador y cerrarla, para ello lo primero es usar [[CLEAREXIT|CLEAREXIT_ES]], para destruir la salida. 
 
 La orden DONE final indica que ya se ha contestado al jugador, por lo que no sigue buscando más entradas que coincidan con lo que el jugador tecleó (TIRAR ANTORCHA), así que no llega a la siguiente entrada: 
 
-La segunda entrada está pensada para que responda al jugador si este trata de tirar aún más la antorcha, su estructura es muy similar, excepto en que comprueba que el flag flgConex sí es 255 (es decir, que no hay una salida al oeste) y pone el mensaje en ese caso.
+La segunda entrada está pensada para que responda al jugador si este trata de tirar aún más la antorcha, su estructura es muy similar, excepto en que comprueba que el flag fConex sí es 255 (es decir, que no hay una salida al oeste) y pone el mensaje en ese caso.
 
 **Código sobrante**
 
-En el código de abrir la puerta y en el de cerrarla hay en cada uno dos líneas de código innecesarias, el próximo número hablaré de ellas, pero vosotros podéis ir buscándolas por vuestra cuenta. 
+En el código de abrir la puerta y en el de cerrarla hay en cada uno dos líneas de código innecesarias, el próximo capítulo hablaré de ellas, pero vosotros podéis ir buscándolas por vuestra cuenta. 
 
 **OBJETOS** 
 
@@ -221,23 +221,34 @@ Los objetos son fundamentales en casi cualquier aventura conversacional, y nos s
   * un trozo de carbón 
   * unas raídas sábanas 
   * un pequeño cuchillo 
+  * una funda de colchón
 
-Por tanto su descripción en la pestaña Objetos (ALT+O) quedaría de la siguiente forma (reemplazar lo que hay): 
+Por tanto su descripción en la pestaña Objetos (ALT+O, Objects o sección OTX) quedaría de la siguiente forma (reemplazar lo que hay): 
 
 ```
-/0 = oBarra
+/0
 una barra de hierro
-/1 = oCarbon
+/1
 un trozo de carbón
-/2 = oSabanas
-unas raidas sábanas
-/3 = oCuchillo
+/2
+unas raídas sábanas
+/3
 un pequeño cuchillo
-/4 = oFunda
+/4
 unas fundas de catre
 ```
-   
-Y en la pestaña Objetos [2] (ALT+B) quedaria la siguiente forma (reemplazar lo que hay): 
+
+Además, vamos a añadir al final de la zona de definiciones los siguiente:
+
+```
+#define obj oBarra 0
+#define obj oCarbon 1
+#define obj oSabanas 2
+#define obj oCuchillo 3
+#define obj oFunda 4
+```   
+
+Y en la pestaña Objetos [2] (ALT+B, Object data, o sección OBJ si no usais el editor) quedaría la siguiente forma (reemplazar lo que hay): 
 
 ```
 /oBarra      252          2        BARRA        HIERRO   ATTR aFemale
@@ -247,7 +258,7 @@ Y en la pestaña Objetos [2] (ALT+B) quedaria la siguiente forma (reemplazar lo 
 /oFunda      252          1        FUNDA        _        ATTR aFemale
 ```
 
-Por último, en la solapa de Vocabulario, hacia la línea 55, podemos encontrar el final de la lista de nombres (en esta solapa están las palabras que entiende el juego), tras la última añadimos lo siguiente:
+Por último, en la solapa de Vocabulario (Vocabulary, o sección VOC si no usáis el editor), buscad la palabra "ANTORCHA" y justo detrás añadimos lo siguiente:
 
 ```
 BARRA 51 noun
