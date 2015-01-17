@@ -3,7 +3,7 @@ Bienvenido al wiki de ngPAWS. En las siguientes páginas encontrarás toda la in
 
 ***
 
-_Nota: la documentación en español está en construcción, y ahora mismo está hecho solo alrededor del 60%, por lo que es muy posible que encuentres enlaces rotos. Sin embargo, dado que ngPAWS está fuertemente basado en Superglús, la documentación del Superglús es válida al 99%. Podéis encontrarla [aquí](http://www.caad.es/superglus)._
+_Nota: la documentación en español está en construcción, y ahora mismo está hecho solo alrededor del 80%, por lo que es posible que encuentres enlaces rotos. Sin embargo, dado que ngPAWS está fuertemente basado en Superglús, la documentación del Superglús es válida al 99%. Podéis encontrarla [aquí](http://www.caad.es/superglus)._
 
 ***
 
