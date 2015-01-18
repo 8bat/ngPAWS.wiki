@@ -1,13 +1,13 @@
 ## Creando puzles sin programar con ngPAWS
 
-Este artículo pretende ilustrar cómo conseguir, por medio del Generador de Puzles de ngPAWS, programar puzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
+Este artículo pretende ilustrar como conseguir, por medio del Generador de Puzles de ngPAWS, programar puzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
 
 _Nota: Los pantallazos mostrados en el artículo son de una versión del generador de puzles funcionando en linux, por eso el aspecto es ligeramente diferente, pero en el fondo es lo mismo._
 
 
 ### El puzle del refresco
 
-Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta es la definición: “El jugador deberá introducir o meter una moneda en la ranura de la maquina, por lo cual, el modo de resolver el pzzle será [METER MONEDA EN RANURA]. “. Bien, esto es la definición del puzle, pero hay determinadas cosas que están implícitas que conviene detallar:
+Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta es la definición: “El jugador deberá introducir o meter una moneda en la ranura de la maquina, por lo cual, el modo de resolver el puzzle será [METER MONEDA EN RANURA]. “. Bien, esta es la definición del puzle, pero hay determinadas cosas que están implícitas que conviene detallar:
 
 * Debemos llevar la moneda
 * Debemos estar en la misma localidad de la máquina para poder usarla
@@ -33,7 +33,7 @@ Además, hemos quedado en que es necesario tener la moneda para poder realizar e
 
 Para ello marcamos la primera casilla de “El objeto”, rellenamos el campo de la derecha con “oMoneda” y en el desplegable elegimos “Lo llevamos”. Además, escribimos el texto que aparecerá en caso de fallo (si no llevamos la moneda). Escribimos “¿Qué moneda?”
 
-Por último, dijimos como condición que para poder meter la moneda en la máquina es requisito indispensable que estemos en ella localidad de la máquina, así que añadimos la condición de localidad: marcamos “Ligado a localidad” y ponemos “lMaquina” en el campo “Localidad”. También ponemos “¿Dónde quieres meter la moneda?” en el campo “Texto cuando falla” (que corresponde al texto a mostrar si no estamos en la localidad).
+Por último, dijimos como condición que para poder meter la moneda en la máquina es requisito indispensable que estemos en la localidad de la máquina, así que añadimos la condición de localidad: marcamos “Ligado a localidad” y ponemos “lMaquina” en el campo “Localidad”. También ponemos “¿Dónde quieres meter la moneda?” en el campo “Texto cuando falla” (que corresponde al texto a mostrar si no estamos en la localidad).
 
 El resultado es algo así:
 
