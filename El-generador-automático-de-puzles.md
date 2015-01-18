@@ -7,7 +7,7 @@ _Nota: Los pantallazos mostrados en el artículo son de una versión del generad
 
 ### El puzle del refresco
 
-Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta es la definición: “El jugador deberá introducir o meter una moneda en la ranura de la maquina, por lo cual, el modo de resolver el puzzle será [METER MONEDA EN RANURA]. “. Bien, esta es la definición del puzle, pero hay determinadas cosas que están implícitas que conviene detallar:
+Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta es la definición: “El jugador deberá introducir o meter una moneda en la ranura de la maquina, por lo cual, el modo de resolver el puzle será [METER MONEDA EN RANURA]. “. Bien, esta es la definición del puzle, pero hay determinadas cosas que están implícitas que conviene detallar:
 
 * Debemos llevar la moneda
 * Debemos estar en la misma localidad de la máquina para poder usarla
@@ -73,6 +73,6 @@ Ahora con pulsar en el botón con el triángulo verde (dale al play) y obtendrem
 
 El generador de puzles de ngPAWS permite grabar los puzles una vez que los tenemos hechos. Esto sirve para poder recuperar los datos que generan el código si en el futuro queremos cambiar algo, puesto que no es posible recuperarlo desde el código ya generado. Por eso, si en el futuro decidierais cambiar la moneda por un billete, es bastante recomendable poder recuperar los formularios rellenados en lugar de tener que escribir todo de nuevo.
 
-Además, existen multitud de puzles que son muy similares y pueden ser generados con facilidad a partir de otros con solo cambiar algunas cosas, con o cual es posible cargar un puzle, modificar algunas cosas, y volverlo a grabar con otro nombre (generando además el código de este segundo puzzle).
+Además, existen multitud de puzles que son muy similares y pueden ser generados con facilidad a partir de otros con solo cambiar algunas cosas, con o cual es posible cargar un puzle, modificar algunas cosas, y volverlo a grabar con otro nombre (generando además el código de este segundo puzle).
 
 [[Siguiente capítulo|El generador automático de puzles- Segunda parte]]
