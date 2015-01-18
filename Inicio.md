@@ -41,7 +41,7 @@ ngPAWS no tiene un tutorial en vídeo, pero dado que el compatible al 95% con su
 
 Bueno, el editor de ngPAWS trae incorporado un "generador de código" que aunque no te evitará tener que poner el código en su sitio, si te evitará tener que programar, al menos para puzzles sencillos. Aquí tenéis un tutorial de como usarlo:
 
-[[El generador automático de código]]
+[[El generador automático de puzzles]]
 
 ### Mejorando ngPAWS (solo para programadores javascript)
 
