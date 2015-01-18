@@ -1,11 +1,11 @@
-### Creando puzzles sin programar con ngPAWS
+## Creando puzzles sin programar con ngPAWS
 
 Este artículo pretende ilustrar cómo conseguir, por medio del Generador de Código de ngPAWS, programar puzzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
 
 _Nota: Los pantallazos mostrados en el artículo son de una versión del generador de código funcionando en linux, por eso el aspecto es ligeramente diferente, pero en el fondo es lo mismo._
 
 
-El puzzle del refresco
+### El puzzle del refresco
 
 Bien, lo primero que necesitamos es decidir como va a funcionar el puzzle, y esta es la definición: “El jugador deberá introducir o meter una moneda en la ranura de la maquina, por lo cual, el modo de resolver el puzzle será [METER MONEDA EN RANURA]. “. Bien, esto es la definición del puzzle, pero hay determinadas cosas que están implícitas que conviene detallar:
 
@@ -23,6 +23,9 @@ Al abrir el Generador de Código nos  encontramos con una ventana que tiene tres
 Pues bien, vamos allá, abrimos el Generador de Código (menú Herramientas) y nos encontramos con esta pantalla:
 
 ![Codegen1](http://www.ngpaws.com/wikires/codegen1.png)
+
+
+### Condiciones
 
 Veamos como rellenamos esta primera pantalla: hemos quedado que el puzzle requiere que escribamos “METER MONEDA EN RANURA”, por lo cual vamos a rellenar el campo “Verbo” con “METER”, el campo “Nombre” con “MONEDA”, el campo preposición con “EN” y el campo “Otro nombre” con “RANURA”. Para rellenar las dos últimas opciones hay que marcar primero la casilla de “Requiere preposición” y “Requiere 2º nombre”.
 
@@ -53,24 +56,23 @@ Tras rellenar esto nos encontraremos con algo como esto:
 
 ![Codegen3](http://www.ngpaws.com/wikires/codegen3.png)
 
+### Éxito y generación de código
+
 Pasamos por último a la solapa “Generar”, en la cual sólo tenemos que dar algunos datos finales: El nombre del puzzle (opcional) y el texto que debe salir cuando tenemos éxito.
 
 Ponemos “La maquina de refrescos” en el título, “Metes la moneda en la ranura y tras algunos ruidos internos la maquina deposita un refresco en su bandeja” en el campo de “Texto cuando se tiene éxito”.
 
 Bueno, pues ya lo tenemos todo. Aunque en esta última solapa podemos ver dos opciones más: “Comprobar palabras adicionales para cada opción” y “Comprobar condiciones de flags primero”. Puesto que en este puzzle no tenemos condiciones de flags ni hemos explicado lo que es, de momento ignoramos la segunda, pero vamos a explicar qué significa la primera: Palabras adicionales son aquellas que van más allá de la simple frase VERBO+NOMBRE. Como se puede ver, en nuestro puzzle tenemos como adicional “EN RANURA”. Si marcamos la opción se comprobaran estas palabras también en las opciones de fallo, lo cual quiere decir que sólo llegaremos a decir “¿Qué moneda?” o “¿Dónde quieres meter la moneda?” en caso de que el jugador haya puesto la frase completa, no solamente “METER MONEDA”. En nuestro caso nos interesa que esto sea así, así que lo marcamos.
 
-### Generando el código
-
 Ahora con pulsar en el botón con el triángulo verde (dale al play) y obtendremos en la caja de código, el código necesario que podemos cortar y pegar en nuestra tabla de respuestas, o simplemente desde la tabla de respuestas, dar a botón derecho donde queramos insertarlo, y dar a la opción de importar. Ya tenemos el puzzle sin teclear una sola línea de código:
 
+![Codegen4](http://www.ngpaws.com/wikires/codegen4.png)
 
-Grabando Puzzles
 
-El generador de código de Superglús permite grabar los puzzles una vez que los tenemos hechos. Esto sirve para poder recuperar los datos que generan el código si en el futuro queremos cambiar algo, puesto que no es posible recuperarlo desde el código ya generado. Por eso, si en el futuro decidierais cambiar la moneda por un billete, es bastante recomendable poder recuperar los formularios rellenados en lugar de tener que escribir todo de nuevo.
+### Grabando Puzzles
+
+El generador de código de ngPAWS permite grabar los puzzles una vez que los tenemos hechos. Esto sirve para poder recuperar los datos que generan el código si en el futuro queremos cambiar algo, puesto que no es posible recuperarlo desde el código ya generado. Por eso, si en el futuro decidierais cambiar la moneda por un billete, es bastante recomendable poder recuperar los formularios rellenados en lugar de tener que escribir todo de nuevo.
 
 Además, existen multitud de puzzles que son muy similares y pueden ser generados con facilidad a partir de otros con solo cambiar algunas cosas, con o cual es posible cargar un puzzle, modificar algunas cosas, y volverlo a grabar con otro nombre (generando además el código de este segundo puzzle).
 
-En el siguiente capítulo veremos un puzzle ligeramente más complejo, en el cual se hace uso de condiciones de flags y acciones de salidas.
-
-
-Este artículo está sujeto a la licencia "Reconocimiento-Compartir bajo la misma licencia 3.0 ó 2.5" de Creative Commons.
+[[Siguiente capítulo|El generador automático de código - Segunda parte]]
