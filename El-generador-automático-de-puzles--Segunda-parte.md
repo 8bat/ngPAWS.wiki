@@ -80,4 +80,4 @@ Al no existir palabras adicionales en este puzle la primera opción es indiferen
 
 Nota: la condición de localidad siempre se comprueba primero, independientemente de lo que marquemos en dicha opción, solo afecta al orden de comprobación de condiciones de flag y de objeto.
 
-A partir de aquí basta con generar el puzle usando el botón “PLAY” y de nuevo cortar y pegar, o usar la opción del menú contextual del editor de ngPAWS.
+A partir de aquí basta con generar el puzle usando el botón "GENERAR" que hay en la parte superior (el que parece un botón de "play" de un reproductor), y de nuevo cortar y pegar, o usar la opción del menú contextual del editor de ngPAWS.
