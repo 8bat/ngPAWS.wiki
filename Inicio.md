@@ -37,11 +37,11 @@ Además, tenemos una serie de micro-tutoriales que explican como hacer tareas ha
 ngPAWS no tiene un tutorial en vídeo, pero dado que el compatible al 95% con su predecesor Superglús, sin duda el tutorial de Superglús puede ser de gran ayuda si queréis disfrutar de un [[tutorial en vídeo]].
 
 
-### No me apetece mucho programar los puzzles
+### No me apetece mucho programar los puzles
 
-Bueno, el editor de ngPAWS trae incorporado un "generador de código" que aunque no te evitará tener que poner el código en su sitio, si te evitará tener que programar, al menos para puzzles sencillos. Aquí tenéis un tutorial de como usarlo:
+Bueno, el editor de ngPAWS trae incorporado un "generador de código" que aunque no te evitará tener que poner el código en su sitio, si te evitará tener que programar, al menos para puzles sencillos. Aquí tenéis un tutorial de como usarlo:
 
-[[El generador automático de puzzles]]
+[[El generador automático de puzles]]
 
 ### Mejorando ngPAWS (solo para programadores javascript)
 
