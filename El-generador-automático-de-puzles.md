@@ -50,8 +50,7 @@ Ya tenemos todas nuestras condiciones, vamos a pasar a las acciones. Cuando mete
 
 Pasamos a la siguiente solapa (Acciones) y marcamos la primera casilla “El objeto”, escribimos “oMoneda” en el campo vacío, y marcamos “Desaparece”. Después, marcamos la siguiente casilla “El objeto”, escribimos “oRefresco” y marcamos “Aparece”.
 
-Marcando “Aparece” el objeto aparecerá en la habitación, si queremos que el objeto aparezca en el inventario del jugador deberemos marcar “Aparece en la localidad” y escribir “254” en el campo vacío. Obviamente para otros pu
-zles se puede hacer perfectamente que un objeto aparezca en cualquier otra localidad (por ejemplo en una aventura con escenarios tipo Indiana Jones podemos encontrarnos con una palanca en un pasadizo que al activarla haga aparecer un objeto en otra estancia de las catacumbas).
+Marcando “Aparece” el objeto aparecerá en la habitación, si queremos que el objeto aparezca en el inventario del jugador deberemos marcar “Aparece en la localidad” y escribir “254” en el campo vacío. Obviamente para otros puzles se puede hacer perfectamente que un objeto aparezca en cualquier otra localidad (por ejemplo en una aventura con escenarios tipo Indiana Jones podemos encontrarnos con una palanca en un pasadizo que al activarla haga aparecer un objeto en otra estancia de las catacumbas).
 
 Tras rellenar esto nos encontraremos con algo como esto:
 
