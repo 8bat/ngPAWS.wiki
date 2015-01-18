@@ -1,6 +1,6 @@
 ## Creando puzzles sin programar con ngPAWS
 
-Este artículo pretende ilustrar cómo conseguir, por medio del Generador de Código de ngPAWS, programar puzzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
+Este artículo pretende ilustrar cómo conseguir, por medio del Generador de Puzzles de ngPAWS, programar puzzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
 
 _Nota: Los pantallazos mostrados en el artículo son de una versión del generador de código funcionando en linux, por eso el aspecto es ligeramente diferente, pero en el fondo es lo mismo._
 
