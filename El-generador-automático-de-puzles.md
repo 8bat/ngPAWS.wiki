@@ -76,4 +76,4 @@ El generador de puzles de ngPAWS permite grabar los puzles una vez que los tenem
 
 Además, existen multitud de puzles que son muy similares y pueden ser generados con facilidad a partir de otros con solo cambiar algunas cosas, con o cual es posible cargar un puzle, modificar algunas cosas, y volverlo a grabar con otro nombre (generando además el código de este segundo puzzle).
 
-[[Siguiente capítulo|El generador automático de puzzles- Segunda parte]]
+[[Siguiente capítulo|El generador automático de puzles- Segunda parte]]
