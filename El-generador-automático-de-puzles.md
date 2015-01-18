@@ -64,7 +64,9 @@ Ponemos “La maquina de refrescos” en el título, “Metes la moneda en la ra
 
 Bueno, pues ya lo tenemos todo. Aunque en esta última solapa podemos ver dos opciones más: “Comprobar palabras adicionales para cada opción” y “Comprobar condiciones de flags primero”. Puesto que en este puzle no tenemos condiciones de flags ni hemos explicado lo que es, de momento ignoramos la segunda, pero vamos a explicar qué significa la primera: Palabras adicionales son aquellas que van más allá de la simple frase VERBO+NOMBRE. Como se puede ver, en nuestro puzle tenemos como adicional “EN RANURA”. Si marcamos la opción se comprobaran estas palabras también en las opciones de fallo, lo cual quiere decir que sólo llegaremos a decir “¿Qué moneda?” o “¿Dónde quieres meter la moneda?” en caso de que el jugador haya puesto la frase completa, no solamente “METER MONEDA”. En nuestro caso nos interesa que esto sea así, así que lo marcamos.
 
-Ahora con pulsar en el botón con el triángulo verde (dale al play) y obtendremos en la caja de código, el código necesario que podemos cortar y pegar en nuestra tabla de respuestas, o simplemente desde la tabla de respuestas, dar a botón derecho donde queramos insertarlo, y dar a la opción de importar. Ya tenemos el puzle sin teclear una sola línea de código:
+Ahora con pulsar en el botón de GENERAR, el del triángulo verde (el que parecer un botón "play" de un reproductor) obtendremos el código del puzle, que podemos cortar y pegar en nuestra tabla de respuestas. Otra opción es, desde la tabla de respuestas, dar a botón derecho donde queramos insertarlo, y dar a la opción de importar. 
+
+Ya tenemos el puzle sin teclear una sola línea de código:
 
 ![Codegen4](http://www.ngpaws.com/wikires/codegen4.png)
 
