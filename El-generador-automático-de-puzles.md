@@ -2,7 +2,7 @@
 
 Este artículo pretende ilustrar cómo conseguir, por medio del Generador de Puzles de ngPAWS, programar puzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
 
-_Nota: Los pantallazos mostrados en el artículo son de una versión del generador de código funcionando en linux, por eso el aspecto es ligeramente diferente, pero en el fondo es lo mismo._
+_Nota: Los pantallazos mostrados en el artículo son de una versión del generador de puzles funcionando en linux, por eso el aspecto es ligeramente diferente, pero en el fondo es lo mismo._
 
 
 ### El puzle del refresco
@@ -14,13 +14,13 @@ Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta
 
 Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulario (meter, introducir, ranura, moneda, refresco), que “meter” es sinónimo de “introducir”, y que estamos usando identificadores de txtpaws para los objetos, por lo que podremos referirnos a la moneda por “oMoneda”, al refresco como “oRefresco”  y a la localidad de la maquina como “lMaquina”.
 
-Al abrir el Generador de Código nos  encontramos con una ventana que tiene tres solapas (con las paginas en el lado izquierdo):  
+Al abrir el Generador nos  encontramos con una ventana que tiene tres solapas (con las paginas en el lado izquierdo):  
 
 1)	Condiciones: en esta solapa se marcan las condiciones necesarias para que el puzle pueda ser realizado con éxito por el jugador.
 2)	Acciones: acciones que van a ocurrir cuando el jugador realice el puzle con éxito.
 3)	Generar: aquí están los datos finales del puzle y la ventana donde aparecerá el código que se generará solo.
 
-Pues bien, vamos allá, abrimos el Generador de Código (menú Herramientas) y nos encontramos con esta pantalla:
+Pues bien, vamos allá, abrimos el Generador (menú Herramientas) y nos encontramos con esta pantalla:
 
 ![Codegen1](http://www.ngpaws.com/wikires/codegen1.png)
 
@@ -72,7 +72,7 @@ Ahora con pulsar en el botón con el triángulo verde (dale al play) y obtendrem
 
 ### Grabando Puzles
 
-El generador de código de ngPAWS permite grabar los puzles una vez que los tenemos hechos. Esto sirve para poder recuperar los datos que generan el código si en el futuro queremos cambiar algo, puesto que no es posible recuperarlo desde el código ya generado. Por eso, si en el futuro decidierais cambiar la moneda por un billete, es bastante recomendable poder recuperar los formularios rellenados en lugar de tener que escribir todo de nuevo.
+El generador de puzles de ngPAWS permite grabar los puzles una vez que los tenemos hechos. Esto sirve para poder recuperar los datos que generan el código si en el futuro queremos cambiar algo, puesto que no es posible recuperarlo desde el código ya generado. Por eso, si en el futuro decidierais cambiar la moneda por un billete, es bastante recomendable poder recuperar los formularios rellenados en lugar de tener que escribir todo de nuevo.
 
 Además, existen multitud de puzles que son muy similares y pueden ser generados con facilidad a partir de otros con solo cambiar algunas cosas, con o cual es posible cargar un puzle, modificar algunas cosas, y volverlo a grabar con otro nombre (generando además el código de este segundo puzzle).
 
