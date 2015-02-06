@@ -1,4 +1,4 @@
-### Message texts
+### Text output
 
 * [MES](MES)
 * [MESSAGE](MESSAGE)
@@ -10,13 +10,13 @@
 * [[SPACE]]
 * [TITLE] (TITLE)
 
-### Flag printing
+### Flag contents output
 
 * [PRINT](PRINT)
 * [SCORE](SCORE)
 * [TURNS](TURNS)
 
-### Object lists
+### Object lists output
 
 * [INVEN](INVEN)
 * [LISTAT](LISTAT)
