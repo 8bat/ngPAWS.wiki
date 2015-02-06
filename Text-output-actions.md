@@ -1,4 +1,4 @@
-### Messsage texts
+### Message texts
 
 * [MES](MES)
 * [MESSAGE](MESSAGE)
