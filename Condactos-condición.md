@@ -5,3 +5,4 @@
 * [Condiciones de vocabulario](Condiciones de vocabulario)
 * [Condiciones de sonido o música](Condiciones de sonido o música)
 * [Condiciones aleatorias o de tiempo](Condiciones aleatorias o de tiempo)
+* [[Condiciones de control del parser]]
