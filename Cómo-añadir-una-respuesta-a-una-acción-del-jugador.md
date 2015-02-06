@@ -28,3 +28,33 @@ Ahora pasará lo mismo, pero [[CARRIED|CARRIED_ES]] es una condición que solo s
 **_Pues he puesto eso pero me dice que no entiende la palabra COCINAR_**
 
 Eso es porque como cuando [[definíamos los objetos|Cómo definir objetos para las aventuras]], es necesario añadir tanto COCINAR como HUEVOS al vocabulario.
+
+**_¿y si mi frase no lleva nombre sino solo un verbo?_**
+
+Pues muy fácil, sustituimos el nombre por un símbolo de subrayado (guion bajo), así:
+
+```
+COCINAR _
+ WRITELN "No te apetece ponerte a cocinar sin objetivos."
+ DONE
+```
+**_¿y como hago para que si ponen COCINAR a secas les diga una cosa y si ponen COCINAR HUEVOS les diga otra?_**
+
+Pues muy sencillo, poniendo una "entrada" detrás de otra:
+
+```
+COCINAR HUEVOS
+ CARRIED oHuevos
+ WRITELN "Te pones a cocinar y haces un par de huevos fritos."
+ DONE
+
+COCINAR _
+ WRITELN "No te apetece ponerte a cocinar sin objetivos."
+ DONE
+```
+
+Fijaos que pongo primero la de "COCINAR HUEVOS" porque las entradas se ejecutan en orden, y si la pongo delante y el jugador escribe "COCINAR HUEVOS" entraría en esa entrada, pondría que no te apetece y haría un DONE, y DONE hace que no siga mirando más entradas así que nunca llegaría a la de COCINAR HUEVOS.
+
+Con las entradas tal y como están, si el jugador escribe COCINAR HUEVOS y los lleva, saldrá el mensaje de los huevos fritos, si no los lleva o escribe COCINAR a secas, o incluso COCINAR FILETES, saldría el de que no te apetece.
+
+
