@@ -6,10 +6,5 @@ In general this actions are only for those expert in ngPAWS, cause will allow yo
 * [SYNONYM](SYNONYM)
 * [[RESP|RESP]]
 * [[NORESP|NORESP]]
-* [[ISDONE|ISDONE]]
-* [[ISNOTDONE|ISNOTDONE]]
-* [[ISDOALL|ISDOALL]]
-* [[ISNOTDOALL|ISNOTDOALL]]
-* [[ISMOV|ISMOV]]
-* [[ISNOTMOV|ISNOTMOV]]
+
 
