@@ -7,7 +7,7 @@ Ver el artículo [[Cómo definir objetos para las aventuras]].
 
 ### ¿Cómo controlo los gráficos de las localidades?
 
-Ver los artículos [[Cómo poner un  gráfico en una localidad]] [[Cómo poner un gráfico en una localidad]] y [[Cómo cambiar el gráfico de una localidad]].
+Ver los artículos [[Cómo poner un  gráfico en una localidad]]  y [[Cómo cambiar el gráfico de una localidad]].
 
 ### ¿Cómo hago sonar un efecto de sonido o música?
 Ver el artículo [[Cómo hacer sonar un efecto o música]].
