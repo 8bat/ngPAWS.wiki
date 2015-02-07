@@ -1,6 +1,6 @@
 **_Quiero que si el jugador escribe tal pase cual..._**
 
-Si quieres añadir una respuesta a una frase del jugador, deberás añadirla en la tabla de respuestas (RES), en la cual te encontrarás ya un montón de respuestas que están "precocinadas" para que no tengas tú que poner las respuestas para las acciones más comunes. Para añadir tus propias respuestas solo tienes que buscar en esa sección un sitio donde pone "Aquí puedes añadir tus propias respuestas",  y escribir debajo de eso.
+Si quieres añadir una respuesta a una frase del jugador, deberás añadirla en la tabla de respuestas (RESP), en la cual te encontrarás ya un montón de respuestas que están "precocinadas" para que no tengas tú que poner las respuestas para las acciones más comunes. Para añadir tus propias respuestas solo tienes que buscar en esa sección un sitio donde pone "Aquí puedes añadir tus propias respuestas",  y escribir debajo de eso.
 
 Una respuesta puede ser a una frase con un verbo (COCINAR) o con verbo + nombre (COCINAR HUEVOS). Pongamos por ejemplo que queremos dar una respuesta a "COCINAR HUEVOS", ponemos lo siguiente:
 
