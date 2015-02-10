@@ -25,13 +25,8 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 ### Tutorials
 
 
-> Warning: The tutorials are being constructed right now, so you may find wrong information at the moment (May 6th, 2014)
-
-
-We have two tutorials for ngPAWS: the basic tutorial is based in the original PAWS tutorial, while the tutorial named "The tower" is based in a tutorial made in the 90s for NMP authoring system, that was also used for Superglús later.
-
-* [Basic tutorial] (Basic tutorial)
-* ["The tower" tutorial] (Tower tutorial)
+* [["The tower" tutorial]]
+* [[Micro-tutorials]]
 
 
 ### Expanding ngPAWS (for javascript developers)
