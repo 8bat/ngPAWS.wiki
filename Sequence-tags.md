@@ -35,3 +35,8 @@ Notes:
 * If you know how to program in javascript (or someone else can help you), you can create your own sequence tags. Plase see the [hooks](hooks) section in order to know how.
 
 
+### Legacy sequence tags
+
+* For compatibility with PAWS, the underscore char will be replaced by the current referred object if any, just as {OREF} does.
+
+* Also, to allow writing blank spaces at the end of lines, when the editor used does not save them, you can use the ¬ character, that will be replaced by an space.
