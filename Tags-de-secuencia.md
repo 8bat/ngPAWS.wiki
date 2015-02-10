@@ -34,3 +34,8 @@ Notas:
 
 * Si sabes programar en javascript, o conoces a alguien quesepa, puedes crear tus propios tags de secuencia. Por favor mira la seccion [hooks](hooks_es) para saber como.
 
+### Tags de secuencia de legado
+
+* Por compatibildiad on PAWS, el guion bajo sera reemplazado por la descripción del objeto referencia por la frase actual, si es que hay alguno, exactamente lo mismo que {OREF}, pero sin tener en cuenta los artículos.
+
+* También, para permitir escribir caracteres en blanco al final de lineas en aquellos editores que no lo permite, el caracter ¬ será reemplazado por un espacio.
