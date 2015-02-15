@@ -1,4 +1,4 @@
-** WARNINGS valor**
+**WARNINGS valor**
 
 Si el valor es 0, no se mostrarán avisos en tiempo de ejecución, si ngPAWS trata de escibir un mensaje que no existe, una localidad que no existe, etc. Si el valor es 1 se mostrarán.
 
