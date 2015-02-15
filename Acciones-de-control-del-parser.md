@@ -1,3 +1,5 @@
+Estas acciones son complejas y requieren un alto nivel de compresión de ngPAWS para entenderlas. Si eres nuevo en ngPAWS puedes ignorarlas por ahora y volver más tarde.
+
 * [[NEWTEXT|NEWTEXT_ES]]
 * [[PARSE|PARSE_ES]]
 * [[BREAK|BREAK_ES]]
