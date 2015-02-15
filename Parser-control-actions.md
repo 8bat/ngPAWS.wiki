@@ -6,5 +6,6 @@ In general this actions are only for those expert in ngPAWS, cause will allow yo
 * [SYNONYM](SYNONYM)
 * [[RESP|RESP]]
 * [[NORESP|NORESP]]
+* [[WARNINGS|WARNINGS]]
 
 
