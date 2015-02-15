@@ -4,11 +4,11 @@ Los condactos acción ejecutan una acción, a veces cambiando algo internamente,
 * [[Acciones multimedia]]
 * [[Acciones con flags]]
 * [[Acciones con objetos]]
-* [[Acciones de control del parser]]
 * [[Acciones relacionadas con el jugador]]
 * [[Acciones para guardar y restaurar partidas]]
 * [[Acciones de pausa]]
 * [[Acciones con conexiones]]
+* [[Acciones de control del parser]]
 * [[Otras acciones]]
 
 
