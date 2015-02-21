@@ -14,6 +14,8 @@ Sencillo, sigue estos pasos:
 
 * Si tu aventura es de una versión antigua de Superglús, añade el mensaje del sistema 62 (lo puedes coger de la base de datos de inicio de ngPAWS). Si te faltan más cógelos del mismo sitio.
 
+* Si no funcionan las terminaciones pronominales (cogerlo, dejarlo, saltarla) asegúrate de añadir BSET 12 5 al principio de tu aventura para marcar idioma español.
+
 ### Puntos problemáticos
 
 Existen algunos condactos o funcionalidades que podrían no funcionar bien en ngPAWS, por los cambios a los que ha sido sometido. Paso a enumerar algunos:
