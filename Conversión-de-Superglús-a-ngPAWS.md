@@ -12,6 +12,7 @@ Sencillo, sigue estos pasos:
 
 * Si te aparecen mal los acentos, tendrás que cambiar la codificación del fichero txp original a UTF-8. Esto lo puedes hacer con distintos editores de texto, por ejemplo para Windows podéis usar [Notepad++](http://notepad-plus-plus.org/) (abrís el fichero, y dais al menú "Enconding/Convert to UTF-8" y grabáis el fichero).
 
+* Si tu aventura es de una versión antigua de Superglús, añade el mensaje del sistema 62 (lo puedes coger de la base de datos de inicio de ngPAWS). Si te faltan más cógelos del mismo sitio.
 
 ### Puntos problemáticos
 
