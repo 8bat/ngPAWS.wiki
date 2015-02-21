@@ -27,5 +27,6 @@ Sencillo, sigue estos pasos:
 * Copia el .TXP de tu juego Superglús en esa carpeta (reemplazando al que hay por defecto)
 * Copia todos los recursos gráficos y sonoros (si los hay) en la carpeta "dat"
 * Compila, y si no da errores, prueba la aventura a fondo (podría haber problemas ocultos). Si da errores repasa los puntos comentados en este artículo.
+* Si te aparecen mal los acentos, tendrás que cambiar la codificación del fichero txp original a UTF-8. Esto lo puedes hacer con distintos editores de texto, por ejemplo para Windows podéis usar [Notepad++](http://notepad-plus-plus.org/) (abrís el fichero, y dais al menú "Enconding/Convert to UTF-8" y grabáis el fichero).
 
 
