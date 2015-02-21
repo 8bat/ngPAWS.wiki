@@ -15,9 +15,9 @@ var old_writeHook = h_writeText;
 
 var h_writeText = function (text)
 {
-	text = text.toUpperCase();
-	text = old_writeHook(text);
-        return text;
+   text = text.toUpperCase();
+   text = old_writeHook(text);
+   return text;
 }
 ``` 
 
