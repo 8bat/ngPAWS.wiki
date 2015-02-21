@@ -11,6 +11,8 @@ The hooks are function that happen at some point in the ngPAWS runtime whose imp
 To replace a hook, a plugin library can just replace that function, for instance:
 
 ```
+\\LIB WriteHook Replacement
+
 var old_writeHook = h_writeText;
 
 var h_writeText = function (text)
