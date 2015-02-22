@@ -1,19 +1,19 @@
 Hooks are the way ngPAWS allows the author of plugin libraries and condacts to intervene in some internal processes.
 
-For instance, let's say we have a new set of plugin condacts that allow managing attributes for the locations (in the same way ngPAWS have attributes for objects). Probably the librery would include some kind of locationAttributes[] array, and also a locationAttributes_start[] to store the original status of the attributes (so it can be restored if the game/story is restarted)
+For instance, let's say we have a new set of plugin condacts that allow managing attributes for the locations (in the same way ngPAWS have attributes for objects). Probably the library would include some kind of locationAttributes[] array, and also a locationAttributes_start[] to store the original status of the attributes (so it can be restored if the game/story is restarted)
 
 We have managed to have that information ready and we can play with that extension working, but now when we save the game and restore it, as the SAVE/RESTORE condacts don't know about those attributes, their value is lost.
 
 There is a hook that happens just before saving the game, and another that happens just before restoring it, that will allow the plugin author to intervene, and do his/her stuff there.
 
-The hooks are function that happen at some point in the ngPAWS runtime whose implementation does nothing by default, but you as author can replace them with your own javascript code, in order to get them doing what you want.
+The hooks are functions that are called at some point in the ngPAWS runtime whose implementation does nothing by default, but you as author can replace them with your own javascript code, in order to get them doing what you want.
 
 To replace a hook, a plugin library can just replace that function, for instance:
 
 ```
 \\LIB WriteHook Replacement
 
-var old_writeHook = h_writeText;
+var old_mylibname_writeHook = h_writeText;
 
 var h_writeText = function (text)
 {
