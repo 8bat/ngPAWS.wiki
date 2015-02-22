@@ -77,7 +77,7 @@ This hook is called anytime a key is pressed ,so it is actually a very powerful 
 
 **var h_code = function (str)**
 
-This is a special hook as is the back link from reponse/processes code to javascript. It is colled whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
+This is a special hook as is the back link from reponse/processes code to javascript. It is called whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
 
 * HOOK "RESPONSE_START" -> At the beginning of the response table
 * HOOK "RESPONSE_USER" -> At the point in response table where the writer reponses are entered
