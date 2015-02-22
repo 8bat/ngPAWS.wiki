@@ -1,4 +1,4 @@
-Hooks are the way ngPAWS allows the author of plugin libraries and condacts to intervene in some internal process.
+Hooks are the way ngPAWS allows the author of plugin libraries and condacts to intervene in some internal processes.
 
 For instance, let's say we have a new set of plugin condacts that allow managing attributes for the locations (in the same way ngPAWS have attributes for objects). Probably the librery would include some kind of locationAttributes[] array, and also a locationAttributes_start[] to store the original status of the attributes (so it can be restored if the game/story is restarted)
 
