@@ -6,3 +6,5 @@ In general this conditions are only for those expert in ngPAWS, cause will allow
 * [[ISNOTDOALL|ISNOTDOALL]]
 * [[ISMOV|ISMOV]]
 * [[ISNOTMOV|ISNOTMOV]]
+* [[ISRESP|ISRESP]]
+* [[ISNOTRESP|ISNOTRESP]]
