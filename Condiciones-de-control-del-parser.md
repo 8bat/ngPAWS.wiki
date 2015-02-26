@@ -6,3 +6,5 @@ En general estas condiciones son solo para expertos en ngPAWS, porque permite ca
 * [[ISNOTDOALL|ISNOTDOALL_ES]]
 * [[ISMOV|ISMOV_ES]]
 * [[ISNOTMOV|ISNOTMOV_ES]]
+* [[ISRESP|ISRESP_ES]]
+* [[ISNOTRESP|ISNOTRESP_ES]]
