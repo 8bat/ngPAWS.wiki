@@ -4,6 +4,6 @@ Fuerza que el actual proceso en ejecución no sea considerado un proceso de resp
 
 Ver también:
 
-* [[NORESP|NORESP_ES]]
+* [[RESP|RESP_ES]]
 * [[ISRESP|ISRESP_ES]]
 * [[ISNOTRESP|ISNOTRESP_ES]]
