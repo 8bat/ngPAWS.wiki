@@ -2,8 +2,8 @@ You can always download code at Github and compile your own solution, there are 
 
 ### Windows (win32)
 
-* [ngPAWS beta 6 with english Database](http://www.ngpaws.com/downloads/ngpaws_beta6_win32_EN.zip)
-* [ngPAWS beta 6 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta6_win32_ES.zip)
+* [ngPAWS beta 7 with english Database](http://www.ngpaws.com/downloads/ngpaws_beta7_win32_EN.zip)
+* [ngPAWS beta 7 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta7_win32_ES.zip)
 
 ### Linux (x86)
 
