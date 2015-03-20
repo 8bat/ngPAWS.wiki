@@ -7,8 +7,8 @@ You can always download code at Github and compile your own solution, there are 
 
 ### Linux (x86)
 
-* ngPAWS beta 7 with english Database](http://www.ngpaws.com/downloads/ngpaws_beta7_linux_x86_EN.tar.gz)
-* ngPAWS beta 7 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta7_linux_x86_ES.tar.gz)
+* [ngPAWS beta 7 with english Database](http://www.ngpaws.com/downloads/ngpaws_beta7_linux_x86_EN.tar.gz)
+* [ngPAWS beta 7 with spanish Database](http://www.ngpaws.com/downloads/ngpaws_beta7_linux_x86_ES.tar.gz)
 
 ### Linux (arm - Raspberry Pi)
 
