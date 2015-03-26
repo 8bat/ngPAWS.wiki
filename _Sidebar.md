@@ -14,7 +14,7 @@
 ### Enlaces rápidos ![Español](http://www.ngpaws.com/wikires/spanish.gif) 
 
 * [Inicio] (Inicio)
-* [Descargas] (Descargas)
+* [Descargas] (http://www.ngpaws.com/es/#descargas)
 * [Flags del sistema](Flags del sistema)
 * [Mensajes del sistema](Mensajes del sistema)
 * [Condactos](Condactos)
