@@ -1,5 +1,3 @@
-![](http://extranet.kioskoymas.com/piwik/piwik.php?idsite=3&rec=1)
-
 ### Quick links
 
 * [Home] (Home)
@@ -24,3 +22,6 @@
 * [Atributos de objeto](Atributos de objeto)
 * [Preguntas frecuentes](FAQ Español)
 * [Contacto y soporte] (Contacto y soporte)
+
+![](http://extranet.kioskoymas.com/piwik/piwik.php?idsite=3&rec=1)
+
