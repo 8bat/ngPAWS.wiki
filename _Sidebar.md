@@ -1,7 +1,7 @@
 ### Quick links
 
 * [Home] (Home)
-* [Downloads] (Downloads)
+* [Downloads] (http://www.ngpaws.com/#Downloads)
 * [System flags](System flags)
 * [System messages](System messages)
 * [Condacts](Condacts)
