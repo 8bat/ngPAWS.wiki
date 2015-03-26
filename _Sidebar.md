@@ -1,3 +1,5 @@
+![](http://extranet.kioskoymas.com/piwik/piwik.php?idsite=3&rec=1)
+
 ### Quick links
 
 * [Home] (Home)
