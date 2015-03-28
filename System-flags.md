@@ -26,7 +26,7 @@ System flags control the internals of the ngPAWS engine, have a look at them cau
 | 39 | (deprecated)|
 | 40 | (deprecated)|
 | 41 | (deprecated)|
-| 42 | (deprecated)|
+| 42 | Holds the system message used for the [[PROMPT]] condact|
 | 43 | holds the Preposition in the current logical sentence.|
 | 44 | holds the second Noun in the current logical sentence.|
 | 45 | holds the Adjective for the second Noun|
