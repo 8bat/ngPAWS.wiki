@@ -6,8 +6,7 @@ Estas son las normas:
 - El fantasma preguntará ¿qué es esto? el turno siguiente a robarnos algo.
 - El fantasma nos devolverá el mismo objeto que nos roba dos turnos más tarde, si seguimos junto a él, en caso contrario lo hará cuando nos vea.
 
-[code]
-
+```
 _ _  ; Explico esta entrada al final, leer antes el resto
  SAME 38 fLocFantasma
  ZERO 5
@@ -37,9 +36,7 @@ _ _ ; Devolucion
  WRITELN "El fantasma te devuelve {OREF}."
  CREATE @fObjetoRobado    ; Pongo el objeto en la localidad actual
  GET @fObjetoRobado       ; Y hago que el jugador lo coja
- 
-[/code]
-
+```
 Notas:
 
 * El flag 5 se autodecrementa a cada turno, por lo que no tenemos que hacerlo nosotros, a cada turno entrará en una de las entradas (ZERO 5, EQ 5 1, o EQ 5 2)
