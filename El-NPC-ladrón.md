@@ -32,7 +32,7 @@ _ _ ; Pregunta
 _ _ ; Devolucion
  SAME 38 fLocFantasma     ; Estamos junto al fantasma
  EQ 5 1                   ; Estamos en el tercer turno
- COPYFF fObjetoRobado 51  ; restauro el flag 31
+ COPYFF fObjetoRobado 51  ; restauro el flag 51
  WRITELN "El fantasma te devuelve {OREF}."
  CREATE @fObjetoRobado    ; Pongo el objeto en la localidad actual
  GET @fObjetoRobado       ; Y hago que el jugador lo coja
