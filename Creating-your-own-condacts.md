@@ -16,7 +16,7 @@ function ACCsamplecondact()
 }
 ```
 
-First line is the header, it should be a javascript comment line with double slash, followed by the CND characters. Just after that, in capital letters, the condact name again, then if the condact is an action, the A character, and if it's a condition, the C character. Finally three values for the parameter types and one last value, always zero, as finalizer. Parameter type 0 means "no parameter".
+First line is the header, it should be a javascript comment line with double slash, followed by the CND characters. Just after that, in capital letters, the condact name again, then if the condact is an action, the A character, and if it's a condition, the C character. Also, you can set that value to "W" for waitket condacts (see below). Finally three values for the parameter types and one last value, always zero, as finalizer. Parameter type 0 means "no parameter".
 
 After the header, a function whose name starts by ACC if condact is action and CND if condact is condition, plus the condact name, this case in lowecase. If condact is a condition it should return true or false.
 
@@ -98,3 +98,7 @@ There are many more, look at runtime.js for more info. Also, remember you can ca
 
 
 (*) This function is quite useful if you want to implement a plugin library that allows the write to handle a new attribute. If your library is being used to handle a new attribute (i.e. aBig for big objects) and you decide to implement it so the aBig attribute is internally the attribute #44, what happens if another library decides to do the same and use #44 as well?. To avoid that, you can use getNextFreeAttribute() in the initialization part of your library, to get a single free attribute number, and from that very moment use it. Another library trying to implement another attribute (i.e. aLiquid) that does the same will receive a different number every time getNexFreeAttribute is called.
+
+### Waitkey condacts
+
+Waitkey condacts are condacts that wait for a key press. They are considered actions so the function inside should start by ACC. ASK plugin condact is a good sample for this kind of condacts.
