@@ -5,6 +5,7 @@
 * [[ADJECT2]]
 * [[ADVERB]]
 * [[ANYKEY]]
+* [[ASK]]
 * [[AT]]
 * [[ATGE]]
 * [[ATGT]]
