@@ -75,6 +75,8 @@ Is called when a sequence tag written by the author is unknow, as a last chance 
 
 This hook is called anytime a key is pressed ,so it is actually a very powerful hook, that may allow any plugin to expand ngpaws easily. Please notice that it is called even when the player types in the input zone. The event received is the usual "onkeydown" javascript event, so for instance event.keyCode will contain the code of key pressed.
 
+This event default return value is true, and when it's finished the standar keydown actions will be executed (as detecting ESC if we are at the transcript screen, exiting from ANYKEY or GETKEY pauses, etc.). Returning false may be useful if you want to replace the way ngpaws react to some key pressings.
+
 **var h_code = function (str)**
 
 This is a special hook as is the back link from reponse/processes code to javascript. It is called whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
