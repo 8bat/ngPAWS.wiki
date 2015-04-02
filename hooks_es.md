@@ -75,6 +75,8 @@ Es llamado cada vez que un [tag de secuencia](tag de secuencia) escrito por el a
 
 Este hook es llamado cada vez que se pulsa una tecla, por lo que es muy potente y puede permitir a un plugin hacer muchas cosas. Notese que es llamado cada vez que se pulsa una tecla, incluso en el input del jugador. El dato recibido es el típico evento recibido en javascript en un "onkeydown", por ejemplo event.keyCode contendrá el código de la tecla pulsada.
 
+Por defecto este evento devuelve true, y al volver del mismo si devuelve true se ejecutarán las acciones estándar de ngpaws para la pulsación de una tecla (comprobar que es ESC si estamos en transcript, salir del ANYKEY si está activo, del GETKEY, etc.) pero si es false no se procesan. Devolver false puede servir para impedir que tras tratar un resultado en una funcion h_keydown alternativa, se ejecute la acción estándar de dicha pulsación.
+
 **var h_code = function (str)**
 
 Este es un hook muy especial, porque permite un enlace hacia atrñas desde la tabla de respuestas/procesos hacia javascript.
