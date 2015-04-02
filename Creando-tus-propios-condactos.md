@@ -16,7 +16,7 @@ function ACCejemplo()
 }
 ```
 
-La primera línea es la cabecera, que debe ser un comentario en javascript con doble contrabarra, seguido de los caracteres CND (condacto). Justo después, en letras mayúsuculas, el nombre del condacto, seguido de una A si se trata de una acción, o una C si es una condición. Le siguen el tipo de los parámetros de la función, siendo 0 el que indica que no hay parámetro.
+La primera línea es la cabecera, que debe ser un comentario en javascript con doble contrabarra, seguido de los caracteres CND (condacto). Justo después, en letras mayúsuculas, el nombre del condacto, seguido de una A si se trata de una acción, o una C si es una condición. También puedes poner una W si el condacto es de tipo 'waitkey' (ver más adelante). Le siguen el tipo de los parámetros de la función, siendo 0 el que indica que no hay parámetro.
 
 Añadiremos un 0 más al final en todos nuestros condactos de usuario.
 
@@ -98,3 +98,7 @@ Notas importantes:
 Hay más, si quieres saber de todos mira en runtime.js para más información. También recuerda que puedes llamar a cualquier condacto existente llamando a su función (CNDat, CNDcarried, ACCprint, ACCoset, etc.)
 
 (*) Esta función es bastante útil para implementar una librería plugin que incorpore un nuevo atributo de objeto. Si tu librería va a manejar un nuevo atrubuto (por ejemplo a Big para objetos grandes) y haces que el atributo aBig sea el 44, ¿que pasaría si otra librería decide usar el mismo? La solución es que la librería llame a esta funcion que le da un atributo libre, y la otra librería si hace lo mismo se asegurará de que no sea el mismo.
+
+### Condactos Waitkey
+
+Los condactos waitkey son condactos que esperan una pulsación de tecla. Son considerados acciones, por lo que la función debe comenzar por ACC. El condacto plugin ASK es un buen ejemplo de este tipo de condactos.
