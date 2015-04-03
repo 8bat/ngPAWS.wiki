@@ -5,6 +5,7 @@
 * [[ADJECT2|ADJECT2_ES]]
 * [[ADVERB|ADVERB_ES]]
 * [[ANYKEY|ANYKEY_ES]]
+* [[ASK|ASK_ES]]
 * [[AT|AT_ES]]
 * [[ATGE|ATGE_ES]]
 * [[ATGT|ATGT_ES]]
