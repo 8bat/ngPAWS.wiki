@@ -15,7 +15,7 @@ To replace a hook, a plugin library can just replace that function, for instance
 
 var old_mylibname_writeHook = h_writeText;
 
-var h_writeText = function (text)
+h_writeText = function (text)
 {
    text = text.toUpperCase();
    text = old_writeHook(text);
@@ -29,15 +29,15 @@ Replacing this text may allow you to change a word for other under some conditio
 
 ### The hooks
 
-**var h_init = function()**
+**h_init = function()**
 
 Is called first by the start() function that runs when the game starts for the first time
 
-**var h_post =  function()**
+**h_post =  function()**
 
 Is called last by the start() function that runs when the game starts for the first time
 
-**var h_writeText =  function (text)**
+**h_writeText =  function (text)**
 
 Is called when the engine tries to write any text, receives the text that is about to be printed and should return the text to write (same text of modified version).
 
@@ -45,21 +45,21 @@ Is called when the engine tries to write any text, receives the text that is abo
 
 Is called every time the user types any order, receives the order and should return the order (you can use it to change player order in case the player is supposed to me mind controlled).
 
-**var h_description_init =  function ()**
+**h_description_init =  function ()**
 
 Is called every time a location is described, just after the location text is written.
 
-**var h_description_post = function()**
+**h_description_post = function()**
 
 Is called every time a location is described, just after the process 1 is executed.
 
-**var h_saveGame = function(savegame_object)**
+**h_saveGame = function(savegame_object)**
 
 Is called when the savegame object has been created, in order to be able to add more custom properties. it should return the savegame_object, but you can add new properties 
 
 `savegame_object.locationsAttributes = locationsAttributes;`
 
-**var h_restoreGame = function(savegame_object)**
+**h_restoreGame = function(savegame_object)**
 
 Is called after the restore game function has restored the standard information in savegame, in order to restore any additional data included in a patched (by h_saveGame) savegame.
 
@@ -67,17 +67,17 @@ Is called after the restore game function has restored the standard information 
 
 Is called before writing a message about player order beeing impossible to understand. Maybe you can add an ajax call to some server of your in order to know what the players are typing but your game does not understand at all.
 
-**var h_sequencetag = function (tagparams)**
+**h_sequencetag = function (tagparams)**
 
 Is called when a sequence tag written by the author is unknow, as a last chance for some external function to implement it. Default hook just returns an error. The tagparams is an array that contains an element per each part in a sequence tag. i.e {SUMFLAGS|12|23} will provide ['SUMFLAGS','12','13']. There is a sample hook library in the sample plugins folder that will clarify this much better than any documentation.
 
-**var h_keydown = function (event)**
+**h_keydown = function (event)**
 
 This hook is called anytime a key is pressed ,so it is actually a very powerful hook, that may allow any plugin to expand ngpaws easily. Please notice that it is called even when the player types in the input zone. The event received is the usual "onkeydown" javascript event, so for instance event.keyCode will contain the code of key pressed.
 
 This event default return value is true, and when it's finished the standar keydown actions will be executed (as detecting ESC if we are at the transcript screen, exiting from ANYKEY or GETKEY pauses, etc.). Returning false may be useful if you want to replace the way ngpaws react to some key pressings.
 
-**var h_code = function (str)**
+**h_code = function (str)**
 
 This is a special hook as is the back link from reponse/processes code to javascript. It is called whenever the writer enters the [HOOK](HOOK) condact in the code, followed by the string parameter that the writer types (i.e. if writer types HOOK "HELLO" the hook will be called with parameter "HELLO"). It can be used in library plugins, in order to implemente some default responses or behaviour within the response table or process tables. For instance a library that implements a way to mix objects that are liquids, may develop their own response table entries in javascript actions via this hook. Please notice that there is already several calls to this HOOK feature in the start database:
 
