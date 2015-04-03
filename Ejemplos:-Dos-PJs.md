@@ -82,4 +82,14 @@ _ _; Cambio de objetos puestos
 
 Como podéis ver, hago uso de los [[condactos colon]] y [[bloques de código]] para recorrer la lista completa de objetos comprobando si están en un sitio concreto y moviendolos. Existe otra aproximación, que es usar [[DOALL|DOALL_ES]], al viejo estilo de PAWs o ngPAWS.
 
+No voy a dar la solución completa con DOALL, porque es un método algo arcaico, pero puedo dejar apuntado que para mover todos los objetos llevados a la localidad lOtroPJLlevados sería
+
+```
+ _ _
+  DOALL 254
+  PUTO lOtroPJLlevados
+````
+
+Sin embargo hay que entender bien DOALL porque ejecutará para cada objeto no solo ese PUTO, sino todas las entradas posteriores, con lo cual hay que controlar eso de modo que no se produzcan ejecuciones anidadas. Para ello el condacto [[ISDOALL|ISDOALL_ES]] puede ser útil.
+
 Aparte de el proceso de cambio, es posible que en vuestras aventuras tengáis que llevar un control de qué personaje jugador estáis controlando (Pedro o Pablo), si los PJs son diferentes (por ejemplo si uno es fuerte, pero el otro es alto, puede que Pedro pueda cargar con más objetos, con lo cual en el momento del cambio habrá que llamar a ABILITY para marcar esos limites, y puede que Pablo pueda coger objetos que están situados sobre armarios, que Pedro no pueda, con lo que a la hora de COGER CAJA, quizá sea  necesaria una comprobación de quien manejamos)
