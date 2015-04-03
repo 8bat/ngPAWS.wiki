@@ -1,4 +1,4 @@
-** ASK "question" "options" flagno **
+**ASK "question" "options" flagno**
 
 ASK shows the text questions and wait for a key press until the key pressed is in the options string, then changes the value of flagno to the position in the options string where the key pressed is. First position in the options string is position 0.
 
