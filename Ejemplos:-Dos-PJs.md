@@ -79,3 +79,5 @@ _ _; Cambio de objetos puestos
  }
 
 ```
+
+Como podéis ver, hago uso de los [[condactos colon]] y [[bloques de código]] para recorrer la lista completa de objetos comprobando si están en un sitio concreto y moviendolos. Existe otra aproximación, que es usar [[DOALL|DOALL_ES]], al viejo estilo de PAWs o ngPAWS.
