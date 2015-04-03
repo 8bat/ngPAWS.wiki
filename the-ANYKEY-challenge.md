@@ -111,3 +111,4 @@ _ _
  GETKEY 100
 ```
 
+Also, PAUSE condact is implemented in a similar way, though in this case the callback function is called by a timer event when time has passed, instead of keydown event when key is pressed, but in the end, no othe entry after the PAUSE condact will be executed, just the callback function with the condacts in the same entry after the PAUSE condact.
