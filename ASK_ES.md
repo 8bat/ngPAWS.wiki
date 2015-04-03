@@ -1,4 +1,4 @@
-** ASK "pregunta" "opciones" flagno **
+**ASK "pregunta" "opciones" flagno**
 
 ASK muestra la pregunta y espera a que una de las teclas en "opciones" es pulsada. En ese momento el flag flagno tomará el valor de la posición de la tecla pulsada en "opciones". La primera letra en opciones es la posición 0.
 
