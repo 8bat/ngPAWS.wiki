@@ -13,7 +13,7 @@ Para reemplazar un hook, una librería plugin puede simplemente reemplazar dicha
 
 var old_writeHook = h_writeText;
 
-var h_writeText = function (text)
+h_writeText = function (text)
 {
         text = text.toUpperCase();
 	text = old_writeHook(text);
@@ -28,15 +28,15 @@ Este sistema podría tener otras utilidades, como reemplazar "cuchillo" por "cuc
 
 ### Los hooks
 
-**var h_init = function()**
+**h_init = function()**
 
 Es llamado al principio de la función start() que se ejecuta cuando el juego arranca o reinicia.
 
-**var h_post =  function()**
+**h_post =  function()**
 
 Es llamado al final de la función start() que se ejecuta cuando el juego arranca o reinicia.
 
-**var h_writeText =  function (text)**
+**h_writeText =  function (text)**
 
 Es llamado cuando el sistema va a escribir cualquier texto, recibe el texto y debe retornar lo que debe escribirse (por defecto devuelve lo mismo que recibe).
 
@@ -44,40 +44,40 @@ Es llamado cuando el sistema va a escribir cualquier texto, recibe el texto y de
 
 Es llamado cada vez que el jugador teclea una orden, y debe retornar un texto. Por defecto devuelve el mismo pero podría utilizarse para cambiar la ordenes del autor (imagina por ejemplo que el jugador está poseido, y aunque escriba "MATAR BRUJO" la orden escrita sea "MATAR AMIGOS").
 
-**var h_description_init =  function ()**
+**h_description_init =  function ()**
 
 Es llamada cada vez que una localidad es descrita, justo después de escribir el texto de localidad.
 
-**var h_description_post = function()**
+**h_description_post = function()**
 
 Es llamada cada vez que una localidad es descrita, justo después de ejecutar el proceso 1.
 
-**var h_saveGame = function(savegame_object)**
+**h_saveGame = function(savegame_object)**
 
 Es llamada cuando el objeto "savegame" es creado, para que sea posible añadirle propiedades personalizadas antes de ser grabado. Debe devolver dicho objeto (por defecto lo devuelve sin modificarlo).
 
 
 `savegame_object.locationsAttributes = locationsAttributes;`
 
-**var h_restoreGame = function(savegame_object)**
+**h_restoreGame = function(savegame_object)**
 
 Se llama tras restaurar todos los parámetros estándar de un "savegame", para permitir que se restauren parámetros personalizados. 
 
-**var h_invalidOrder = function(player_order)**
+**h_invalidOrder = function(player_order)**
 
 Es lamada cada vez que el usuario escribe algo imposible de entender. Un buen uso de este gancho podría ser hacer una llamda ajax a un servidor que permita recopilar que frases escriben los usuarios y así sacar una versión mejorada del juego. 
 
-**var h_sequencetag = function (tagparams)**
+**h_sequencetag = function (tagparams)**
 
 Es llamado cada vez que un [tag de secuencia](tag de secuencia) escrito por el autor es desconocido, como última oportunidad para que un sistema externo realice una implementación del mismo. EL parámetro tagparams recibe un array con los parámetros del tag, por ejemplo {SUMFLAGS|12|23} enviará ['SUMFLAGS','12','13']. Hay una librería hook en la carpeta sample plugins que es mucho mejor que cualquier documentación.
 
-**var h_keydown = function (event)**
+**h_keydown = function (event)**
 
 Este hook es llamado cada vez que se pulsa una tecla, por lo que es muy potente y puede permitir a un plugin hacer muchas cosas. Notese que es llamado cada vez que se pulsa una tecla, incluso en el input del jugador. El dato recibido es el típico evento recibido en javascript en un "onkeydown", por ejemplo event.keyCode contendrá el código de la tecla pulsada.
 
 Por defecto este evento devuelve true, y al volver del mismo si devuelve true se ejecutarán las acciones estándar de ngpaws para la pulsación de una tecla (comprobar que es ESC si estamos en transcript, salir del ANYKEY si está activo, del GETKEY, etc.) pero si es false no se procesan. Devolver false puede servir para impedir que tras tratar un resultado en una funcion h_keydown alternativa, se ejecute la acción estándar de dicha pulsación.
 
-**var h_code = function (str)**
+**h_code = function (str)**
 
 Este es un hook muy especial, porque permite un enlace hacia atrñas desde la tabla de respuestas/procesos hacia javascript.
 
