@@ -112,3 +112,9 @@ _ _
 ```
 
 Also, PAUSE condact is implemented in a similar way, though in this case the callback function is called by a timer event when time has passed, instead of keydown event when key is pressed, but in the end, no othe entry after the PAUSE condact will be executed, just the callback function with the condacts in the same entry after the PAUSE condact.
+
+Same happens with ASK condact.
+
+### BLOCK and SOFTBLOCK
+
+Basically these two new condacts work like the others, but in this case there is no implicit callback function, When a key is pressed, ngPAWS will execute the process explicitly provided by the author.
