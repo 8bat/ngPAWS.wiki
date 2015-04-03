@@ -1,0 +1,81 @@
+En algunas aventuras es posible controlar a más de un personaje (PJ), vamos a ver como podemos hacer esto con ngPAWS. Primero algunos datos:
+
+* Tendremos dos PJs: Pedro y Pablo.
+* Inicialmente empezaremos manejando a Pedro.
+* Para cambiar de uno a otro ejecutaremos la órden CAMBIO (en tu aventura puedes decidir como llegas a manejar a cada uno).
+* La localidad del PJ que manejamos estará en el flag 38, como siempre, la localidad del PJ que no manejamos estará en el flag fOtroPJLoc.
+* Los objetos que lleve el otro jugador estarán el la localidad lOtroPJLlevados, y los que lleve puestos en lOtroPJPuestos. Obviamente debemos dejar sin usar dichas localidades. Además tendremos una localidad lAux para hacer algunas cosas (tampoco debe usarse), y un flag auxiliar fAux.
+* Tendremos una constante que definimos previamente llamada NUMERO_ULTIMO_OBJETO, que contendrá el número del último objeto.
+
+### El proceso de cambio
+
+Para cambiar de un jugador a otro debemos, básicamente :+1: 
+
+* Intercambiar los valores de los flags de localidad (38 y fOtroPJLoc)
+* Intercambiar los objetos de la localidad 254 y lOtroPJLlevados
+* Intercambiar los objetos de la localidad 253 y lOtroPJPuestos
+
+
+Bien, manos a la obra, por comodidad pondremos todo en un proceso:
+
+```
+CAMBIO _
+ PROCESS 10
+ DESC
+```
+
+En el proceso 10:
+
+```
+_ _ ; Cambio de flags
+ COPYFF 38 fAux          
+ COPYFF fOtroPJLoc 38
+ COPYFF fAux fOtroPJLoc
+
+_ _; Cambio de objetos llevados
+ CLEAR fAux                          
+ LE. fAUX NUMERO_ULTIMO_OBJETO       ; Primero pongo todos los que lleva el jugador en la localidad lAux
+ {
+   CARRIED @fAux
+   PLACE @fAux lAux
+   PLUS fAux 1
+ }
+ CLEAR fAux
+ LE. fAUX NUMERO_ULTIMO_OBJETO       ; Ahora muevo todos los que estaban en la localidad del PJ inactivo 
+ {
+   ISAT @fAux lOtroPJLlevados
+   PLACE @fAux 254
+   PLUS fAux 1
+ }
+ CLEAR fAux
+ LE. fAUX NUMERO_ULTIMO_OBJETO       ; Y ahora muevo todos los que había en lAux al inventario inactivo
+ {
+   ISAR @fAux lAux
+   PLACE @fAux lOtroPJLlevados
+   PLUS fAux 1
+ }
+
+_ _; Cambio de objetos puestos
+ CLEAR fAux                          
+ LE. fAUX NUMERO_ULTIMO_OBJETO       ; Primero pongo todos los que lleva puestos el jugador en la localidad lAux
+ {
+   WORN @fAux
+   PLACE @fAux lAux
+   PLUS fAux 1
+ }
+ CLEAR fAux
+ LE. fAUX NUMERO_ULTIMO_OBJETO       ; Ahora muevo todos los que estaban en la localidad de puestos del PJ inactivo 
+ {
+   ISAT @fAux lOtroPJPuestos
+   PLACE @fAux 253
+   PLUS fAux 1
+ }
+ CLEAR fAux
+ LE. fAUX NUMERO_ULTIMO_OBJETO       ; Y ahora muevo todos los que había en lAux al inventario de puestos inactivo
+ {
+   ISAR @fAux lAux
+   PLACE @fAux lOtroPJPuestos
+   PLUS fAux 1
+ }
+
+```
