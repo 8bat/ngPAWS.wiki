@@ -11,3 +11,4 @@
 * [[Cómo cambiar el tipo de letra en parte del texto]]
 * [[Como hablar con un NPC]]
 * [[Ejemplos: El NPC ladrón]]
+* [[Ejemplos: Dos PJs]]
