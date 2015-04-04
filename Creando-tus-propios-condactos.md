@@ -74,6 +74,7 @@ Notas importantes:
 |loc_here()|obtiene la localidad actual del jugador|
 |setConnection(locno1, dirno, locno2)| establece la localidad desde locno1 a locno2 via la dirección dirno|
 |getConnection(locno, dirno)|obtiene la conexión entre de la localidad locno en la dirección dirno|
+|filterText(text)|aplica los tags de secuencia a un texto|
 |writeText(text)|escribe texto|
 |writelnText(text)|excribe texto, luego un retorno de carro|
 |writeObject(objno)|escibre la descripción del objeto objno tal|
