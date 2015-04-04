@@ -72,6 +72,7 @@ Important notes:
 |loc_here()|gets current player location|
 |setConnection(locno1, dirno, locno2)| sets connection from locno1 to locno2 via direction dirno|
 |getConnection(locno, dirno)|gets connection from locno in direction dirno|
+|filterText(text)|aplica los tags de secuencia a un texto|
 |writeText(text)|writes text|
 |writelnText(text)|writes text, then carriage return|
 |writeObject(objno)|writes object description as it's defined in the database|
