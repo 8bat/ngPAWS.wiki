@@ -10,5 +10,6 @@
 * [[Objetos contables]]
 * [[Cómo cambiar el tipo de letra en parte del texto]]
 * [[Como hablar con un NPC]]
+* [[Ejemplos: Conversaciones por menús]]
 * [[Ejemplos: El NPC ladrón]]
 * [[Ejemplos: Dos PJs]]
