@@ -95,6 +95,16 @@ Notese que hay varias llamadas ya en la base de datos de inicio, aunque ninguna 
 * HOOK "PRO1" -> Al principio del proceso 1
 * HOOK "PRO2" -> Al principio del proceso 2
 
+**h_preProcess = function (procno)**
+
+Este gancho se llama cada vez que un proceso es ejecutado, justo antes de ejecutar la primera instrucción del mismo.
+
+**h_postProcess = function (procno)**
+
+Este gancho es ejecutado cada vez que un proceso se ejecuta (incluido el proceso 0, respuestas), justo después de salir del mismo, independientemente de como se salió del proceso (DONE, NOTDONE, etc.)
+
+La diferencia con el gancho h_code con el parámetro RESPONSE_DEFAULT_END es que este último solo se ejecutará si la ejecución del proceso llega a la posición donde está el condacto HOOK dentro del proceso, mientra que con h_postProcess se ejecutará en cualquier caso.
+
 ### Hooks en cadena
 
 Es posible que varias librerías usen el mismo hook para sus funciones, siempre que cada nueva librería, llame al hook que se encontró al ejecutarse, de la manera que se ve en el código al principio de esta página. Si una librería no lo hiciera así, es posible que otras librerías que usen el mismo hook y se carguen antes no funcionen.
