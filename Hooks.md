@@ -90,6 +90,16 @@ This is a special hook as is the back link from reponse/processes code to javasc
 
 Please notice that though there are some predefined code hooks in the start database, the writer or a programmer colleague can enter their own javascript code anywhere just by calling HOOK "something" and provide an implementation in the h_code hook. Though that can be also done using the [EXTERN](EXTERN) condact, the HOOK condact is more powerful.
 
+**h_preProcess = function (procno)**
+
+This hook is called every time a process is executed (included response table, process 0), just before running it.
+
+**h_postProcess = function (procno)**
+
+This hook is called every time a process is executed (included response table, process 0), just after exiting it, and no matter if it ended by DONE, NOTDONE or whatever.
+
+The difference with h_code hook with the RESPONSE_DEFAULT_END option, is that hook is only run if the execution of process reachs that position (what would not happen if a DONE or NOTDONE is executed before) whereas the h_postProcess hook is called in any case.
+
 ### Chaining hooks
 
 It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
