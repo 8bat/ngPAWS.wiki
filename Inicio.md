@@ -19,6 +19,7 @@ Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la
 
 * Capítulo 9: [El proceso interrupción](El proceso interrupción)
 * Capítulo 10: [Depurando errores con la consola javascript](Depurando errores con la consola javascript)
+* Capítulo 11: [[Plugins y extensiones de ngPAWS]]
 
 
 ### Tutoriales
