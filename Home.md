@@ -20,6 +20,7 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 
 * Chapter 9: [The interrupt process](The interrupt process)
 * Chapter 10: [Debugging with the javascript console](Debugging with the javascript console)
+* Chapter 11: [[ngPAWS plugins/extensions]]
 
 
 ### Tutorials
