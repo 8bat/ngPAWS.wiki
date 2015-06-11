@@ -23,5 +23,5 @@
 * [Preguntas frecuentes](FAQ Español)
 * [Contacto y soporte] (Contacto y soporte)
 
-![](http://extranet.kioskoymas.com/piwik/piwik.php?idsite=3&rec=1)
+
 
