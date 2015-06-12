@@ -10,7 +10,10 @@ Prioridad:
 * Puesto
 * Localidad actual
 
-Se supone que el jugador pretenderá ponerse antes un objeto que lleve. Cuando se encuentra un objeto se le pasa a la acción WEAR, si no se encuentra ninguno el mensaje del sistema 8 (“No puedo hacer eso”) aparece. En cualquier caso las acciones NEWTEXT y DONE se ejecutan.
+Se supone que el jugador pretenderá ponerse antes un objeto que lleve. Cuando se encuentra un objeto se le pasa a la acción WEAR. 
+
+Si no se encuentra ninguno el mensaje del sistema 8 (“No puedo hacer eso”) aparece y se ejecutan las acciones [[NEWTEXT|NEwTEXT_ES]] y [[DONE|DONE_ES]].
+
 
 Ver también:
 
