@@ -10,7 +10,9 @@ Prioridad:
 * Llevado
 * Localidad actual
 
-Se supone que el jugador pretenderá quitarse antes un objeto que lleve puesto. Cuando se encuentra un objeto se le pasa a la acción AUTOR, si no se encuentra ninguno el mensaje del sistema 23 (“No puedo hacer eso”) aparece. En cualquier caso las acciones NEWTEXT y DONE se ejecutan.
+Se supone que el jugador pretenderá quitarse antes un objeto que lleve puesto. Cuando se encuentra un objeto se le pasa a la acción AUTOR.
+
+Si no se encuentra ninguno el mensaje del sistema 23 (“No puedo hacer eso”) aparece y se ejecutan las acciones NEWTEXT y DONE se ejecutan.
 
 Ver también:
 
