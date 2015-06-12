@@ -3,5 +3,7 @@
 A search for the object number represented by Noun (Adjective1) is made in object word in order of 
 location priority; carried, worn, here.  i.e. The player is more likely to be trying to DROP a carried 
 object than one that is worn or here.  If an object is found its number is passed to the DROP action.  
+
+
 Otherwise if there is an object in existence anywhere in the game or if Noun1 was not in the vocabulary 
 then system message 28 ("I don't have one of those.") is printed.  Else system message  8 ("I can't do that.") is printed (i.e. It is not a valid object but does exist in the game).  Either way actions [NEWTEXT](NEWTEXT) [DONE](DONE) are performed.
