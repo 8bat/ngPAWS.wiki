@@ -10,7 +10,9 @@ Prioridad:
 * Llevado
 * Puesto
 
-Se supone que el jugador pretenderá coger antes un objeto que este en la localidad actual. Cuando se encuentra un objeto se le pasa a la acción GET, si no se encuentra ninguno el mensaje del sistema 8 (“No puedes hacer eso”) aparece. En cualquier caso las acciones [[NEWTEXT|NEWTEXT_ES]] y [[DONE|DONE_ES]] se ejecutan.
+Se supone que el jugador pretenderá coger antes un objeto que este en la localidad actual. Cuando se encuentra un objeto se le pasa a la acción GET.
+
+En otro caso si el nombre  estaba en el vocabulario se muestra el mensaje del sistema 26 (No hay un de esos por aquí) y en caso contrario el mensajes del sistema 8 (no puedes hacer eso). En cualquiera de los casos se ejecutan [[NEWTEXT|NEWTEXT_ES]] y [[DONE|DONE_ES]].
 
 Ver también:
 
