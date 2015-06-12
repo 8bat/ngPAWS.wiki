@@ -14,5 +14,5 @@ Se supone que el jugador pretenderá coger antes un objeto que este en la locali
 
 Ver también:
 
-* [[AUTOD|AUTOD_S]]
+* [[AUTOD|AUTOD_ES]]
 * [[GET|GET_ES]]
