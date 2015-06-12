@@ -10,7 +10,9 @@ Prioridad:
 * Puesto
 * Localidad actual
 
-Se supone que el jugador pretenderá dejar antes un objeto que lleve. Cuando se encuentra un objeto se le pasa a la acción DROP, si no se encuentra ninguno el mensaje del sistema 28 (“No tengo uno de eso”) aparece. En cualquier caso las acciones [[NEWTEXT|NEXTEXT_ES]] y [[DONE|DONE_ES]] se ejecutan.
+Se supone que el jugador pretenderá dejar antes un objeto que lleve. Cuando se encuentra un objeto se le pasa a la acción DROP.
+
+Ssi no se encuentra ninguno el mensaje del sistema 28 (“No tengo uno de eso”) aparece y se ejecutan las acciones [[NEWTEXT|NEXTEXT_ES]] y [[DONE|DONE_ES]] se ejecutan.
 
 Ver también:
 
