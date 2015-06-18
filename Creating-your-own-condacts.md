@@ -75,6 +75,7 @@ Important notes:
 |filterText(text)|applies sequence tags to a text|
 |writeText(text)|writes text|
 |writelnText(text)|writes text, then carriage return|
+|writeText(filterText(text))|writes text, appliying escape sequences|
 |writeObject(objno)|writes object description as it's defined in the database|
 |writeText(getObjectFixArticles(objno))| writes object description, replacing articles for more natural speech. i.e. object is named "a pencil", this function returns "the pencil"|
 |writeLocation(locno)|writes location description|
