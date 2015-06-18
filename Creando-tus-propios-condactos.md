@@ -77,6 +77,7 @@ Notas importantes:
 |filterText(text)|aplica los tags de secuencia a un texto|
 |writeText(text)|escribe texto|
 |writelnText(text)|excribe texto, luego un retorno de carro|
+|writeText(filterText(text))|escribe el texto, sustituyendo secuencias de escape|
 |writeObject(objno)|escibre la descripción del objeto objno tal|
 |writeText(getObjectFixArticles(objno))| escribe la descripción del objeto objno, remplazando el artículo indeterminado por determinado (Ej. "una llave"-->"la llave")|
 |writeLocation(locno)|escribe el texto de descripción del la localidad locno|
