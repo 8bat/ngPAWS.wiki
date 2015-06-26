@@ -1,4 +1,4 @@
-Como con los codnactos, ngPAWS permite al autor añadir nuevas librerías que permitan nuevas funcionalidades en tus juegos, o hacer de soporte a otras librerías o condactos nuevos.
+Como con los condactos, ngPAWS permite al autor añadir nuevas librerías que permitan nuevas funcionalidades en sus juegos, o hacer de soporte a otras librerías o condactos nuevos.
 
 Para crear una nueva librería, simplemente crea un fichero .jsp en la carpeta jsl (ya sea en la de ngpaws o en una carpeta jsl local en la carpeta de tu aventura),con el nombre que prefieras.
 
