@@ -23,7 +23,6 @@ Second location text
 ```
 
 Right:
-Wrong:
 ```
 \7
 First location text
