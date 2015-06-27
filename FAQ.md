@@ -6,6 +6,34 @@ At the beginning of you game database write the following to assign picForest.jp
 
 `##define pic picForest.jpg 7`
 
+
+### My game displays a lot of carriage returns after a message/object description/location description.
+
+Check the location/message/object text and make sure the next message/object/location is just after the first one, without any empty space.
+
+Wrong:
+```
+\7
+First location text
+
+
+
+\8
+Second location text
+```
+
+Right:
+Wrong:
+```
+\7
+First location text
+\8
+Second location text
+```
+
+The reason behind is ngPAWS allows multiline message texts, object/locations descriptions, so if you add carriage returns to the description, then they will be displayed.
+
+
 ### How many locations, flags, connections, objects... are supported by ngPAWS?
 
 For compatibility reasons ngPAWS does as PAWS, but in case you need more of any of these just ask, it's quite easy to change these limits:
