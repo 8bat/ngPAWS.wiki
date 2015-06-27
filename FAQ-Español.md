@@ -16,6 +16,31 @@ Ver el artículo [[Cómo hacer sonar un efecto o música]].
 
 Ver los artículos [[Cómo cambiar el tipo de letra de la aventura]] y [[Cómo cambiar el tipo de letra en parte del texto]]
 
+### Mi juego muestra líneas en blanco detrás de un mensaje/texto de localidad/descripción de objeto.
+
+Asgurate de que la definición del siguiente objeto, localidad o mensaje está justo detrás de la del objeto afectado, sin espacio:
+
+Mal:
+```
+\7
+Texto primera localidad
+
+
+
+\8
+Texto segunda localidad
+```
+
+Bien:
+```
+\7
+Texto primera localidad
+\8
+Texto segunda localidad
+```
+
+La razón es que ngPAWS permite que los mensajes, localidad y objetos sean multilínea, así que si añades retornos de carro tras un mensaje ngPAWS los considera parte del mismo y los muestra cada vez.
+
 ### ¿Cómo hago para que si el jugador escribe tal, el parser responda cual?
 
 Ver el artículo [[Cómo añadir una respuesta a una acción del jugador]].
