@@ -13,7 +13,7 @@ Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulari
 
 Lo primero que tenemos que hacer es ir a la table de respuestas, y en el sitio donde queramos colocar el puzzle, hacer click con el botón derecho, y seleccionar la opción "Asistente de puzles". Se abrirá la ventana del asistente.
 
-IMAGE IMAGE
+![Menú contextual](puzzlegen_es_1.png)
 
 Dicho asistente se rellenará en cuatro pasos, tras cada uno de los cuales tenemos que pulsar en "siguiente" (o en finalizar en el último de ellos). Los pasos son los siguientes:
 
@@ -28,7 +28,7 @@ Veamos como rellenamos esta primera pantalla: hemos quedado que el puzle requier
 
 Por último, dijimos como condición que para poder meter la moneda en la máquina es requisito indispensable que estemos en la localidad de la máquina, así que añadimos la condición de localidad: marcamos “Puzle ligado a localidad” y ponemos “lMaquina” en el campo “Localidad”. También ponemos “¿Dónde quieres meter la moneda?” en el campo “Texto en caso de falla” (que corresponde al texto a mostrar si no estamos en la localidad).
 
-IMAGE IMAGE
+![Condiciones de vocabulario y localidad](puzzlegen_es_2.png)
 
 ### Otras condiciones
 
@@ -36,7 +36,7 @@ Hemos quedado en que es necesario tener la moneda para poder realizar el puzle, 
 
 Dicha condición puede borrarse seleccionandola en la lista de la derecha y haciendo click con el botón derecho, y también puede subirse o bajarse en la lista si tenemos más de una condición, y queremos que una se evalue antes que otra (no es el caso en nuestro ejemplo)
 
-IMAGE IMAGE
+![Otras condiciones](puzzlegen_es_6.png)
 
 Obviamente, si no estamos usando identificadores de txtpaws siempre podemos poner el número de objeto, o el de localidad en el paso anterior.
 
@@ -53,15 +53,17 @@ Después, seleccionamos "El objeto <...> desaparece" y ponemos "oMoneda" en el c
 
 Finalmente, rellenamos el campo "texto cuando se tiene éxito", que mostrará al jugador un mensaje, con el texto "Metes la moneda en la ranura y una lata de refresco cae de la misma".
 
-IMAGE IMAGE
+![Acciones](puzzlegen_es_3.png)
 
 ### Éxito y generación de código
 
 En la última solapa simplemente podemos ver una vista previa del código generado, y al dar a finalizar se añadirá a nuestra tabla de respuestas.
 
+![Finalizar](puzzlegen_es_4.png)
+
 **Importante:** Cuando ngPAWS añade el código a la tabla de respuestas, observaremos que todas las posibilidades se han tenido en cuenta y se ha generado nuestro código, pero además se añaden dos comentarios sobre el mismo y bajo el mismo:
 
-IMAGE IMAGE
+![Comentarios](puzzlegen_es_5.png)
 
 Ésos comentarios no debemos borrarlos, porque en cualquier momento, si hacemos click derecho sobre el token (ese montón de letras y números) y seleccionamos de nuevo el asistente, este se abrirá con los datos del puzzle en cuestión, permitiendonos editarlo, y al dar a finalizar, si hicimos cambios, el código entre ese token y la marca de fin de puzzle del comentario inferior, será modificado de acuerdo a los cambios.
 
