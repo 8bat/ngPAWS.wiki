@@ -1,9 +1,6 @@
 ## Creando puzles sin programar con ngPAWS
 
-Este artículo pretende ilustrar como conseguir, por medio del Generador de Puzles de ngPAWS, programar puzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
-
-_Nota: Los pantallazos mostrados en el artículo son de una versión del generador de puzles funcionando en linux, por eso el aspecto es ligeramente diferente, pero en el fondo es lo mismo._
-
+Este artículo pretende ilustrar como conseguir, por medio del Asistente de Puzles de ngPAWS, programar puzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
 
 ### El puzle del refresco
 
@@ -14,32 +11,34 @@ Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta
 
 Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulario (meter, introducir, ranura, moneda, refresco), que “meter” es sinónimo de “introducir”, y que estamos usando identificadores de txtpaws para los objetos, por lo que podremos referirnos a la moneda por “oMoneda”, al refresco como “oRefresco”  y a la localidad de la maquina como “lMaquina”.
 
-Al abrir el Generador nos  encontramos con una ventana que tiene tres solapas (con las paginas en el lado izquierdo):  
+Lo primero que tenemos que hacer es ir a la table de respuestas, y en el sitio donde queramos colocar el puzzle, hacer click con el botón derecho, y seleccionar la opción "Asistente de puzles". Se abrirá la ventana del asistente.
 
-1)	Condiciones: en esta solapa se marcan las condiciones necesarias para que el puzle pueda ser realizado con éxito por el jugador.
-2)	Acciones: acciones que van a ocurrir cuando el jugador realice el puzle con éxito.
-3)	Generar: aquí están los datos finales del puzle y la ventana donde aparecerá el código que se generará solo.
+IMAGE IMAGE
 
-Pues bien, vamos allá, abrimos el Generador (menú Herramientas) y nos encontramos con esta pantalla:
+Dicho asistente se rellenará en cuatro pasos, tras cada uno de los cuales tenemos que pulsar en "siguiente" (o en finalizar en el último de ellos). Los pasos son los siguientes:
 
-![Codegen1](http://www.ngpaws.com/wikires/codegen1.png)
+1) Condiciones de vocabulario y localidad: en esta solapa se marcan las condiciones necesarias para que el puzle pueda ser realizado con éxito por el jugador, que están basadas en las órdenes que da el jugador o en la localidad en que está.
+2) Condiciones adicionales: otras condiciones necesarias (como que se lleve un objeto, que esté presente, que un flag valga tal, etc.)
+3) Acciones: acciones que van a ocurrir cuando el jugador realice el puzle con éxito y texto que se muestra.
+4) Código y finalización. Aquí puedes ver el código generado y copiarlo, o bien simplemente dar a "Finalizar" para que se copie en tu aventura.
 
-
-### Condiciones
+### Condiciones de vocabulario y localidad
 
 Veamos como rellenamos esta primera pantalla: hemos quedado que el puzle requiere que escribamos “METER MONEDA EN RANURA”, por lo cual vamos a rellenar el campo “Verbo” con “METER”, el campo “Nombre” con “MONEDA”, el campo preposición con “EN” y el campo “Otro nombre” con “RANURA”. Para rellenar las dos últimas opciones hay que marcar primero la casilla de “Requiere preposición” y “Requiere 2º nombre”.
 
-Además, hemos quedado en que es necesario tener la moneda para poder realizar el puzle, con lo cual vamos a añadir en cualquiera de las condiciones de objeto de la derecha, una restricción de que debamos tener la moneda.
+Por último, dijimos como condición que para poder meter la moneda en la máquina es requisito indispensable que estemos en la localidad de la máquina, así que añadimos la condición de localidad: marcamos “Puzle ligado a localidad” y ponemos “lMaquina” en el campo “Localidad”. También ponemos “¿Dónde quieres meter la moneda?” en el campo “Texto en caso de falla” (que corresponde al texto a mostrar si no estamos en la localidad).
 
-Para ello marcamos la primera casilla de “El objeto”, rellenamos el campo de la derecha con “oMoneda” y en el desplegable elegimos “Lo llevamos”. Además, escribimos el texto que aparecerá en caso de fallo (si no llevamos la moneda). Escribimos “¿Qué moneda?”
+IMAGE IMAGE
 
-Por último, dijimos como condición que para poder meter la moneda en la máquina es requisito indispensable que estemos en la localidad de la máquina, así que añadimos la condición de localidad: marcamos “Ligado a localidad” y ponemos “lMaquina” en el campo “Localidad”. También ponemos “¿Dónde quieres meter la moneda?” en el campo “Texto cuando falla” (que corresponde al texto a mostrar si no estamos en la localidad).
+### Otras condiciones
 
-El resultado es algo así:
+Hemos quedado en que es necesario tener la moneda para poder realizar el puzle, con lo cual vamos a añadir una condición de objeto llevado. Para ello en el desplegable elegimos "El jugador lleva el objeto...", y añadimos “¿Qué moneda?” en el campo "texto en caso de fallo", y "oMoneda" en el campo "Objeto". Seguidamente pulsamos "Añadir", y veremos como la condición aparece al lado de derecho.
 
-![Codegen2](http://www.ngpaws.com/wikires/codegen2.png)
+Dicha condición puede borrarse seleccionandola en la lista de la derecha y haciendo click con el botón derecho, y también puede subirse o bajarse en la lista si tenemos más de una condición, y queremos que una se evalue antes que otra (no es el caso en nuestro ejemplo)
 
-Obviamente, si no estamos usando identificadores de txtpaws siempre podemos poner el número de localidad en el campo “Localidad” y el número de objeto en el campo de objeto.
+IMAGE IMAGE
+
+Obviamente, si no estamos usando identificadores de txtpaws siempre podemos poner el número de objeto, o el de localidad en el paso anterior.
 
 ### Acciones
 
@@ -48,33 +47,18 @@ Ya tenemos todas nuestras condiciones, vamos a pasar a las acciones. Cuando mete
 * La moneda debe desaparecer
 * El refresco debe aparecer
 
-Pasamos a la siguiente solapa (Acciones) y marcamos la primera casilla “El objeto”, escribimos “oMoneda” en el campo vacío, y marcamos “Desaparece”. Después, marcamos la siguiente casilla “El objeto”, escribimos “oRefresco” y marcamos “Aparece”.
+De la misma manera que en el caso anterior, seleccionamos "El objeto <...> aparece", y ponemos "oRefresco" en el campo. Seguidamente pulsamos "Añadir" para colocar la acción en la lista de la derecha.
 
-Marcando “Aparece” el objeto aparecerá en la habitación, si queremos que el objeto aparezca en el inventario del jugador deberemos marcar “Aparece en la localidad” y escribir “254” en el campo vacío. Obviamente para otros puzles se puede hacer perfectamente que un objeto aparezca en cualquier otra localidad (por ejemplo en una aventura con escenarios tipo Indiana Jones podemos encontrarnos con una palanca en un pasadizo que al activarla haga aparecer un objeto en otra estancia de las catacumbas).
+Después, seleccionamos "El objeto <...> desaparece" y ponemos "oMoneda" en el campo, y le damos a añadir.
 
-Tras rellenar esto nos encontraremos con algo como esto:
+Finalmente, rellenamos el campo "texto cuando se tiene éxito", que mostrará al jugador un mensaje, con el texto "Metes la moneda en la ranura y una lata de refresco cae de la misma".
 
-![Codegen3](http://www.ngpaws.com/wikires/codegen3.png)
+IMAGE IMAGE
 
 ### Éxito y generación de código
 
-Pasamos por último a la solapa “Generar”, en la cual sólo tenemos que dar algunos datos finales: El nombre del puzle (opcional) y el texto que debe salir cuando tenemos éxito.
-
-Ponemos “La maquina de refrescos” en el título, “Metes la moneda en la ranura y tras algunos ruidos internos la maquina deposita un refresco en su bandeja” en el campo de “Texto cuando se tiene éxito”.
-
-Bueno, pues ya lo tenemos todo. Aunque en esta última solapa podemos ver dos opciones más: “Comprobar palabras adicionales para cada opción” y “Comprobar condiciones de flags primero”. Puesto que en este puzle no tenemos condiciones de flags ni hemos explicado lo que es, de momento ignoramos la segunda, pero vamos a explicar qué significa la primera: Palabras adicionales son aquellas que van más allá de la simple frase VERBO+NOMBRE. Como se puede ver, en nuestro puzle tenemos como adicional “EN RANURA”. Si marcamos la opción se comprobaran estas palabras también en las opciones de fallo, lo cual quiere decir que sólo llegaremos a decir “¿Qué moneda?” o “¿Dónde quieres meter la moneda?” en caso de que el jugador haya puesto la frase completa, no solamente “METER MONEDA”. En nuestro caso nos interesa que esto sea así, así que lo marcamos.
-
-Ahora con pulsar en el botón de GENERAR, el del triángulo verde (el que parecer un botón "play" de un reproductor) obtendremos el código del puzle, que podemos cortar y pegar en nuestra tabla de respuestas. Otra opción es, desde la tabla de respuestas, dar a botón derecho donde queramos insertarlo, y dar a la opción de importar. 
-
-Ya tenemos el puzle sin teclear una sola línea de código:
-
-![Codegen4](http://www.ngpaws.com/wikires/codegen4.png)
+En la última solapa simplemente podemos ver una vista previa del código generado, y al dar a finalizar se añadirá a nuestra tabla de respuestas.
 
 
-### Grabando Puzles
-
-El generador de puzles de ngPAWS permite grabar los puzles una vez que los tenemos hechos. Esto sirve para poder recuperar los datos que generan el código si en el futuro queremos cambiar algo, puesto que no es posible recuperarlo desde el código ya generado. Por eso, si en el futuro decidierais cambiar la moneda por un billete, es bastante recomendable poder recuperar los formularios rellenados en lugar de tener que escribir todo de nuevo.
-
-Además, existen multitud de puzles que son muy similares y pueden ser generados con facilidad a partir de otros con solo cambiar algunas cosas, con o cual es posible cargar un puzle, modificar algunas cosas, y volverlo a grabar con otro nombre (generando además el código de este segundo puzle).
 
 [[Siguiente capítulo|El generador automático de puzles- Segunda parte]]
