@@ -3,7 +3,7 @@
 En este segundo artículo pasaremos a explicar como realizar un puzle en el que hay una trampilla que se abre. Hay ciertas diferencias con el puzle anterior que conviene remarcar:
 
 * Al abrir una trampilla damos acceso a una nueva localidad
-*Es necesario mantener el control de si la trampilla esta cerrada o no
+* Es necesario mantener el control de si la trampilla esta cerrada o no
 
 ### El puzle de la trampilla
 
@@ -14,7 +14,7 @@ Como en el caso anterior, lo primero que necesitamos es decidir como va a funcio
 * La trampilla debe estar cerrada para poder abrirla
 * No vamos a pedir al jugador que escriba “ABRIR TRAMPILLA CON LLAVE”. Podríamos hacerlo, pero en este puzle no lo haremos, primero para facilitar la jugabilidad, y segundo porque ya explicamos en el capítulo I cómo realizar comprobación de palabras adicionales.
 
-Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulario (abrir, trampilla) , y que estamos usando indentificadores de txtpaws, por lo que podremos referirnos a la llave por “oLlave” y a la localidad de la trampilla como “lTrampilla”. Por último, la localidad a la que podemos acceder por la trampilla (que esta en el techo), la llamaremos 'lAtico'.
+Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulario (abrir, trampilla) , y que estamos usando identificadores de txtpaws, por lo que podremos referirnos a la llave por “oLlave” y a la localidad de la trampilla como “lTrampilla”. Por último, la localidad a la que podemos acceder por la trampilla (que esta en el techo), la llamaremos 'lAtico'.
 
 Además, vamos a necesitar un método de comprobar que la trampilla se encuentra cerrada. Para ello en ngPAWS hay dos maneras:
 
@@ -28,31 +28,23 @@ Nosotros vamos a usar la segunda opción, y para ello usaremos el flag 100, que 
 
 Comencemos...
 
-Al abrir el Generador de Puzles nos  encontramos de nuevo con las tres solapas:
-
-* Condiciones: en esta solapa se marcan las condiciones necesarias para que el puzle pueda ser realizado con éxito por el jugador.
-
-* Acciones: acciones que van a ocurrir cuando el jugador realice el puzle con éxito.
-
-* Generar: aquí están los datos finales del puzle y la ventana donde aparecerá el código que se generará solo.
-
-###Condiciones 
+### Condiciones  de vocabulario y localidad
 
 Veamos como rellenamos esta primera pantalla: hemos quedado que el puzle requiere que escribamos “ABRIR TRAMPILLA”, por lo cual vamos a rellenar el campo “Verbo” con “ABRIR”, el campo “Nombre” con “TRAMPILLA”.
 
-Además, hemos quedado en que es necesario tener la llave para poder realizar el puzle, con lo cual vamos a añadir en cualquiera de las condiciones de objeto de la derecha, una restricción de que debamos tener la llave.
+Además, dijimos como condición que para poder abrir la trampillas es que debemos estar en ella localidad de la trampilla, así que añadimos la condición de localidad: marcamos “Puzle ligado a localidad” y ponemos “lTrampilla” en el campo “Localidad”. También ponemos “No veo ninguna trampilla.” en el campo “Texto si no se cumple” (que corresponde al texto a mostrar si no estamos en la localidad).
 
-Para ello marcamos la primera casilla de “El objeto”, rellenamos el campo de la derecha con “oLlave” y en el desplegable elegimos “Lo llevamos”. Además, escribimos el texto que aparecerá en caso de fallo (si no llevamos la llave). Escribimos “Está cerrada con llave.”
+![Condiciones de vocabulario y localidad](http://www.ngpaws.com/wikires/puzlegen_new/puzzlegen_es_2.1.png)
 
-Además, dijimos como condición que para poder abrir la trampillas es que debemos estar en ella localidad de la trampilla, así que añadimos la condición de localidad: marcamos “Ligado a localidad” y ponemos “lTrampilla” en el campo “Localidad”. También ponemos “No veo ninguna trampilla.” en el campo “Texto si no se cumple” (que corresponde al texto a mostrar si no estamos en la localidad).
+### Otras condiciones
+
+Hemos quedado en que es necesario tener la llave para poder realizar el puzle, con lo cual vamos a añadir una condición "El jugador lleva el objeto ..." con el objeto "oMoneda" y con texto de fallo "Está cerrada con llave", que añadimos a la lista de la derecha pulsando en "Añadir".
 
 Por último, vamos a comprobar que la trampilla está cerrada, y para ello vamos a comprobar que el flag oTrampillaAbierta tiene como valor cero.
 
-Para ello marcamos una de las casillas “El flag”, escribimos oTrampillaAbierta en el campo contiguo, y seleccionamos “es igual a” y escribimos 0 (cero) en la casilla de la derecha.
+Para ello seleccionamos en el desplegable "El valor del flag <...> es <...>" y añadimos "Ya está abierta" en el texto de fallo, "fTrampillaAbierta" en el campo del flag, y 0 en el campo "valor". Le damos a "Añadir" para incluir la condición en la lista.
 
-El resultado es algo así:
-
-![Codegen5](http://www.ngpaws.com/wikires/codegen5.png)
+![Otras condiciones](http://www.ngpaws.com/wikires/puzlegen_new/puzzlegen_es_2.2.png)
 
 ### Acciones
 
@@ -62,22 +54,11 @@ Pues bien, ya tenemos todas nuestras condiciones, vamos a pasar a las acciones. 
 * La trampilla debe abrirse, por lo que la salida desde lTrampilla a lAtico debe aparecer.
 * La trampilla debe ser marcada como “abierta”, por lo que el valor del flag fTrampillaAbierta debe pasar a valer 1. Esto evitará que podamos abrir la trampilla cuando ya lo está.
 
-Pasamos a la siguiente solapa (Acciones) y marcamos la primera casilla “El flag”, escribimos “fTrampillaAbierta” en el campo vacío, seleccionamos “Asignar”, y escribimos “1” en el campo inferior.
+Vamos a añadir por tanto dos acciones, una seleccionado "El valor del flag <...> es puesto a <...>", e indicando "fTrampillaAbierta" como flag, y 1 como valor (y dar a añadir), y otra seleccionando "Crea o modifica la conexión en la dirección <...>" añadiendo "ARRIBA" como dirección y "lAtico" como Localidad (y pulsar añadir).
 
-Después, marcamos el primer “La conexión”, escribimos ARRIBA en el campo en blanco, seleccionamos “Crear destino” y escribimos debajo “lAtico”.
+Añadimos finalmente el texto "Usas la llave para abrir la tampilla, dejando abierta la entrada al ático" al campo 
 
-Bien, tras rellenar esto nos encontraremos con algo como esto:
+![Otras condiciones](http://www.ngpaws.com/wikires/puzlegen_new/puzzlegen_es_2.3.png)
 
-![Codegen6](http://www.ngpaws.com/wikires/codegen6.png)
+Hecho esto pasamos a opción final y damos a finalizar.
 
-Pasamos por último a la solapa “Generar”, en la cual sólo tenemos que dar algunos datos finales: El nombre del puzle (opcional) y el texto que debe salir cuando tenemos éxito.
-
-Ponemos “La trampilla del Atico” en el título, “Usas la llave para abrir la tampilla, dejando abierta la entrada al ático” en el campo de “Texto cuando se tiene éxito”.
-
-Bueno, pues ya lo tenemos todo. Aunque nos quedan las dos opciones comentadas en el capítulo anterior: “Comprobar palabras adicionales para cada opción” y “Comprobar condiciones de flags primero”.
-
-Al no existir palabras adicionales en este puzle la primera opción es indiferente, en cuanto a la segunda la vamos a marcar, y explicaré por qué: Si marcamos dicha opción se comprobará que el flag fTrampillaAbierta vale cero antes de comprobar si llevamos o no llevamos la llave. En este caso nos interesa, porque no tiene sentido que le digamos al jugador que no lleva la llave si la trampilla está abierta, así que marcamos la opción y de ese modo se comprobará primero si la trampilla está abierta, que si llevamos la llave.
-
-Nota: la condición de localidad siempre se comprueba primero, independientemente de lo que marquemos en dicha opción, solo afecta al orden de comprobación de condiciones de flag y de objeto.
-
-A partir de aquí basta con generar el puzle usando el botón "GENERAR" que hay en la parte superior (el que parece un botón de "play" de un reproductor), y de nuevo cortar y pegar, o usar la opción del menú contextual del editor de ngPAWS.
