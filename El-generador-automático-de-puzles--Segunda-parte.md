@@ -34,7 +34,7 @@ Veamos como rellenamos esta primera pantalla: hemos quedado que el puzle requier
 
 Además, dijimos como condición que para poder abrir la trampillas es que debemos estar en ella localidad de la trampilla, así que añadimos la condición de localidad: marcamos “Puzle ligado a localidad” y ponemos “lTrampilla” en el campo “Localidad”. También ponemos “No veo ninguna trampilla.” en el campo “Texto si no se cumple” (que corresponde al texto a mostrar si no estamos en la localidad).
 
-![Condiciones de vocabulario y localidad](http://www.ngpaws.com/wikires/puzlegen_new/puzzlegen_es_2.1.png)
+![Condiciones de vocabulario y localidad](http://www.ngpaws.com/wikires/puzzlegen_new/puzzlegen_es_2.1.png)
 
 ### Otras condiciones
 
@@ -44,7 +44,7 @@ Por último, vamos a comprobar que la trampilla está cerrada, y para ello vamos
 
 Para ello seleccionamos en el desplegable "El valor del flag <...> es <...>" y añadimos "Ya está abierta" en el texto de fallo, "fTrampillaAbierta" en el campo del flag, y 0 en el campo "valor". Le damos a "Añadir" para incluir la condición en la lista.
 
-![Otras condiciones](http://www.ngpaws.com/wikires/puzlegen_new/puzzlegen_es_2.2.png)
+![Otras condiciones](http://www.ngpaws.com/wikires/puzzlegen_new/puzzlegen_es_2.2.png)
 
 ### Acciones
 
@@ -58,7 +58,7 @@ Vamos a añadir por tanto dos acciones, una seleccionado "El valor del flag <...
 
 Añadimos finalmente el texto "Usas la llave para abrir la tampilla, dejando abierta la entrada al ático" al campo 
 
-![Otras condiciones](http://www.ngpaws.com/wikires/puzlegen_new/puzzlegen_es_2.3.png)
+![Otras condiciones](http://www.ngpaws.com/wikires/puzzlegen_new/puzzlegen_es_2.3.png)
 
 Hecho esto pasamos a opción final y damos a finalizar.
 
