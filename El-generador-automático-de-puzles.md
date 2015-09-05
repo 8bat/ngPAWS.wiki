@@ -13,7 +13,7 @@ Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulari
 
 Lo primero que tenemos que hacer es ir a la table de respuestas, y en el sitio donde queramos colocar el puzzle, hacer click con el botón derecho, y seleccionar la opción "Asistente de puzles". Se abrirá la ventana del asistente.
 
-![Menú contextual](puzzlegen_es_1.png)
+![Menú contextual](http://www.ngpaws.com/wikires/puzzlegen/puzzlegen_es_1.png)
 
 Dicho asistente se rellenará en cuatro pasos, tras cada uno de los cuales tenemos que pulsar en "siguiente" (o en finalizar en el último de ellos). Los pasos son los siguientes:
 
