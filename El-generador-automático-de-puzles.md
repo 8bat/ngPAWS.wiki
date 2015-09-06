@@ -67,7 +67,7 @@ En la última solapa simplemente podemos ver una vista previa del código genera
 
 Ésos comentarios no debemos borrarlos, porque en cualquier momento, si hacemos click derecho sobre el token (ese montón de letras y números) y seleccionamos de nuevo el asistente, este se abrirá con los datos del puzzle en cuestión, permitiendonos editarlo, y al dar a finalizar, si hicimos cambios, el código entre ese token y la marca de fin de puzzle del comentario inferior, será modificado de acuerdo a los cambios.
 
-Por esa misma razón no debe modificarse el código del puzzle a mano, porque si se hace y después abrimos el asistente con el token, este retomaría el código original y perderíamos los cambios.original
+Por esa misma razón no debe modificarse el código del puzzle a mano, porque si se hace y después abrimos el asistente con el token, este retomaría el código original y perderíamos los cambios.
 
 
 [[Siguiente capítulo|El generador automático de puzles- Segunda parte]]
