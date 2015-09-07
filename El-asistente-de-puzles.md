@@ -13,7 +13,7 @@ Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulari
 
 Lo primero que tenemos que hacer es ir a la table de respuestas, y en el sitio donde queramos colocar el puzzle, hacer click con el botón derecho, y seleccionar la opción "Asistente de puzles". Se abrirá la ventana del asistente. Lo normal es buscar en la tabla de respuestas la zona donde pone 
 
-```;  ********************* [[[  Coloca aqui tus propias respuestas  ]]] *********************```
+```;  ********** [[[  Coloca aqui tus propias respuestas  ]]] ************```
 
 y colocarlo allí mismo. Ten en cuenta que algunos puzles deberán preceder a otros en orden, si están relacionados, porque lo primer que se encuentre es lo primero que se ejecuta.
 
