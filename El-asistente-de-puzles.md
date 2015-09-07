@@ -1,6 +1,6 @@
 ## Creando puzles sin programar con ngPAWS
 
-Este artículo pretende ilustrar como conseguir, por medio del Asistente de Puzles de ngPAWS, programar puzles para nuestra aventura, sin programar. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
+Este artículo pretende ilustrar como conseguir crear puzles para nuestra aventura sin programar, por medio del Asistente de Puzles de ngPAWS. Para ello pondremos dos ejemplos en dos capítulos: como extraer un refresco de una máquina de refrescos, y como abrir una trampilla que está cerrada con llave.
 
 ### El puzle del refresco
 
@@ -11,7 +11,11 @@ Bien, lo primero que necesitamos es decidir como va a funcionar el puzle, y esta
 
 Vamos a dar por supuesto que las palabras necesarias ya existen en el vocabulario (meter, introducir, ranura, moneda, refresco), que “meter” es sinónimo de “introducir”, y que estamos usando identificadores de txtpaws para los objetos, por lo que podremos referirnos a la moneda por “oMoneda”, al refresco como “oRefresco”  y a la localidad de la maquina como “lMaquina”.
 
-Lo primero que tenemos que hacer es ir a la table de respuestas, y en el sitio donde queramos colocar el puzzle, hacer click con el botón derecho, y seleccionar la opción "Asistente de puzles". Se abrirá la ventana del asistente.
+Lo primero que tenemos que hacer es ir a la table de respuestas, y en el sitio donde queramos colocar el puzzle, hacer click con el botón derecho, y seleccionar la opción "Asistente de puzles". Se abrirá la ventana del asistente. Lo normal es buscar en la tabla de respuestas la zona donde pone 
+
+```;  ********************* [[[  Coloca aqui tus propias respuestas  ]]] *********************```
+
+y colocarlo allí mismo. Ten en cuenta que algunos puzles deberán preceder a otros en orden, si están relacionados, porque lo primer que se encuentre es lo primero que se ejecuta.
 
 ![Menú contextual](http://www.ngpaws.com/wikires/puzzlegen_new/puzzlegen_es_1.png)
 
