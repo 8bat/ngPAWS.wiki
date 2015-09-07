@@ -40,7 +40,7 @@ ngPAWS no tiene un tutorial en vídeo, pero dado que el compatible al 95% con su
 
 ### Crear puzles sin programar
 
-Bueno, el editor de ngPAWS trae incorporado un "generador de código" que aunque no te evitará tener que poner el código en su sitio, si te evitará tener que programar, al menos para puzles sencillos. Aquí tenéis un tutorial de como usarlo:
+El editor de ngPAWS trae incorporado un "generador de código" que te puede evitar tener que programar, al menos para puzles sencillos. Aquí tenéis un tutorial de como usarlo:
 
 [[El generador automático de puzles]]
 
