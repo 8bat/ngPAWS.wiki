@@ -42,7 +42,7 @@ ngPAWS no tiene un tutorial en vídeo, pero dado que el compatible al 95% con su
 
 El editor de ngPAWS trae incorporado un "asistente de puzles" que te puede evitar tener que programar, al menos para puzles sencillos. Aquí tenéis un tutorial de como usarlo:
 
-[[El generador automático de puzles]](El asistente de Puzles)
+[El generador automático de puzles](El asistente de puzles)
 
 ### Mejorando ngPAWS (solo para programadores javascript)
 
