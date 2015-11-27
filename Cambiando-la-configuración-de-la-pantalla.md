@@ -31,3 +31,6 @@ Estas capas también las podemos cambiar si queremos que tengan otro aspecto.
 
 Por último, hay una clase llamada feeback, que es como se muestran las órdenes del jugador cuando son copiadas a la zona de texo.
 
+## Themes
+
+ngPAWS viene con una carpeta llamada "themes" donde puedes encontrar diferentes aspectos sencillos para tus aventuras. En general, basta con copiar el contenido de la carpeta de cada tema en la carpeta de nuestro juego para darle el look (que podemos previsualizar en las imágenes adjuntas).
