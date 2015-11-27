@@ -2,11 +2,10 @@ La disposición de la pantalla en ngPAWS está compuesta por tres partes:
 
 ![ngpaws layout](http://www.ngpaws.com/wikires/ngpaws_layout.png)
 
-1. La zona gráfica  (50% de alto)
-2. La zona de texto (40% de alto)
-3. La zona de escritura (5% de alto)
+1. La zona gráfica  (50% de alto, en rojo en la gráfica)
+2. La zona de escritura (5% de alto, en verde en la gráfica)
+3. La zona de texto (espacio restante)
 
-Como puedes ver, hay un 5% adicional intencionadamente dejado vacío.
 
 Si sabes trabajar con CSS, puedes cambiar cualquier cosa en el fichero css que acompaña cada aventura y así cambiar los colores, fondos, etc. de cada DIV, pero hay algo importante que debes saber:
 
@@ -21,5 +20,4 @@ Por ejemplo puedes cambiar el CSS de modo que la zona de gráficos quede a la de
 Además, es posibela añadir nuevos DIVs particulares a una aventura, cambiando el HTML y poniendo los CSS adecuados, de modo que por ejemplo lleguemos a un layout así, y utilizar los dos DIVs de los lados para poner unos gráficos chulos que integren, o para cosas nuestras (por ejemplo, si sabemos javascript seguro que podemos poner ahí un inventario gráfico o lo que sea):
 
 ![ngpaws layout 2](http://www.ngpaws.com/wikires/ngpaws_layout3.png)
-
 
