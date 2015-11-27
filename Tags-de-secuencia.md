@@ -25,6 +25,8 @@ Aquí hay una tabla con las diferentes tags de secuencia disponibles, cada una i
 | {PROCESS&#124;valor} | Ejecuta el proceso de número "valor". Tengase en cuenta que no es recomendable que el proceso imprima ningún texto dardo que será mostrado antes de que el mensaje que contenía el tag de secuencia es escrito. El uso habitual de esta acción es asegurarse de que cada vez que un determinado mensaje es escrito alguna acción es ejecutada también.|
 | {EXTERN&#124;ACCsave()&#124;GRABAR} | muestra un linke "GRABAR" que lanza el javascript "ACCSave()". Si sabes como funciona javscript puedes poner cualquier código para ser ejecutado al lanzar el link, o puedes añadir nuevas funcionalidades usando librerias (ver [ampliando ngPAWS](ampliando ngPAWS))|
 | {OPRO}| Es reemplazado por el pronombre correspondiente al objeto referenciado por la frase actual. En españolo no tiene mucho uso, pero en inglés es usado profusamente.
+| {TOOLTIP &#124;texto del tooltip &#124; texto} | Muestra un tooltip al pasar el ratón sobre el texto. hay una versión corta usando solo TT {TT &#124; texto del tooltip &#124; texto}
+
 
 Notas:
 
