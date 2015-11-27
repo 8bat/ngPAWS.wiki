@@ -25,6 +25,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {PROCESS&#124;value} | runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
 | {EXTERN&#124;ACCsave()&#124;SAVE} | displays a link "SAVE" that launches the javascript "ACCSave()". If you know how to use javascript you can put whatever javascript code to be run by the link,and you can add new functionalities using libraries (see [expanding ngPAWS libraries](Expanding ngPAWS libraries) section)|
 | {OPRO}| It's replaced by the pronoun that may referr the currently referenced object. In general is used for sentences like "You don't think punching {OPRO} is a good idea", where {OPRO} would be replaced by him/her/it/them depending on [object attributes](object attributes) (aMale, aFemale/aNeuter/aPlural).
+| {TOOLTIP|<tooltip text>|text} | Allows a tooltip to appear when player moves mouse over some text. There is a short version of this sequence tag named just TT {TT|<tooltip text>|text}|
 
 Notes:
 
