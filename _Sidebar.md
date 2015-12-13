@@ -9,7 +9,7 @@
 * [Object attributes ](object attributes )
 * [Frequently asked questions](FAQ)
 * [Contact and support] (Contact and support)
-
+* [[Documentation license]]
 
 ### Enlaces rápidos ![Español](http://www.ngpaws.com/wikires/spanish.gif) 
 
@@ -22,7 +22,7 @@
 * [Atributos de objeto](Atributos de objeto)
 * [Preguntas frecuentes](FAQ Español)
 * [Contacto y soporte] (Contacto y soporte)
-* [[Documentation license]]
+
 
 
 
