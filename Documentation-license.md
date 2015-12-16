@@ -1,3 +1,3 @@
-ngPAWS documentation is licensed under a Creative Commons Attribution-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+ngPAWS documentation is licensed under a Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license.
 
 http://creativecommons.org/licenses/by-sa/4.0/
