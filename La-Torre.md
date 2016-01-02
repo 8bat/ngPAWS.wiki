@@ -5,6 +5,8 @@ Este tutorial fue originalmente creado para el parser NMP, y editado en un fanzi
 
 _Nota: Esta serie de artículos se realizaron para el parser NMP y han sido adaptados a ngPAWS. Dado que la serie original quedó incompleta este tutorial tampoco finaliza. No obstante esperamos que lo visto hasta aquí os sirva de ayuda para entender ngpAWS y que vosotros mismos podáis finalizar esta aventura._
 
+_Nota 2: En 2015, el usuario El Testigo realizó la aventura completando la parte que faltaba en la misma. Podéis descargarla [en este enlace](http://www.caad.es/fichas/la-torre-tutorial-para-superglus-y-ngpaws.html). Es muy recomendable porque incluye el código fuente con muchos comentarios. Si al seguir el tutorial os perdéis en algo os puede ser de mucha ayuda._
+
 
 ## Capítulo 1
 
