@@ -69,7 +69,7 @@ Is called before writing a message about player order beeing impossible to under
 
 **h_sequencetag = function (tagparams)**
 
-Is called when a sequence tag written by the author is unknow, as a last chance for some external function to implement it. Default hook just returns an error. The tagparams is an array that contains an element per each part in a sequence tag. i.e {SUMFLAGS|12|23} will provide ['SUMFLAGS','12','13']. There is a sample hook library in the sample plugins folder that will clarify this much better than any documentation.
+Is called when a sequence tag is about to be resolved, as a chance for some external function to implement it. Default hook just returns empty string. If hooked library returns empty string, the standarad sequence tags will be checked. The tagparams is an array that contains an element per each part in a sequence tag. i.e {SUMFLAGS|12|23} will provide ['SUMFLAGS','12','13']. There is a sample hook library in the sample plugins folder that will clarify this much better than any documentation.
 
 **h_keydown = function (event)**
 
