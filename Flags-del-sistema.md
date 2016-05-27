@@ -22,9 +22,9 @@ Los flags del sistema controlan las interioridades del sistema ngPAWS. Muchos de
 | 35 | guarda el adjetivo para el primer nombre de la sentencia lógica actual|
 | 36 | guarda el adverbio de la sentencia lógica actual|
 | 37 | almacena el número máximo de objetos llevables, inicialmente 4. Se puede modificar usando [ABILITY](ABILITY_ES).|
-| 38 | Guarda la localida actual del jugador.|
+| 38 | Guarda la localidad actual del jugador.|
 | 39 | (obsoleto, antes tenía un uso, pero ya no)|
-| 40 | (obsoleto, antes tenía un uso, pero ya no)|
+| 40 | Guarda el modo de pantalla. Si es 0 al describir una nueva localidad se borrará el contenido de la ventana de texto, en otro caso no se borra.|
 | 41 | (obsoleto, antes tenía un uso, pero ya no)|
 | 42 | Guarda el mensaje del sistema utilizado para [[PROMPT|PROMPT_ES]]|
 | 43 | guarda la preposición de la sentencia lógica actual.|
