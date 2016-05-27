@@ -24,7 +24,7 @@ System flags control the internals of the ngPAWS engine, have a look at them cau
 | 37 | holds maximum number of objects conveyable (initially 4).  Set using ABILITY action.|
 | 38 | holds current location of player.|
 | 39 | (deprecated)|
-| 40 | (deprecated)|
+| 40 | holds mode. If mode equals zero, text window is cleared when a new location is described, otherwise is not cleared|
 | 41 | (deprecated)|
 | 42 | Holds the system message used for the [[PROMPT]] condact|
 | 43 | holds the Preposition in the current logical sentence.|
