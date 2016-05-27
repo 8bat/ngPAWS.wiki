@@ -2,4 +2,6 @@
 
 Se cambia el valor del flag 40 a la opcion.
 
-Se trata de un condacto de PAWS que está obsoleto, el contenido del flag 40 es luego ignorado.
+Si el valor de mode es 0, la ventana de texto se borra cada vez que se describe una localidad. Si el valor no es 0, no se borra.
+
+
