@@ -1,8 +1,8 @@
 **MODE option**
 
-Flag 40 is changed, but it's value is ignored (MODE is deprecated).
+Flag 40 is change to "option", if value is 0, everytime a localition is described the text window will be cleared. Text window content will remain unaltered in any other case.
 
-This is a legacy condact, to check the original logic please see below:
+This is a legacy condact, to check the original logic in PAW please see below:
 
 ***
 > MODE mode option
