@@ -9,5 +9,5 @@ Esta potente acción permite la implementación de órdenes con "TODO" (COGER TO
 
 3 - El siguiente condacto o entrada es considerado, esto efectivamente convierte una frase "VERBO TODO" en "VERBO OBJETO", que después es procesada por el parser como si el jugador la hubiera tecleado.
 
-4 - Cuando se acaba la tabla actual, si el DOALL está aún activo, entonces volvemos a donde estaba el DOALL, al proceso 1, y buscaríamos el siguiente objeto de la localidad locno.
 
+4 - Cuando se termina la tabla de procesos (o respuestas) si el DOALL está aún activo (es decir, no ha sido cancelado por una acción)la atención de ngPAWS vuelve al punto donde el condacto DOALL está en el paso 1; con la búsqueda de objetos continuando desde el siguiente objeto.
