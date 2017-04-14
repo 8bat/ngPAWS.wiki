@@ -7,12 +7,12 @@ This guide will teach you the basics of ngPAWS, it's recommended to read it befo
 Before we start, if you are or were a PAWS developer, I still recommend you to have a look at the documentation, but if you can't wait, just have a look at this article: [ngPAWS for PAWS developers](ngPAWS for PAWS developers).
 
 * Chapter 1: [What is ngPAWS](Introduction)
-* Chapter 2: [Installation] (Installation)
-* Chapter 3: [The adventure database] (The adventure database)
-* Chapter 4: [The start database] (The start database)
-* Chapter 5: [Responses] (The response table)
-* Chapter 6: [Unattended events] (Unattended events)
-* Chapter 7: [The main loop] (The main loop)
+* Chapter 2: [Installation](Installation)
+* Chapter 3: [The adventure database](The adventure database)
+* Chapter 4: [The start database](The start database)
+* Chapter 5: [Responses](The response table)
+* Chapter 6: [Unattended events](Unattended events)
+* Chapter 7: [The main loop](The main loop)
 * Chapter 8: [The flags](The flags)
 
 
@@ -35,13 +35,13 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 * [Creating your own condacts](Creating your own condacts) (javascript required)
 * [Expanding ngPAWS libraries](Expanding ngPAWS libraries) (javascript required)
 * [Hooks](Hooks) (javascript required)
-* [Tweaking the screen layout] (Tweaking the screen layout) (CSS required)
+* [Tweaking the screen layout](Tweaking the screen layout) (CSS required)
 
 ### I want to port an old ZX Spectrum PAWS game...
 
 First you need to know: it won't be as easy as you would expect. Now that you know that, please check the articles below:
 
-* [PAWS to nGPAWS conversion] (PAWS to nGPAWS conversion)
+* [PAWS to nGPAWS conversion](PAWS to nGPAWS conversion)
 * [Backwards compatibility](Backwards compatibility)
 
 ### Credits
