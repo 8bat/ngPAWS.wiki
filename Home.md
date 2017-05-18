@@ -8,18 +8,18 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 
 * Chapter 1: [What is ngPAWS](Introduction)
 * Chapter 2: [Installation](Installation)
-* Chapter 3: [[The adventure database]]  (The adventure database)
-* Chapter 4: [The start database](The start database)
+* Chapter 3: [[The adventure database]]
+* Chapter 4: [[The start database]]
 * Chapter 5: [Responses](The response table)
-* Chapter 6: [Unattended events](Unattended events)
-* Chapter 7: [The main loop](The main loop)
-* Chapter 8: [The flags](The flags)
+* Chapter 6: [[Unattended events]]
+* Chapter 7: [[The main loop]]
+* Chapter 8: [[The flags]]
 
 
 ### Advanced guide
 
-* Chapter 9: [The interrupt process](The interrupt process)
-* Chapter 10: [Debugging with the javascript console](Debugging with the javascript console)
+* Chapter 9: [[The interrupt process]]
+* Chapter 10: [[Debugging with the javascript console]]
 * Chapter 11: [[ngPAWS plugins and extensions]]
 
 
