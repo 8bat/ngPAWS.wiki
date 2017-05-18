@@ -8,7 +8,7 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 
 * Chapter 1: [What is ngPAWS](Introduction)
 * Chapter 2: [Installation](Installation)
-* Chapter 3: [The adventure database](The adventure database)
+* Chapter 3: [[The adventure database]]  (The adventure database)
 * Chapter 4: [The start database](The start database)
 * Chapter 5: [Responses](The response table)
 * Chapter 6: [Unattended events](Unattended events)
