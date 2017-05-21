@@ -4,7 +4,7 @@ Los condactoscolon son condactos de condición modificados con un sufijo "dos pu
 
 `NOTZERO:`
 
-Puedes usarlos de la misma manera que usas los [condactos sharp](condactos sharp) pero en lugar de evaluar la condicion una vez, esta será evaluada hasta que sea falsa. Mientras tanto el condacto que va después del condacto colon será ejecutado una y otra vez.
+Puedes usarlos de la misma manera que usas los [[condactos sharp]] pero en lugar de evaluar la condicion una vez, esta será evaluada hasta que sea falsa. Mientras tanto el condacto que va después del condacto colon será ejecutado una y otra vez.
 
 Ejemplo:
 
@@ -17,9 +17,9 @@ NOTZERO fCuenta es evaluado, y si es verdadero, entonces MINUS fCuenta 1 es ejec
 
 Importante: cuando usamos condactos colon, debemos asegurarnos de que la acción tras la condición, tarde o temprano hará la condición falsa, porque de oto modo el juego entraría en un bucle sin fín. En el ejemplo anterior el flag fCuenta es decrementado hasta que llega a cero, cosa que ocurrirá tarde o temprano.
 
-En realidad, el uso de condactos colon tal como hemos explicado es limitado, pero su poder se desata cuando se usa combinado con [bloques de codigo](bloques de codigo).
+En realidad, el uso de condactos colon tal como hemos explicado es limitado, pero su poder se desata cuando se usa combinado con [[bloques de código]]
 
 **Ver también:**
 
-* [condactos sharp](condactos sharp)
-* [bloques de codigo](bloques de codigo)
+* [[condactos sharp]]
+* [[bloques de codigo]]
