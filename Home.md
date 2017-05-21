@@ -10,7 +10,7 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 * Chapter 2: [Installation](Installation)
 * Chapter 3: [[The adventure database]]
 * Chapter 4: [[The start database]]
-* Chapter 5: [Responses](The response table)
+* Chapter 5: [Responses](The_response_table)
 * Chapter 6: [[Unattended events]]
 * Chapter 7: [[The main loop]]
 * Chapter 8: [[The flags]]
