@@ -4,7 +4,7 @@ Imprime aleatoriamente una de las tres cadenas y después ejecuta la acción [NE
 
 `RNDWRITELN "Hola." "Buenos días." "¿cómo estás?"`
 
-Las cadenas pueden incluir [tags de secuencia](tags de secuencia).
+Las cadenas pueden incluir [[tags de secuencia]].
 
 Si necesitas incluir comillas en la cadena asegurate de que son comillas simples y no dobles.
 

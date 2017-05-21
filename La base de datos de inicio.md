@@ -109,7 +109,7 @@ Además del texto que describe al objeto, es necesario asignarle unas propiedade
 * La localidad donde el objeto está cuando empezamos a jugar.
 * El peso del objeto.
 * El nombre (y si es necesario el adjetivo) que identificará el objeto en el vocabulario. Por ejemplo "LLAVE" para el objeto "la llave".
-* Los [atributos de objeto](atributos de objeto).
+* Los [[atributos de objeto]].
 
 Un objeto puede estar situado inicialmente en algun lugar (la orilla del río, la habitación amarilla, el hall, etc.), puede llevarlo el jugador, puede llevarlo puesto, o simplemente no estar accesible al inicio.
 
@@ -129,7 +129,7 @@ Un objeto puede ser referido como "LINTERNA"  para el objeto "la linterna" o añ
 
 Finalmente, los objetos pueden tener atributos, que en ngPWS es algo que un objeto tiene o no. Por ejemplo podría tener un atributo "grande", y un objeto puede tener el atributo y por tanto ser grande, o no tenerlo y no ser grande, pero no puede ser que sea "un 20% grande", o lo es o no lo es.
 
-ngPAWS incluye algunos [atributos estándar](atributos de objeto), que son manejados de manera automática por la base de datos de inicio.
+ngPAWS incluye algunos [[atributos estándar]], que son manejados de manera automática por la base de datos de inicio.
 
 Puedes asignar esos atributos en esta sección, y luego puedes usarlos para tus propias respuestas, comprobando si un objeto tiene o no ese atributo. Por ejemplo si el jugador dice "DAR LUZ A LA CAVERNA CON XXXXX" podemos comprobar si XXXX es un objeto que tiene el atributo de "dar luz" y en es caso permitir que se haga la luz, denegandolo en caso contrario ("DAR LUZ A LA CAVERNA CON EL ALTAVOZ")
 
@@ -186,4 +186,4 @@ Hay algunos procesos con funciones predefinidas
 
 Lo detallaremos mejor en el siguiente capítulo.
 
-[Ir al siguiente capítulo: La tabla de respuestas](La tabla de respuestas)
+[[[Ir al siguiente capítulo: La tabla de respuestas|La tabla de respuestas]]

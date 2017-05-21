@@ -28,7 +28,7 @@ Existen algunos condactos o funcionalidades que podrían no funcionar bien en ng
 
 * Condacto GETKEY: se verá afectado por lo mismo que ANYKEY pero es aún más difícil que funcione. Si lo usáis, probar bien cada caso. La alternativa viene por el uso del condacto [COMMAND](COMMAND_ES) para esconder el input, y del [hook](hooks_es) h_keydown. Es complejo pero por suerte no es un condacto muy usado. 
 
-* Secuencias de escape: ngPAWS no soporta ninguna secuencia de escape de Superglús, excepto el carácter de subrayado (_), todos los demás se mostrarán tal cual. Conviene repasar todos los mensajes y writes para detectarlos y substituirlos por [tags de secuencia](tags de secuencia). Afortunadamente al compilar ngPAWS genera un fichero spellcheck que contiene todos los textos de la aventura, por lo que buscarlos es fácil.
+* Secuencias de escape: ngPAWS no soporta ninguna secuencia de escape de Superglús, excepto el carácter de subrayado (_), todos los demás se mostrarán tal cual. Conviene repasar todos los mensajes y writes para detectarlos y substituirlos por [[tags de secuencia]]. Afortunadamente al compilar ngPAWS genera un fichero spellcheck que contiene todos los textos de la aventura, por lo que buscarlos es fácil.
 
 * Formatos de sonido: ngPAWS necesita tener los ficheros de sonido en formato ogg y mp3 (cada fichero debe tener el mismo nombre y las dos extensiones, dado que algunos navegadores soportan ogg y otros mp3).
 
@@ -38,4 +38,4 @@ Existen algunos condactos o funcionalidades que podrían no funcionar bien en ng
 
 Además, conviene que echéis un ojo a [este hilo del foro de CAAD](http://foro.caad.es/viewtopic.php?f=6&t=5761), con los problemas aparecidos durante la conversión a ngPAWS de "Las aventuras de Rudolphine Rur".
 
-Hay una lista  completa de compatibilidades en este artículo, aunque habla también de las de PAW (de hecho el 90% del artículo es de PAW): [Compatibilidad hacia atrás](Compatibilidad hacia atrás).
+Hay una lista  completa de compatibilidades en este artículo, aunque habla también de las de PAW (de hecho el 90% del artículo es de PAW): [[Compatibilidad hacia atrás]].

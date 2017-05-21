@@ -4,7 +4,7 @@ El asistente de puzles es válido para personas que no sepan programar, y para p
 
 Para que puedas facilitar respuestas a las órdenes del  jugador, debes añadir entradas a la tabla de respuestas (/PRO 0 si estas mirando el fichero desde un editor de texto).
 
-En [la base de datos de inicio](la base de datos de inicio) observaréis que ya hay un montón de código en esa sección, y es así porque ya hay un montón de respuestas prefijadas por el sistema, que evitan que tengamos que preparar respuestas para las acciones mas básicas (tomar, dejar, abrir, slatar, escuchar, romper, etc.). Por supuesto esas respuestas por defecto son genéricas, y probablemente tendréis que cambiarlas para algunos juegos/historias. Por ejemplo, la respuestas por defecto para atacar algo o alguien es "la violencia no es la solución", pero si en vuestro juego el protagonista es un guerrero que debe matar varios trasgos, probablemente esa respuesta por defecto no es muy adecuada.
+En [[la base de datos de inicio]] observaréis que ya hay un montón de código en esa sección, y es así porque ya hay un montón de respuestas prefijadas por el sistema, que evitan que tengamos que preparar respuestas para las acciones mas básicas (tomar, dejar, abrir, slatar, escuchar, romper, etc.). Por supuesto esas respuestas por defecto son genéricas, y probablemente tendréis que cambiarlas para algunos juegos/historias. Por ejemplo, la respuestas por defecto para atacar algo o alguien es "la violencia no es la solución", pero si en vuestro juego el protagonista es un guerrero que debe matar varios trasgos, probablemente esa respuesta por defecto no es muy adecuada.
 
 Por ahora, busquemos en dicha sección una linea que tiene este aspecto:
 

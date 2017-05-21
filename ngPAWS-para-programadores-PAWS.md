@@ -33,7 +33,7 @@ Ten en cuanta que la imagen que utilices para la localidad 0 será usada para la
 
 * El onjeto 0 no es una fuente de luz, si quieres que lo sea, le tienes que poner el atributo aLight en la sección de objetos.
 
-*  Hay muchos más [atributos de objeto](atributos de objeto) en ngPAWS.
+*  Hay muchos más [[atributos de objeto]] en ngPAWS.
 
 * Hay muchos [[condactos]] nuevos.
 

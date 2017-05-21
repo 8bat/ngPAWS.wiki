@@ -4,7 +4,7 @@ Sometimes in a game/story we need to know if something has already happened. For
 
 A flag us like a box, where we can put a ball with a number on it. At the beginning all flags contain "0" ball, but we can replace it with some other at any time. 
 
-There are 256 flags, from flag 0 to flag 255, though ngPAWS uses some of them for its own tasks (see [systems flags](system flags)). 
+There are 256 flags, from flag 0 to flag 255, though ngPAWS uses some of them for its own tasks (see [[systems flags]]). 
 
 So if we kill the dragon we could use flag 255 to mark that we have already done it, so when we enter his lair we can see his corpse, or so we can go to the castle to claim the reward for killing him.
 
@@ -87,7 +87,7 @@ COUNT COINS
 
 and the value(ball) in flag 253 (fCoins) will be printed at the PRINT order. If we have previously done  `LET fCoins 10` somewhere this message will be shown as "You're carrying 10 gold coins."
 
-We can add some value to the value of flag using [PLUS](PLUS) or decrement the value using [MINUS](MINUS), etc. (see [flags actions](Flags actions)). That way we can simulate how the player earns, spends, loses, etc. gold coins. For instance, when claiming the reward we could do: 
+We can add some value to the value of flag using [PLUS](PLUS) or decrement the value using [MINUS](MINUS), etc. (see [[flags actions]]). That way we can simulate how the player earns, spends, loses, etc. gold coins. For instance, when claiming the reward we could do: 
 
 ```
 CLAIM REWARD

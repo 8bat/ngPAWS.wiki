@@ -7,7 +7,7 @@ It is possible to create an alternative to the [INVEN](INVEN) action by using 25
 
 Important notes:
 
-- LISTAT is affected by bit 6 of [Flag 12](system flags), regarding wether the list is made with one item per line, or as a continuous listing (comma sepparated).
+- LISTAT is affected by bit 6 of [[Flag 12|system flags]], regarding wether the list is made with one item per line, or as a continuous listing (comma sepparated).
 - LISTAT is affected by bit 3 of Flag 12, regarding wether to consider object marked with the NPC attribute as objects to list or not.
 - If any object is found during LISTAT action, bit 7 of flag 12 is set to 1. Otherwise is set to zero.
 - LISTAT does not list objects with the aScenery or aConcealed attributes.

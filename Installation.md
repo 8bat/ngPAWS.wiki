@@ -2,7 +2,7 @@ To create your own game/story you will have to install ngPAWS in your computer f
 
 ### Windows
 
-1. Download the Windows installation package from the [download page](http://www.ngpaws.com/download) and extract it at some folder in your computer. For instance, c:\ngpaws.
+1. Download the Windows installation package from the [[download page|http://www.ngpaws.com/download]] and extract it at some folder in your computer. For instance, c:\ngpaws.
 
 2. Go to the _new_game_pack_ folder and edit the "compile.bat" file (right click, click "Edit"). 
 
@@ -14,11 +14,11 @@ To create your own game/story you will have to install ngPAWS in your computer f
 
 4. In the new folder where you created the new game, double click on "compile.bat". The game has now been compiled and you should be able to double click the index.html file to see how it works.
 
-[Go to next chapter: The adventure database] (The adventure database)
+[[Go to next chapter: The adventure database|The adventure database]]
 
 ### Linux (x86)
 
-1. Download the Linux x86 installation package from the [download page](Downloads) and extract it at some folder in your computer. For instance, ~/ngpaws.
+1. Download the Linux x86 installation package from the [[download page|downloads]] and extract it at some folder in your computer. For instance, ~/ngpaws.
 
 2. Copy the new_game_pack folder somewhere else. Every time you want to create a new game you have to copy that folder (an empty game) into some other. 
 
@@ -37,15 +37,15 @@ Notes:
 
 and then move the txtpaws and ngpc binaries to the folder you prefer (~/bin or whatever). Probably you would like to add the order setting the environment variable to your .bashrc file or similar.
 
-[Go to next chapter: The adventure database] (The adventure database)
+[[Go to next chapter: The adventure database|The adventure database]]
 
 ### Linux (arm)
 
 There are no binaries generated for Linux arm, though I should be able to do it if there is demand (compiling on a Raspberry Pi).
 
-[Go to next chapter: The adventure database] (The adventure database)
+[[Go to next chapter: The adventure database|The adventure database]]
 ### Mac
 
 There are no binaries generated for Mac, and I don't own any Mac so I won't be able to do it. Anybody who knows how to compile C/C++ can get the sources and do it though.
 
-[Go to next chapter: The adventure database] (The adventure database)
+[[Go to next chapter: The adventure database|The adventure database]]

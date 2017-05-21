@@ -4,10 +4,10 @@ Welcome to the ngPAWS wiki. In the following pages you will find all the informa
 
 This guide will teach you the basics of ngPAWS, it's recommended to read it before checking the tutorials. Please notice you don't need to learn nor understand everything in the guide at first sight, just have a look at it so when you read the tutorials everything looks clearer.
 
-Before we start, if you are or were a PAWS developer, I still recommend you to have a look at the documentation, but if you can't wait, just have a look at this article: [ngPAWS for PAWS developers](ngPAWS for PAWS developers).
+Before we start, if you are or were a PAWS developer, I still recommend you to have a look at the documentation, but if you can't wait, just have a look at this article: [[ngPAWS for PAWS developers]].
 
-* Chapter 1: [What is ngPAWS](Introduction)
-* Chapter 2: [Installation](Installation)
+* Chapter 1: [[What is ngPAWS|Introduction]]
+* Chapter 2: [[Installation]]
 * Chapter 3: [[The adventure database]]
 * Chapter 4: [[The start database]]
 * Chapter 5: [[The response table]]

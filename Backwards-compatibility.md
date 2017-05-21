@@ -2,7 +2,7 @@
 
 ngPAWS is a fork of Superglus, a PAWS clone with extensions that was forked from Paguaglus, a pure PAW clone. During the years and due to different platforms and features, the compatibility with original PAWS or even Superglus is not 100%. 
 
-If you want to convert a PAWS game into a ngPAWS game check this article [PAWS to nGPAWS conversion](PAWS to nGPAWS conversion). You will most probably have to come back to this article later anyway.
+If you want to convert a PAWS game into a ngPAWS game check this article [[PAWS to nGPAWS conversion]]. You will most probably have to come back to this article later anyway.
 
 
 ### System flags backwards compatibility
@@ -178,7 +178,7 @@ If you want to convert a PAWS game into a ngPAWS game check this article [PAWS t
 |[OCLEAR] (OCLEAR)|YES||
 |[ISLIGHT] (ISLIGHT)|YES||
 |[ISNOTLIGHT] (ISNOTLIGHT)|YES||
-|[DEBUG] (DEBUG)|NO|See [Debugging with the javascript console](Debugging with the javascript console)|
+|[DEBUG] (DEBUG)|NO|See [[Debugging with the javascript console]]
 |[WRITE] (WRITE)|YES||
 |[TRANSCRIPT] (TRANSCRIPT)|YES||
 |[VERSION] (VERSION)|YES||

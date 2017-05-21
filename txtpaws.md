@@ -47,7 +47,7 @@ Anywhere in your code, whereas it's defined before it's used. So it's not limite
 Identifiers are not replaced when they are:
 
 * Withing strings like in WRITE condact or messages (if the identifier is between quotes it will not be replaced)
-* As side effect of the previous restriction, you cannot use identifiers within [Sequence tags](Sequence tags).
+* As side effect of the previous restriction, you cannot use identifiers within [[Sequence tags]].
 
 ### Why those strange identifiers in the examples? (oKeyRing, lBridge)
 

@@ -12,7 +12,7 @@ Aquí hay una tabla con las diferentes tags de secuencia disponibles, cada una i
 | {INK&#124;red&#124;hola} | muestra el texto "hola" usando el color rojo. Puedes usar cualquier color CSS (tnto usando nombres de color como red, blue, yellow o usando un color descrito mediante RGB como #77AA89). Para dealles sobre los colores en HTML/CSS ver: http://www.w3schools.com/cssref/css_colornames.asp y http://www.w3schools.com/cssref/css_colors.asp|
 | {PAPER&#124;blue&#124;texto} | similar a INK pero para el color de fondo|
 | {FLAG&#124;38} | displays flag flagno value .|
-| {OREF} | Muestra el objeto referenciado por la orden del jugador actual. Por compatibilidad hacia atras con PAWS también puede usarse el caracter subrayado '_' pero no se recomienda.|
+| {OREF} | Muestra el objeto referenciado por la orden del jugador actual. Por compatibilidad hacia atrás con PAWS también puede usarse el caracter subrayado '_' pero no se recomienda.|
 | {OBJECT&#124;flagno} | Muestra el objeto referenciado por el contenido del flag flagno. Notese que debe expresarse por el número (no pueden usarse identificadores [txtpaws](txtpaws_es)). {OREF} is es un atajo para poner {OBJECT&#124;51} , dado que el flag 51 contiene el número de objeto referenciado por la sentencia actual|
 | {WEIGHT&#124;flagno} | muestra el peso del objeto referenciado por el flag flagno|
 | {OLOCATION&#124;flagno} | muestra la localidad actual del del objeto referenciado por el flag flagno|
@@ -23,7 +23,7 @@ Aquí hay una tabla con las diferentes tags de secuencia disponibles, cada una i
 | {ACTION&#124;examinar llave&#124;llave} | Muestra el texto "llave" con un link que hace que cuando se hace click automáticamente se ejecute la acción "examina llave".|
 | {RESTART&#124;reiniciar} | Muestra un link con el texto "reiniciar" que al pulsarlo se reinicia el juego|
 | {PROCESS&#124;valor} | Ejecuta el proceso de número "valor". Tengase en cuenta que no es recomendable que el proceso imprima ningún texto dardo que será mostrado antes de que el mensaje que contenía el tag de secuencia es escrito. El uso habitual de esta acción es asegurarse de que cada vez que un determinado mensaje es escrito alguna acción es ejecutada también.|
-| {EXTERN&#124;ACCsave()&#124;GRABAR} | muestra un linke "GRABAR" que lanza el javascript "ACCSave()". Si sabes como funciona javscript puedes poner cualquier código para ser ejecutado al lanzar el link, o puedes añadir nuevas funcionalidades usando librerias (ver [ampliando ngPAWS](ampliando ngPAWS))|
+| {EXTERN&#124;ACCsave()&#124;GRABAR} | muestra un linke "GRABAR" que lanza el javascript "ACCSave()". Si sabes como funciona javscript puedes poner cualquier código para ser ejecutado al lanzar el link, o puedes añadir nuevas funcionalidades usando librerias (ver [[ampliando ngPAWS]])|
 | {OPRO}| Es reemplazado por el pronombre correspondiente al objeto referenciado por la frase actual. En españolo no tiene mucho uso, pero en inglés es usado profusamente.
 | {TOOLTIP &#124;texto del tooltip &#124; texto} | Muestra un tooltip al pasar el ratón sobre el texto. hay una versión corta usando solo TT {TT &#124; texto del tooltip &#124; texto}
 

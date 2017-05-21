@@ -23,7 +23,7 @@ Now you have the idea, it is worth drawing a rough map of the area the game will
 
 ![Map](http://www.ngpaws.com/wikires/ticket_map.gif)
 
-An adventure consists of a number of 'discrete' that is separate, 'locations' or places the player can visit. Each location must be allocated a number as in diagram 1. If you are using [txtpaws] (txtpaws) (what is absolutely recommended) you can also define an identifier for each of those locations. We will us a convention where location identifiers start by a lowercase L (lByTree, lByPound, lBusStop, etc.)
+An adventure consists of a number of 'discrete' that is separate, 'locations' or places the player can visit. Each location must be allocated a number as in diagram 1. If you are using [[txtpaws]] (what is absolutely recommended) you can also define an identifier for each of those locations. We will us a convention where location identifiers start by a lowercase L (lByTree, lByPound, lBusStop, etc.)
 
 ![Map](http://www.ngpaws.com/wikires/ticket_map_id.gif)
 
@@ -41,7 +41,7 @@ For our example we have chosen 7 locations as follows:-
 |7 |lByTree|By the Tree.|
 |8 |lUpTree| Up the Tree!|
 
-Now we can start to write the textual description of each location. Try not to make them a dry and uninteresting monologue on the state of the nation. Short and snappy is just as effective in creating an atmosphere if a little imagination is brought to bear. Remember to stick to one form of address ('I' or 'You' usually) or the player will suffer a serious identity crisis. Note that if you use 'You' as a form of address you will need to change [the system messages](system messages) - see the introduction guide for details.
+Now we can start to write the textual description of each location. Try not to make them a dry and uninteresting monologue on the state of the nation. Short and snappy is just as effective in creating an atmosphere if a little imagination is brought to bear. Remember to stick to one form of address ('I' or 'You' usually) or the player will suffer a serious identity crisis. Note that if you use 'You' as a form of address you will need to change the [[system messages]] - see the introduction guide for details.
 
 ### Start Typing
 

@@ -66,11 +66,11 @@ Por razones de compatibilidad ngPAWS tiene lo que PAWS en la mayoría de los cas
 
 ### Puede convertise un juego de PAWS a ngPAWS?
 
-Ver: [Conversión de PAWS a ngPAWS](Conversión de PAWS a ngPAWS)
+Ver: [[Conversión de PAWS a ngPAWS]]
 
 ### Puede convertise un juego de Superglús a ngPAWS?
 
-Ver: [Conversión de Superglús a ngPAWS](Conversión de Superglús a ngPAWS)
+Ver: [[Conversión de Superglús a ngPAWS]]
 
 ### Vas a crear un GUI para linux?
 

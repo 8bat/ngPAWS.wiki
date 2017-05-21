@@ -8,7 +8,7 @@ Antes de nada algunos apuntes:
 
 * PAWS no tenía un atributo para luz de objetos especificamente, simplemente el objeto 0 era la única fuente de luz, y llevaba el atributo implicito. 
 
-* Algunos condactos no hacen nada porque no tienen sentido en el contexto de ngpaws, especialmente todos los relacionados con control de la pantalla  (PROTECT, SAVEAT, BACKAT) o colores (INK, PAPER, BORDER, etc.). Además, hay otros condactos que pueden no funcionar porque han cambiado sus parámetros (BEEP). Tienes información sobre todo esto en el artículo [Compatibilidad hacia atrás](Compatibilidad hacia atrás). 
+* Algunos condactos no hacen nada porque no tienen sentido en el contexto de ngpaws, especialmente todos los relacionados con control de la pantalla  (PROTECT, SAVEAT, BACKAT) o colores (INK, PAPER, BORDER, etc.). Además, hay otros condactos que pueden no funcionar porque han cambiado sus parámetros (BEEP). Tienes información sobre todo esto en el artículo [[Compatibilidad hacia atrás]]. 
 
 * Date cuenta que al portar un juego de Spectrum a ngPAWS, la elaborada base de datos de inicio de ngAPAWS no será incluida. Por ello las respuestas a muchas acciones pueden no estar, y aunque la existencia de muchos "no puedes hacer eso" es mas o menos normal en un juego de Spectrum, para los estándares actuales es muy pobre. Se recomienda hacer una mezcla del código original con la librería base de ngPAWS, pero claro, eso es otro reto.
 
@@ -61,7 +61,7 @@ ngPAWS utiliza más mensajes que el PAW original, lo que puede provocar dos cosa
 
 * Un juego de PAWS contiene menos de los 66 mensajes del sistema que tiene ngPAWS. Los mensajes que falten puedes extraerlos de la base de datos de inicio de ngPAWS.
 
-* Debido a los limites de PAWS, algunos programadores de Spectrum usaron mensajes del sistema como mensajes (porque se les acabaron los mensajes de usuario). Si los mensajes del sistema 54 y susperiores son usados por tu juego , y ngPAWS usa los mensajes 54-67, aparece un conflicto. Tendrás que mover manualmente esos mensajes a la tabla de mensajes de usauario (que en ngPAWS admite más de 25%) y luego buscar donde aparezcan las llamadas a los mensajes antiguos con [SYSMESS](SYSMESS) y sustituirlas con MESSAGE y el nuevo número del mensaje. Después, traernos los mensajes de la base de datos de ngpaws (punto anterior).
+* Debido a los limites de PAWS, algunos programadores de Spectrum usaron mensajes del sistema como mensajes (porque se les acabaron los mensajes de usuario). Si los mensajes del sistema 54 y susperiores son usados por tu juego , y ngPAWS usa los mensajes 54-67, aparece un conflicto. Tendrás que mover manualmente esos mensajes a la tabla de mensajes de usauario (que en ngPAWS admite más de 25%) y luego buscar donde aparezcan las llamadas a los mensajes antiguos con [SYSMESS](SYSMESS_ES) y sustituirlas con MESSAGE y el nuevo número del mensaje. Después, traernos los mensajes de la base de datos de ngpaws (punto anterior).
 
 * **Obteniendiendo el fichero code.txp **
 
@@ -77,7 +77,7 @@ Tienes que buscar la linea /STX y quitar el comentario que hay justo detrás par
 
 * **Cosas a comprobar**
 
-Ahora que tenemos nuestro juego en ngPAWS , es hora de chequear el juego. EChale un ojo a la [Compatibilidad hacia atrás](Compatibilidad hacia atrás). 
+Ahora que tenemos nuestro juego en ngPAWS , es hora de chequear el juego. EChale un ojo a la [[Compatibilidad hacia atrás]]. 
 
 Aparte de otras cosas generales, deberás tener especial cuuidado con: 
 
@@ -91,7 +91,7 @@ Aparte de otras cosas generales, deberás tener especial cuuidado con:
 
 * También hay otros condatos que no harán nada, pero no recibirás ningún aviso: : [INPUT](INPUT_ES), [SAVEAT](SAVEAT_ES), [BACKAT](BACKAT_ES), [PRINTAT](PRINTAT_ES), [RESET](RESET_ES),[PROMPT](PROMPT_ES), [PROTECT](PROTECT_ES), [LINE](LINE_ES), [MODE](MODE_ES), [CHARSET](CHARSET_ES),[BORDER](BORDER_ES), [INK](INK_ES), [PAPER](PAPER_ES) and [TIME](TIME_ES).
 
-* Cualquier proceso que compruebe los flags 56 o 57 encontrarán diferentes datos (ver [mensajes del sistema](mensajes del sistema) y la definicion de los mismos en PAWS para entender la diferencia).
+* Cualquier proceso que compruebe los flags 56 o 57 encontrarán diferentes datos (ver [[mensajes del sistema]] y la definicion de los mismos en PAWS para entender la diferencia).
 
 *ngPAWS usa el flag 12 como flag del sistema. Si el juego usa el flag 12 para sus propios asuntos habrá un conflicto que hay que solucionar.
 

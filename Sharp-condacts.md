@@ -50,9 +50,9 @@ CARRIED# oKey SET fShinyKeySeen
 WRITE "There is a lock"
 ```
 
-or you can use [code blocks](code blocks) together with condition condacts.
+or you can use [[code blocks]] together with condition condacts.
 
 
 **See also:**
 
-[colon condacts](colon condacts)
+[[colon condacts]]

@@ -46,7 +46,7 @@ For compatibility reasons ngPAWS does as PAWS, but in case you need more of any 
 
 ### Can a PAWS game be converted to ngPAWS game?
 
-Check this: [PAWS to nGPAWS conversion](PAWS to nGPAWS conversion)
+Check this: [[PAWS to nGPAWS conversion]]
 
 ### Are you going to create a linux GUI?
 

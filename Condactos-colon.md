@@ -1,4 +1,4 @@
-Si no has leido [condactos sharp](condactos sharp) aun, por favor hazlo ahora, y después lee esta entrada.
+Si no has leido [[condactos sharp]] aun, por favor hazlo ahora, y después lee esta entrada.
 
 Los condactoscolon son condactos de condición modificados con un sufijo "dos puntos" (colon en ingléS) 
 
@@ -22,4 +22,4 @@ En realidad, el uso de condactos colon tal como hemos explicado es limitado, per
 **Ver también:**
 
 * [[condactos sharp]]
-* [[bloques de codigo]]
+* [[bloques de código]]

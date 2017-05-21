@@ -8,7 +8,7 @@ Some bulletpoints first:
 
 * PAWS didn't have an specific attribute for light objects, just made object #0 be a light object by default. In ngPAWS object #0 will be light object if it has the attribute aLight set only.
 
-* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). Yo have all that information in the [Backwards compatibility](Backwards compatibility) page. 
+* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). Yo have all that information in the [[Backwards compatibility]] page. 
 
 * Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player orders will just not be there, and the game may result a bit annoying for people used to recent games (too many "I can't do that" messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
 
@@ -77,7 +77,7 @@ You need to check the line that starts with /STX and remove the comment just aft
 
 * **Things to check**
 
-Now that we have our game as code.txp, is time to check the game. Please have a look at the [Backwards compatibility](Backwards compatibility) tables. 
+Now that we have our game as code.txp, is time to check the game. Please have a look at the [[Backwards compatibility]] tables. 
 
 Apart of that general information, you will need to take special care with:
 

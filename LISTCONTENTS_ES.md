@@ -4,7 +4,7 @@ Si hay algún objeto presente en la localidad, son listados entre paréntesis, p
 
 Notas importantes:
 
-- LISTCONTENTS no se ve afectada por el bit 6 del  [Flag 12](system flags) sobre si listar los objetos uno por fila o todos en una lista continua separada por comas, siempre lo hace en lista continua.
+- LISTCONTENTS no se ve afectada por el bit 6 del [[Flag 12|flags del sistema]] sobre si listar los objetos uno por fila o todos en una lista continua separada por comas, siempre lo hace en lista continua.
 - LISTCONTENTS se ve afectado por el bit 3 del Flag 12, sobre si listar los objetos con atributo aNPC o no.
 - Si algún objeto se musetra durante el LISTCONTENTS, el bit 7 del flag 12 se pone a 1, en caso contrario se pone a 0.
 - LISTCONTENTS no lista objetos con atributo aScenery o aConcealed.

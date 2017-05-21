@@ -1,4 +1,4 @@
-Un bloque de código es una serie de instrucciones que se ejecutan juntas en cualquier caso. Resultan muy cómodos cuando se usan junto con [condactos sharp](condactos sharp) y [condactos colon](condactos colon).
+Un bloque de código es una serie de instrucciones que se ejecutan juntas en cualquier caso. Resultan muy cómodos cuando se usan junto con [[condactos sharp]] y [[condactos colon]].
 
 Por ejemplo, en los condactos sharp de este ejemplo:
 

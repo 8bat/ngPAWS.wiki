@@ -4,7 +4,7 @@ EXITS is a powerful condact, a bit complicated to set up, but easy to use in the
 
 EXITS prints a list of exits from current location.
 
-In order for that to be possible, exits requires that some messages are created in [the message table](the message table)
+In order for that to be possible, exits requires that some messages are created in [[the message table]]
 
 Message messno must be a text like “Exits:” or "You can go"
 Message mesno+1 something  “I can't see any exits.”

@@ -2,7 +2,7 @@
 
 A veces en una aventura tenemos que recordar si algo ha pasado antes, por ejemplo si entramos en la guarida del dragón no veremos lo mismo si ya lo matamos antes, que si aún está vivo. Los flags nos permiten guardar esos estados.
 
-Un flag es como una caja, en la que guardamos una bola con un número, al principio todos los flags contienen una bola con el número 0, pero podemos meter otra en cualquier momento. Hay 256 flags, del flag 0 al 255, aunque algunos los usa ngPAWS para cosas suyas (ver [flasg del sistema](flags del sistema). Así por ejemplo si matamos al dragón podríamos decidir usar el flag 255 para marcar de alguna manera que lo hemos hecho, y así, por ejemplo, al entrar en su guarida ver su cadaver, o poder ir al castillo a reclamar la recompensa).  
+Un flag es como una caja, en la que guardamos una bola con un número, al principio todos los flags contienen una bola con el número 0, pero podemos meter otra en cualquier momento. Hay 256 flags, del flag 0 al 255, aunque algunos los usa ngPAWS para cosas suyas (ver [[flags del sistema]]. Así por ejemplo si matamos al dragón podríamos decidir usar el flag 255 para marcar de alguna manera que lo hemos hecho, y así, por ejemplo, al entrar en su guarida ver su cadaver, o poder ir al castillo a reclamar la recompensa).  
 
 ¿Cómo lo hacemos? Pues simplemente cambiando la "bola" que hay en la "caja" 255, que por defecto es la bola 0, por la bola "1". Así luego, cada vez que haya que comprobar si el dragón murió, bastara con mirar si en la "caja" (el flag) 255 hay una bola "0" o una bola "1".
 
@@ -83,7 +83,7 @@ CONTAR MONEDAS
 
 y el valor incluido en el flag 253 (fMonedas) se mostrará en el PRINT. Si en algún sitio hemos hecho `LET fMonedas 10` ese mensaje saldrá como "Llevas 10 monedas."
 
-Podemos sumar una cantidad al valor del flag usando [PLUS](PLUS_ES), restarla usando [MINUS](MINUS_ES), etc. (ver [acciones con flags](Acciones con flags)). Así podemos simular como el jugador gana, gasta o pierde monedas. Por ejemplo al recibir la recompensa en el ejemplo anterior podríamos hacer:
+Podemos sumar una cantidad al valor del flag usando [PLUS](PLUS_ES), restarla usando [MINUS](MINUS_ES), etc. (ver [[acciones con flags]]). Así podemos simular como el jugador gana, gasta o pierde monedas. Por ejemplo al recibir la recompensa en el ejemplo anterior podríamos hacer:
 
 ```
 RECLAMAR RECOMPENSA

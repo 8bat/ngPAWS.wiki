@@ -2,7 +2,7 @@
 
 ngPAWS es un fork de Superglus, un clon de PAWS con extensiones que fue a su vez derivado de Paguaglús, un clon de PAW puro. Durante los años de desarollo y debido a las diferencias de las plataformas, la compatibilidad con el PAWS original no es del 100%, e incluso con Superglús hay diferencias (aunque muchas menos).
 
-Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de PAWS a ngPAWS](Conversión de PAWS a ngPAWS). Si quieres convertir de Superglús a ngPAWS lee [Conversión de Superglús a ngPAWS])Conversión de Superglús a ngPAWS). Probablemente después quieras volver a este artículo para ver los detalles.
+Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [[Conversión de PAWS a ngPAWS]]. Si quieres convertir de Superglús a ngPAWS lee [[Conversión de Superglús a ngPAWS]]. Probablemente después quieras volver a este artículo para ver los detalles.
 
 
 ### Compatibilidad de los flags del sistema
@@ -52,7 +52,7 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de 
 
 |FLAG de Superglús|FUNCIÓN|SOPORTADO|NOTAS|
 |------|------|-------|-------|
-|11|FLAG_ESCAPE|Ver notas|Usado por [OBJFOUND](OBJFOUND_ES) y [OBJNOTFOUND](OBJNOTFOUND_ES) pero no usado por [tags de secuencia](tags de secuencia)|
+|11|FLAG_ESCAPE|Ver notas|Usado por [OBJFOUND](OBJFOUND_ES) y [OBJNOTFOUND](OBJNOTFOUND_ES) pero no usado por [[tags de secuencia]]|
 |12|FLAG_PARSER_SETTINGS|SI||
 
 
@@ -84,7 +84,7 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de 
 |[END] (END)|SI||
 |[DONE] (DONE)|SI||
 |[OK] (OK)|SI||
-|[ANYKEY] (ANYKEY)|PARCIALL|La implementación es complicada, y el funcionamiento puede ser difícil. Comprueba cada aparición y si no fucniona bien cosidera reemplazarlo por  [BLOCK](BLOCK_ES) o [SOFTBLOCK](SOFTBLOCK_ES)|
+|[ANYKEY] (ANYKEY)|PARCIALL|La implementación es complicada, y el funcionamiento puede ser difícil. Comprueba cada aparición y si no funciona bien considera reemplazarlo por  [BLOCK](BLOCK_ES) o [SOFTBLOCK](SOFTBLOCK_ES)|
 |[SAVE] (SAVE)|SI||
 |[LOAD] (LOAD)|SI||
 |[TURNS] (TURNS)|SI||
@@ -125,8 +125,8 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de 
 |[RAMSAVE] (RAMSAVE)|SI||
 |[RAMLOAD] (RAMLOAD)|SI||
 |[BEEP] (BEEP)|Ver notas|Ahora reproduce ficheros de sonido en lugar de tocar notas, y tiene tres parámetros|
-|[PAPER] (PAPER)|NO|No tiene sentido, se debe hacer con [tags de secuencia](tags de secuencia) o CSS|
-|[INK] (INK)|NO|No tiene sentido, se debe hacer con [tags de secuencia](tags de secuencia) o CSS|
+|[PAPER] (PAPER)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
+|[INK] (INK)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
 |[BORDER] (BORDER)|NO|No tiene sentido, no existe "borde" como tal|
 |[PREP] (PREP)|SI||
 |[NOUN2] (NOUN2)|SI||
@@ -138,7 +138,7 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de 
 |[PROCESS] (PROCESS)|SI||
 |[SAME] (SAME)|SI||
 |[MES] (MES)|SI||
-|[CHARSET] (CHARSET)|NO|No tiene sentido, se debe hacer con [tags de secuencia](tags de secuencia) o CSS|
+|[CHARSET] (CHARSET)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
 |[NOTEQ] (NOTEQ)|SI||
 |[NOTSAME] (NOTSAME)|SI||
 |[MODE] (MODE)|Ver notas|El flag 40 se cambia, pero su valor es ignorado|
@@ -179,7 +179,7 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de 
 |[OCLEAR] (OCLEAR)|SI||
 |[ISLIGHT] (ISLIGHT)|SI||
 |[ISNOTLIGHT] (ISNOTLIGHT)|SI||
-|[DEBUG] (DEBUG)|NO|Ver [Depurando errores con la consola javascript](Depurando errores con la consola javascript)|
+|[DEBUG] (DEBUG)|NO|Ver [[Depurando errores con la consola javascript]]|
 |[WRITE] (WRITE)|SI||
 |[TRANSCRIPT] (TRANSCRIPT)|SI||
 |[VERSION] (VERSION)|SI||
@@ -228,5 +228,5 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [Conversión de 
 |[RNDWRITE] (RNDWRITE)|SI||
 |[RNDWRITELN] (RNDWRITELN)|SI||
 |[WINSPLIT] (WINSPLIT)|NO||
-|[GETKEY] (GETKEY)|PARTIAL|La implementación de este condacto en javscript es complicada y probablemente no funcionará en todos los casos, comprobar cada uno detalladamente|
+|[GETKEY] (GETKEY)|PARTIAL|La implementación de este condacto en javascript es complicada y probablemente no funcionará en todos los casos, comprobar cada uno detalladamente|
 

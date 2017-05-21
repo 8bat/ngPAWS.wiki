@@ -1,4 +1,4 @@
-A code block is a group of instructions that go together no matter what happens, and it becomes very handy when combined with [sharp condacts](sharp condacts) and [colon condacts](colon condacts).
+A code block is a group of instructions that go together no matter what happens, and it becomes very handy when combined with [[sharp condacts]] and [[colon condacts]].
 
 For instance, in the sharp condacts section we had this sample:
 
