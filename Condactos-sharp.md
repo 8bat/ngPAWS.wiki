@@ -47,7 +47,7 @@ CARRIED# oLlave SET fLlaveBrillanteVista
 
 ```
 
-o puedes usar [bloques de código](bloques de código) junto con los condactos sharp.
+o puedes usar [[bloques de código]] junto con los condactos sharp.
 
 
 **Ver también:**
