@@ -1,6 +1,6 @@
 * [[Condiciones de localidad]]
 * [[Condiciones de objetos]]
-* [Condiciones de atributos de objetos]]
+* [[Condiciones de atributos de objetos]]
 * [[Condiciones de flags]]
 * [[Condiciones de vocabulario]]
 * [[Condiciones de sonido o música]]
