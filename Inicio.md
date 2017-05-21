@@ -4,7 +4,7 @@ Esta guía te enseñará los conceptos básicos de ngPAWS, y es recomendable lee
 
 Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la documentación, pero si no puedes esperar, quizá simplemente echarle un ojo este enlace pueda servirte: [[ngPAWS para programadores PAWS]].
 
-* Capítulo 1: [[¿Qué es ngPAWS?|(Introducción)]]
+* Capítulo 1: [[¿Qué es ngPAWS?|Introducción]]
 * Capítulo 2: [[Instalación]]
 * Capítulo 3: [[La base de datos de la aventura]]
 * Capítulo 4: [[La base de datos de inicio]]
