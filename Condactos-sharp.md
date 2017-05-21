@@ -52,5 +52,5 @@ o puedes usar [[bloques de código]] junto con los condactos sharp.
 
 **Ver también:**
 
-[[Condactos colon]]
+[[Condactos colon]] - 
 [[Bloques de código]]
