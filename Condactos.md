@@ -1,8 +1,8 @@
 Los condactos son las órdenes que puedes hacer que controlen los eventos de tu historia. Hay tres tipos diferentes de condactos : 
 
-* [Condactos condición](Condactos condición): comprueban que una condición dad se cumplen y si no es así detienen la ejecución.
+* [[Condactos condición]]: comprueban que una condición dad se cumplen y si no es así detienen la ejecución.
 
-* [Condactos acción](Condactos acción): realizan una acción  (como mover un objeto, escribir algo, etc.)
+* [[Condactos acción]]: realizan una acción  (como mover un objeto, escribir algo, etc.)
 
 * [[Condactos especiales]]: Cambian el estado del sistema para mostrar al usuario la respuesta que debe darse a su orden.
 
