@@ -26,7 +26,7 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 ### Tutorials
 
 
-* [["The tower" tutorial]]
+* [[The tower tutorial]]
 * [[Micro-tutorials]]
 
 
