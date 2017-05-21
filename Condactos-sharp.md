@@ -52,4 +52,5 @@ o puedes usar [bloques de código](bloques de código) junto con los condactos s
 
 **Ver también:**
 
-[Condactos colon](Condactos colon)
+[[Condactos colon]]
+[[Bloques de código]]
