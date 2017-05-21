@@ -1,27 +1,27 @@
 ### Quick links
 
-* [Home] (Home)
-* [Downloads] (http://www.ngpaws.com/#Downloads)
-* [System flags](System flags)
-* [System messages](System messages)
-* [Condacts](Condacts)
-* [Sequence tags](Sequence tags)
-* [Object attributes ](object attributes )
-* [Frequently asked questions](FAQ)
-* [Contact and support] (Contact and support)
+* [[Home]]
+* [Downloads](http://www.ngpaws.com/#Downloads)
+* [[System flags]]
+* [[System messages]]
+* [[Condacts]]
+* [[Sequence tags]]
+* [[Object attributes]]
+* [[FAQ]]
+* [[Contact and support]]
 * [[Documentation license]]
 
 ### Enlaces rápidos ![Español](http://www.ngpaws.com/wikires/spanish.gif) 
 
-* [Inicio] (Inicio)
-* [Descargas] (http://www.ngpaws.com/es.html#Downloads)
-* [Flags del sistema](Flags del sistema)
-* [Mensajes del sistema](Mensajes del sistema)
-* [Condactos](Condactos)
-* [Tags de secuencia](Tags de secuencia)
-* [Atributos de objeto](Atributos de objeto)
-* [Preguntas frecuentes](FAQ Español)
-* [Contacto y soporte] (Contacto y soporte)
+* [[Inicio]]
+* [Descargas](http://www.ngpaws.com/es.html#Downloads)
+* [[Flags del sistema]]
+* [[Mensajes del sistema]]
+* [[Condactos]]
+* [[Tags de secuencia]]
+* [[Atributos de objeto]]
+* [[FAQ Español]]
+* [[Contacto y soporte]]
 
 
 
