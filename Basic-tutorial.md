@@ -23,7 +23,7 @@ Now you have the idea, it is worth drawing a rough map of the area the game will
 
 ![Map](http://www.ngpaws.com/wikires/ticket_map.gif)
 
-An adventure consists of a number of 'discrete' that is separate, 'locations' or places the player can visit. Each location must be allocated a number as in diagram 1. If you are using [[txtpaws]] (what is absolutely recommended) you can also define an identifier for each of those locations. We will us a convention where location identifiers start by a lowercase L (lByTree, lByPound, lBusStop, etc.)
+An adventure consists of a number of 'discrete' that is separate, 'locations' or places the player can visit. Each location must be allocated a number as in diagram 1. If you are using [[txtpaws]](what is absolutely recommended) you can also define an identifier for each of those locations. We will us a convention where location identifiers start by a lowercase L (lByTree, lByPound, lBusStop, etc.)
 
 ![Map](http://www.ngpaws.com/wikires/ticket_map_id.gif)
 

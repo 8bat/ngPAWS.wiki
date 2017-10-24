@@ -60,7 +60,7 @@ Important notes:
 * The whole condact file is added to the game, if you ned global vars, auxiliary functions os whatever, you can add them before or after the condact function, but header must always be first line.
 * When using the condacts, try to use the standar function provided by runtime.js (see below)
 * Try not to make the condacts CPU intensive.
-* If your condacts contain data (global vars) that needs to preserved in a savegame, please check the [hooks] (Hooks) section.
+* If your condacts contain data (global vars) that needs to preserved in a savegame, please check the [hooks](Hooks) section.
 * In general, try not to access the objects/locations/flags reading or writin directly the arrays that contain their data. There are several functions made to do that, and though right now they do nothing special ( setFlag function just writes the flag content), in the future they may be doing something else, and you plugin may become outdated.
 
 ### Useful functions

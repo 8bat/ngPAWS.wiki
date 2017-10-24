@@ -250,7 +250,7 @@ Además, vamos a añadir al final de la zona de definiciones los siguiente:
 #define obj oFunda 4
 ```   
 
-Y en la pestaña Objetos [2] (ALT+B, Object data, o sección OBJ si no usais el editor) quedaría la siguiente forma (reemplazar lo que hay): 
+Y en la pestaña Objetos [2](ALT+B, Object data, o sección OBJ si no usais el editor) quedaría la siguiente forma (reemplazar lo que hay): 
 
 ```
 /oBarra      252          2        BARRA        HIERRO   ATTR aFemale

@@ -2,7 +2,7 @@
 
 Si el objeto locno no existe o no es un contenedor o superficie, se muestra el error "Illegal Argument".
 
-Si el objeto objno lo llevamos puesto, el [[mensaje del sistema 24|mensajes del sistema]] ("No puedo llevo el....") se muestra y las acciones  [[NEWTEXT|NEWTEXT_ES]] y  [[DONE|DONE_ES]] son ejecutadas.
+Si el objeto objno lo llevamos puesto, el [[mensaje del sistema 24|mensajes del sistema]]("No puedo llevo el....") se muestra y las acciones  [[NEWTEXT|NEWTEXT_ES]] y  [[DONE|DONE_ES]] son ejecutadas.
 
 Si el objeto objno. está en la localidad actual,  el mensaje del sistema 49 ("No tengo el....") se
 muestra y las acciones [[NEWTEXT|NEWTEXT_ES]] y  [[DONE|DONE_ES]] son ejecutadas.

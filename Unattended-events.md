@@ -60,4 +60,4 @@ So we have process 1, that is run after location description, we have process 2,
 
 To clarify how everything happens in ngPAWS, have a look at next chapter.
 
-[Go to next Chapter: The main loop] (The main loop)
+[Go to next Chapter: The main loop](The main loop)

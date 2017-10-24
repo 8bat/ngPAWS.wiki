@@ -7,7 +7,7 @@ See also:
 See also:
 
 * [AT](AT)
-* [ATGT] (ATGT)
-* [ATGE] (ATGE)
-* [ATLE] (ATLE)
-* [ATLT] (ATLT)
+* [ATGT](ATGT)
+* [ATGE](ATGE)
+* [ATLE](ATLE)
+* [ATLT](ATLT)

@@ -6,4 +6,4 @@ Para comenzar, os explicaremos con detalle las diferentes partes que forman esa 
 
 ¡Feliz aventura!
 
-[Ir al siguiente capítulo: Instalación] (Instalación)
+[Ir al siguiente capítulo: Instalación](Instalación)

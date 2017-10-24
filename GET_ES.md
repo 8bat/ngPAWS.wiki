@@ -1,6 +1,6 @@
 **GET objno**
 
-Si llevamos el objeto puesto o en el inventario, el [[mensaje del sistema 25|mensajes del sistema]] (“Ya tengo _.”) sale, y las acciones [[NEWTEXT|NEWTEXT_ES]] y [[DONE|DONE_ES]] se ejecutan.
+Si llevamos el objeto puesto o en el inventario, el [[mensaje del sistema 25|mensajes del sistema]](“Ya tengo _.”) sale, y las acciones [[NEWTEXT|NEWTEXT_ES]] y [[DONE|DONE_ES]] se ejecutan.
 
 Si el objeto no está en la localidad actual sale el mensaje del sistema 26 (“No hay uno de esos por aquí”) y se ejecutan NEWTEXT y DONE.
 

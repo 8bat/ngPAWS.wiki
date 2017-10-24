@@ -62,7 +62,7 @@ Notas importantes:
 
 * Todo el contenido del fichero del condacto es añadido al juego. Si necesitas variables globales para ti condacto, funciones auxiliares o lo que sea lo puedes añadir antes o después de la funcion ACCxxxxx() o CNDxxxx() * Cuando crees nuevos condactos, trata de usar las funciones estándar facilitadas por runtime.js (ver abajo)
 * Trata de no hacer los condactos intensivos en uso de CPU.
-* Si tus condactos contienen datos que necesitan ser grabados cuando se graba la partida, echale un ojo a la seccion [hooks] (Hooks_ES).
+* Si tus condactos contienen datos que necesitan ser grabados cuando se graba la partida, echale un ojo a la seccion [hooks](Hooks_ES).
 * En general, trata no acceder a objetos, localidades, flasg leyendo directamente los arrays que contienen sus datos. Ha varias funciones creadas para hecer eso, y aunque ahora no hacen nada en especial (la función setFlag se limita a grabar el valor en el flag) en el futuro podrían hacer algo diferente, y tu plugin puede quedar anticuado o ser incompatible.
 
 ### Funciones útiles

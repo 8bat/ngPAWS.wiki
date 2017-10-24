@@ -9,4 +9,4 @@ Ver también:
 
 * [SILENCE](SILENCE_ES)
 * [FADEOUT](FADEOUT_ES)
-* [BEEP] (BEEP_ES)
+* [BEEP](BEEP_ES)

@@ -60,173 +60,173 @@ Si quieres convertir un juego de PAWS a ngPAWS lee el artículo [[Conversión de
 
 |Condactos de PAW|SOPORTADO|NOTAS|
 |-----------|-----------|----------|
-|[AT] (AT)|SI||
-|[NOTAT] (NOTAT)|SI||
-|[ATGT] (ATGT)|SI||
-|[ATLT] (ATLT)|SI||
-|[PRESENT] (PRESENT)|SI||
-|[ABSENT] (ABSENT)|SI||
-|[WORN] (WORN)|SI||
-|[NOTWORN] (NOTWORN)|SI||
-|[CARRIED] (CARRIED)|SI||
-|[NOTCARR] (NOTCARR)|SI||
-|[CHANCE] (CHANCE)|SI||
-|[ZERO] (ZERO)|SI||
-|[NOTZERO] (NOTZERO)|SI||
-|[EQ] (EQ)|SI||
-|[GT] (GT)|SI||
-|[LT] (LT)|SI||
-|[ADJECT1] (ADJECT1)|SI||
-|[ADVERB] (ADVERB)|SI||
-|[INVEN] (INVEN)|SI||
-|[DESC] (DESC)|SI||
-|[QUIT] (QUIT)|SI||
-|[END] (END)|SI||
-|[DONE] (DONE)|SI||
-|[OK] (OK)|SI||
-|[ANYKEY] (ANYKEY)|PARCIALL|La implementación es complicada, y el funcionamiento puede ser difícil. Comprueba cada aparición y si no funciona bien considera reemplazarlo por  [BLOCK](BLOCK_ES) o [SOFTBLOCK](SOFTBLOCK_ES)|
-|[SAVE] (SAVE)|SI||
-|[LOAD] (LOAD)|SI||
-|[TURNS] (TURNS)|SI||
-|[SCORE] (SCORE)|SI||
-|[CLS] (CLS)|SI||
-|[DROPALL] (DROPALL)|SI||
-|[AUTOG] (AUTOG)|SI||
-|[AUTOD] (AUTOD)|SI||
-|[AUTOW] (AUTOW)|SI||
-|[AUTOR] (AUTOR)|SI||
-|[PAUSE] (PAUSE)|Ver notas|Funciona como en PAWS, pero pausa el juego completamente, así que incluso si hay alguna música sonando se parará|
-|[TIMEOUT] (TIMEOUT)|SI||
-|[GOTO] (GOTO)|SI||
-|[MESSAGE] (MESSAGE)|SI||
-|[REMOVE] (REMOVE)|SI||
-|[GET] (GET)|SI||
-|[DROP] (DROP)|SI||
-|[WEAR] (WEAR)|SI||
-|[DESTROY] (DESTROY)|SI||
-|[CREATE] (CREATE)|SI||
-|[SWAP] (SWAP)|SI||
-|[PLACE] (PLACE)|SI||
-|[SET] (SET)|SI||
-|[CLEAR] (CLEAR)|SI||
-|[PLUS] (PLUS)|SI||
-|[MINUS] (MINUS)|SI||
-|[LET] (LET)|SI||
-|[NEWLINE] (NEWLINE)|SI||
-|[PRINT] (PRINT)|SI||
-|[SYSMESS] (SYSMESS)|SI||
-|[ISAT] (ISAT)|SI||
-|[COPYOF] (COPYOF)|SI||
-|[COPYOO] (COPYOO)|SI||
-|[COPYFO] (COPYFO)|SI||
-|[COPYFF] (COPYFF)|SI||
-|[LISTOBJ] (LISTOBJ)|SI||
-|[EXTERN] (EXTERN)|Ver notas|Obviamente, no se puede llamar a código máquina del Z80, el nuevo EXTERN llama a javascript en su lugar, y la sintaxis ha cambiado|
-|[RAMSAVE] (RAMSAVE)|SI||
-|[RAMLOAD] (RAMLOAD)|SI||
-|[BEEP] (BEEP)|Ver notas|Ahora reproduce ficheros de sonido en lugar de tocar notas, y tiene tres parámetros|
-|[PAPER] (PAPER)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
-|[INK] (INK)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
-|[BORDER] (BORDER)|NO|No tiene sentido, no existe "borde" como tal|
-|[PREP] (PREP)|SI||
-|[NOUN2] (NOUN2)|SI||
-|[ADJECT2] (ADJECT2)|SI||
-|[ADD] (ADD)|SI||
-|[SUB] (SUB)|SI||
-|[PARSE] (PARSE)|SI||
-|[LISTAT] (LISTAT)|SI||
-|[PROCESS] (PROCESS)|SI||
-|[SAME] (SAME)|SI||
-|[MES] (MES)|SI||
-|[CHARSET] (CHARSET)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
-|[NOTEQ] (NOTEQ)|SI||
-|[NOTSAME] (NOTSAME)|SI||
-|[MODE] (MODE)|Ver notas|El flag 40 se cambia, pero su valor es ignorado|
-|[LINE] (LINE)|NO|No tiene sentido en HTML|
-|[TIME] (TIME)|Ver notas|Los flags son modificados, pero solo el primer valor se usa. ngPAWS no produce timeouts en ANYKEY o More..|
-|[PICTURE] (PICTURE)|SI||
-|[DOALL] (DOALL)|SI||
-|[PROMPT] (PROMPT)|Ver notas|El flag 42 se cambia, pero su valor es ignorado|
-|[GRAPHIC] (GRAPHIC)|Ver notas|Solo 0-1, y funciona como un sistema de haceron/off en los gráficos. El flag 29 no es modificado|
-|[ISNOTAT] (ISNOTAT)|SI||
-|[WEIGH] (WEIGH)|SI||
-|[PUTIN] (PUTIN)|SI||
-|[TAKEOUT] (TAKEOUT)|SI||
-|[NEWTEXT] (NEWTEXT)|SI||
-|[ABILITY] (ABILITY)|SI||
-|[WEIGHT] (WEIGHT)|SI||
-|[RANDOM] (RANDOM)|SI||
-|[INPUT] (INPUT)|NO|Sin sentido en HTML|
-|[SAVEAT] (SAVEAT)|NO|Sin sentido en HTML|
-|[BACKAT] (BACKAT)|NO|Sin sentido en HTML|
-|[PRINTAT] (PRINTAT)|NO|Sin sentido en HTML|
-|[WHATO] (WHATO)|SI||
-|[RESET] (RESET)|NO|Para juegos multiparte, no necesario ya|
-|[PUTO] (PUTO)|SI||
-|[NOTDONE] (NOTDONE)|SI||
-|[AUTOP] (AUTOP)|SI||
-|[AUTOT] (AUTOT)|SI||
-|[MOVE] (MOVE)|SI||
-|[PROTECT] (PROTECT)|NO|Sin sentido en HTML|
+|[AT](AT)|SI||
+|[NOTAT](NOTAT)|SI||
+|[ATGT](ATGT)|SI||
+|[ATLT](ATLT)|SI||
+|[PRESENT](PRESENT)|SI||
+|[ABSENT](ABSENT)|SI||
+|[WORN](WORN)|SI||
+|[NOTWORN](NOTWORN)|SI||
+|[CARRIED](CARRIED)|SI||
+|[NOTCARR](NOTCARR)|SI||
+|[CHANCE](CHANCE)|SI||
+|[ZERO](ZERO)|SI||
+|[NOTZERO](NOTZERO)|SI||
+|[EQ](EQ)|SI||
+|[GT](GT)|SI||
+|[LT](LT)|SI||
+|[ADJECT1](ADJECT1)|SI||
+|[ADVERB](ADVERB)|SI||
+|[INVEN](INVEN)|SI||
+|[DESC](DESC)|SI||
+|[QUIT](QUIT)|SI||
+|[END](END)|SI||
+|[DONE](DONE)|SI||
+|[OK](OK)|SI||
+|[ANYKEY](ANYKEY)|PARCIALL|La implementación es complicada, y el funcionamiento puede ser difícil. Comprueba cada aparición y si no funciona bien considera reemplazarlo por  [BLOCK](BLOCK_ES) o [SOFTBLOCK](SOFTBLOCK_ES)|
+|[SAVE](SAVE)|SI||
+|[LOAD](LOAD)|SI||
+|[TURNS](TURNS)|SI||
+|[SCORE](SCORE)|SI||
+|[CLS](CLS)|SI||
+|[DROPALL](DROPALL)|SI||
+|[AUTOG](AUTOG)|SI||
+|[AUTOD](AUTOD)|SI||
+|[AUTOW](AUTOW)|SI||
+|[AUTOR](AUTOR)|SI||
+|[PAUSE](PAUSE)|Ver notas|Funciona como en PAWS, pero pausa el juego completamente, así que incluso si hay alguna música sonando se parará|
+|[TIMEOUT](TIMEOUT)|SI||
+|[GOTO](GOTO)|SI||
+|[MESSAGE](MESSAGE)|SI||
+|[REMOVE](REMOVE)|SI||
+|[GET](GET)|SI||
+|[DROP](DROP)|SI||
+|[WEAR](WEAR)|SI||
+|[DESTROY](DESTROY)|SI||
+|[CREATE](CREATE)|SI||
+|[SWAP](SWAP)|SI||
+|[PLACE](PLACE)|SI||
+|[SET](SET)|SI||
+|[CLEAR](CLEAR)|SI||
+|[PLUS](PLUS)|SI||
+|[MINUS](MINUS)|SI||
+|[LET](LET)|SI||
+|[NEWLINE](NEWLINE)|SI||
+|[PRINT](PRINT)|SI||
+|[SYSMESS](SYSMESS)|SI||
+|[ISAT](ISAT)|SI||
+|[COPYOF](COPYOF)|SI||
+|[COPYOO](COPYOO)|SI||
+|[COPYFO](COPYFO)|SI||
+|[COPYFF](COPYFF)|SI||
+|[LISTOBJ](LISTOBJ)|SI||
+|[EXTERN](EXTERN)|Ver notas|Obviamente, no se puede llamar a código máquina del Z80, el nuevo EXTERN llama a javascript en su lugar, y la sintaxis ha cambiado|
+|[RAMSAVE](RAMSAVE)|SI||
+|[RAMLOAD](RAMLOAD)|SI||
+|[BEEP](BEEP)|Ver notas|Ahora reproduce ficheros de sonido en lugar de tocar notas, y tiene tres parámetros|
+|[PAPER](PAPER)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
+|[INK](INK)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
+|[BORDER](BORDER)|NO|No tiene sentido, no existe "borde" como tal|
+|[PREP](PREP)|SI||
+|[NOUN2](NOUN2)|SI||
+|[ADJECT2](ADJECT2)|SI||
+|[ADD](ADD)|SI||
+|[SUB](SUB)|SI||
+|[PARSE](PARSE)|SI||
+|[LISTAT](LISTAT)|SI||
+|[PROCESS](PROCESS)|SI||
+|[SAME](SAME)|SI||
+|[MES](MES)|SI||
+|[CHARSET](CHARSET)|NO|No tiene sentido, se debe hacer con [[tags de secuencia]] o CSS|
+|[NOTEQ](NOTEQ)|SI||
+|[NOTSAME](NOTSAME)|SI||
+|[MODE](MODE)|Ver notas|El flag 40 se cambia, pero su valor es ignorado|
+|[LINE](LINE)|NO|No tiene sentido en HTML|
+|[TIME](TIME)|Ver notas|Los flags son modificados, pero solo el primer valor se usa. ngPAWS no produce timeouts en ANYKEY o More..|
+|[PICTURE](PICTURE)|SI||
+|[DOALL](DOALL)|SI||
+|[PROMPT](PROMPT)|Ver notas|El flag 42 se cambia, pero su valor es ignorado|
+|[GRAPHIC](GRAPHIC)|Ver notas|Solo 0-1, y funciona como un sistema de haceron/off en los gráficos. El flag 29 no es modificado|
+|[ISNOTAT](ISNOTAT)|SI||
+|[WEIGH](WEIGH)|SI||
+|[PUTIN](PUTIN)|SI||
+|[TAKEOUT](TAKEOUT)|SI||
+|[NEWTEXT](NEWTEXT)|SI||
+|[ABILITY](ABILITY)|SI||
+|[WEIGHT](WEIGHT)|SI||
+|[RANDOM](RANDOM)|SI||
+|[INPUT](INPUT)|NO|Sin sentido en HTML|
+|[SAVEAT](SAVEAT)|NO|Sin sentido en HTML|
+|[BACKAT](BACKAT)|NO|Sin sentido en HTML|
+|[PRINTAT](PRINTAT)|NO|Sin sentido en HTML|
+|[WHATO](WHATO)|SI||
+|[RESET](RESET)|NO|Para juegos multiparte, no necesario ya|
+|[PUTO](PUTO)|SI||
+|[NOTDONE](NOTDONE)|SI||
+|[AUTOP](AUTOP)|SI||
+|[AUTOT](AUTOT)|SI||
+|[MOVE](MOVE)|SI||
+|[PROTECT](PROTECT)|NO|Sin sentido en HTML|
 
 
 |Condactos Superglús|ESTADO|NOTAS|
 |-----------|-----------|----------|
-|[SOUND] (SOUND)|SI||
-|[OZERO] (OZERO)|SI||
-|[ONOTZERO] (ONOTZERO)|SI||
-|[OSET] (OSET)|SI||
-|[OCLEAR] (OCLEAR)|SI||
-|[ISLIGHT] (ISLIGHT)|SI||
-|[ISNOTLIGHT] (ISNOTLIGHT)|SI||
-|[DEBUG] (DEBUG)|NO|Ver [[Depurando errores con la consola javascript]]|
-|[WRITE] (WRITE)|SI||
-|[TRANSCRIPT] (TRANSCRIPT)|SI||
-|[VERSION] (VERSION)|SI||
-|[WRITE] (WRITE)|SI||
-|[WRITELN] (WRITELN)|SI||
-|[RESTART] (RESTART)|SI||
-|[ATGE] (ATGE)|SI||
-|[ATLE] (ATLE)|SI||
-|[BCLEAR] (BCLEAR)|SI||
-|[BNEG] (BNEG)|SI||
-|[BNOTZERO] (BNOTZERO)|SI||
-|[BREAK] (BREAK)|SI||
-|[BSET] (BSET)|SI||
-|[BZERO] (BZERO)|SI||
-|[CLEAREXIT] (CLEAREXIT)|SI||
-|[DIV] (DIV)|SI||
-|[EXITS] (EXITS)|SI||
-|[FADEIN] (FADEIN)|SI||
-|[GE] (GE)|SI||
-|[GETEXIT] (GETEXIT)|SI||
-|[HELP] (HELP)|SI||
-|[ISMUSIC] (ISMUSIC)|SI||
-|[ISNOTMUSIC] (ISNOTMUSIC)|SI||
-|[ISNOTSOUND] (ISNOTSOUND)|SI||
-|[ISSOUND] (ISSOUND)|SI||
-|[LE] (LE)|SI||
-|[LOG] (LOG)|SI||
-|[MOD] (MOD)|SI||
-|[MUL] (MUL)|SI||
-|[NPCAT] (NPCAT)|SI||
-|[OBJAT] (OBJAT)|SI||
-|[OBJFOUND] (OBJFOUND)|SI||
-|[OBJNOTFOUND] (OBJNOTFOUND)|SI||
-|[ONEG] (ONEG)|SI||
-|[PICTUREAT] (PICTUREAT)|SI||
-|[RANDOMX] (RANDOMX)|SI||
-|[SETEXIT] (SETEXIT)|SI||
-|[SETWEIGHT] (SETWEIGHT)|SI||
-|[SILENCE] (SILENCE)|SI||
-|[TEXTPIC] (TEXTPIC)|SI||
-|[VOLUME] (VOLUME)|SI||
-|[WHATOX] (WHATOX)|SI||
-|[WHATOX2] (WHATOX2)|SI||
-|[ZONE] (ZONE)|SI||
-|[STRETCH] (STRETCH)|Ver notas|Pendiente|
-|[RNDWRITE] (RNDWRITE)|SI||
-|[RNDWRITELN] (RNDWRITELN)|SI||
-|[WINSPLIT] (WINSPLIT)|NO||
-|[GETKEY] (GETKEY)|PARTIAL|La implementación de este condacto en javascript es complicada y probablemente no funcionará en todos los casos, comprobar cada uno detalladamente|
+|[SOUND](SOUND)|SI||
+|[OZERO](OZERO)|SI||
+|[ONOTZERO](ONOTZERO)|SI||
+|[OSET](OSET)|SI||
+|[OCLEAR](OCLEAR)|SI||
+|[ISLIGHT](ISLIGHT)|SI||
+|[ISNOTLIGHT](ISNOTLIGHT)|SI||
+|[DEBUG](DEBUG)|NO|Ver [[Depurando errores con la consola javascript]]|
+|[WRITE](WRITE)|SI||
+|[TRANSCRIPT](TRANSCRIPT)|SI||
+|[VERSION](VERSION)|SI||
+|[WRITE](WRITE)|SI||
+|[WRITELN](WRITELN)|SI||
+|[RESTART](RESTART)|SI||
+|[ATGE](ATGE)|SI||
+|[ATLE](ATLE)|SI||
+|[BCLEAR](BCLEAR)|SI||
+|[BNEG](BNEG)|SI||
+|[BNOTZERO](BNOTZERO)|SI||
+|[BREAK](BREAK)|SI||
+|[BSET](BSET)|SI||
+|[BZERO](BZERO)|SI||
+|[CLEAREXIT](CLEAREXIT)|SI||
+|[DIV](DIV)|SI||
+|[EXITS](EXITS)|SI||
+|[FADEIN](FADEIN)|SI||
+|[GE](GE)|SI||
+|[GETEXIT](GETEXIT)|SI||
+|[HELP](HELP)|SI||
+|[ISMUSIC](ISMUSIC)|SI||
+|[ISNOTMUSIC](ISNOTMUSIC)|SI||
+|[ISNOTSOUND](ISNOTSOUND)|SI||
+|[ISSOUND](ISSOUND)|SI||
+|[LE](LE)|SI||
+|[LOG](LOG)|SI||
+|[MOD](MOD)|SI||
+|[MUL](MUL)|SI||
+|[NPCAT](NPCAT)|SI||
+|[OBJAT](OBJAT)|SI||
+|[OBJFOUND](OBJFOUND)|SI||
+|[OBJNOTFOUND](OBJNOTFOUND)|SI||
+|[ONEG](ONEG)|SI||
+|[PICTUREAT](PICTUREAT)|SI||
+|[RANDOMX](RANDOMX)|SI||
+|[SETEXIT](SETEXIT)|SI||
+|[SETWEIGHT](SETWEIGHT)|SI||
+|[SILENCE](SILENCE)|SI||
+|[TEXTPIC](TEXTPIC)|SI||
+|[VOLUME](VOLUME)|SI||
+|[WHATOX](WHATOX)|SI||
+|[WHATOX2](WHATOX2)|SI||
+|[ZONE](ZONE)|SI||
+|[STRETCH](STRETCH)|Ver notas|Pendiente|
+|[RNDWRITE](RNDWRITE)|SI||
+|[RNDWRITELN](RNDWRITELN)|SI||
+|[WINSPLIT](WINSPLIT)|NO||
+|[GETKEY](GETKEY)|PARTIAL|La implementación de este condacto en javascript es complicada y probablemente no funcionará en todos los casos, comprobar cada uno detalladamente|
 

@@ -1,7 +1,7 @@
 Las siguientes condiciones tienen éxito o no dependiendo del valor de los flags:
 
 * [EQ](EQ_ES)
-* [NOTEQ] (NOTEQ_ES)
+* [NOTEQ](NOTEQ_ES)
 * [LT](LT_ES)
 * [GT](GT_ES)
 * [ZERO](ZERO_ES)

@@ -1,7 +1,7 @@
 The following conditions succeed based on flag values:
 
 * [EQ](EQ)
-* [NOTEQ] (NOTEQ)
+* [NOTEQ](NOTEQ)
 * [LT](LT)
 * [GT](GT)
 * [ZERO](ZERO)

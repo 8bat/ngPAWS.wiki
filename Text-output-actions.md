@@ -8,7 +8,7 @@
 * [RNDWRITE](RNDWRITE)
 * [RNDWRITELN](RNDWRITELN)
 * [[SPACE]]
-* [TITLE] (TITLE)
+* [TITLE](TITLE)
 
 ### Flag contents output
 

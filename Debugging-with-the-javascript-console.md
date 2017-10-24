@@ -4,9 +4,9 @@ I'm not going to explain how to use the javascript console, but I will provide y
 
 Interesting links for learning how to use console:
 
-* [Chrome console] (https://developers.google.com/chrome-developer-tools/docs/console)
-* [Firefox console] (https://developer.mozilla.org/en-US/docs/Tools/Web_Console)
-* [Internet Explorer] (http://msdn.microsoft.com/es-es/library/gg589507(v=vs.85).aspx)
+* [Chrome console](https://developers.google.com/chrome-developer-tools/docs/console)
+* [Firefox console](https://developer.mozilla.org/en-US/docs/Tools/Web_Console)
+* [Internet Explorer](http://msdn.microsoft.com/es-es/library/gg589507(v=vs.85).aspx)
 
 
 ### ngPAWS internal variables
@@ -34,4 +34,4 @@ To change value of a flag, just do:
 flags[34]=7
 ```
 
-Please notice that the console doesn't know about [txtpaws] (txtpaws) identifiers so you will always need to use the numeric value in the console.
+Please notice that the console doesn't know about [txtpaws](txtpaws) identifiers so you will always need to use the numeric value in the console.

@@ -6,6 +6,6 @@ Ver también:
 
 * [AT](AT_ES)
 * [NOTAT](NOTAT_ES)
-* [ATGT] (ATGT_ES)
-* [ATLE] (ATLE_ES)
-* [ATLT] (ATLT_ES)
+* [ATGT](ATGT_ES)
+* [ATLE](ATLE_ES)
+* [ATLT](ATLT_ES)

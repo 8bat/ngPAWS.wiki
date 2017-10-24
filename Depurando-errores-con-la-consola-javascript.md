@@ -4,9 +4,9 @@ No voy a explicar como funciona la consola Javscript, pero os facilito algunos e
 
 Links interesante:
 
-* [Chrome console] (https://developers.google.com/chrome-developer-tools/docs/console)
-* [Firefox console] (https://developer.mozilla.org/en-US/docs/Tools/Web_Console)
-* [Internet Explorer] (http://msdn.microsoft.com/es-es/library/gg589507(v=vs.85).aspx)
+* [Chrome console](https://developers.google.com/chrome-developer-tools/docs/console)
+* [Firefox console](https://developer.mozilla.org/en-US/docs/Tools/Web_Console)
+* [Internet Explorer](http://msdn.microsoft.com/es-es/library/gg589507(v=vs.85).aspx)
 
 
 ### Variables internas de ngPAWS
@@ -33,6 +33,6 @@ Para cambiar el valor de un flag:
 flags[34]=7
 ```
 
-Ten en cuenta que la consola no sabe de los identificadores [txtpaws] (txtpaws_es) por lo que siempre tendrás que usar el número para todo (objetos, flags, localidades, etc.)
+Ten en cuenta que la consola no sabe de los identificadores [txtpaws](txtpaws_es) por lo que siempre tendrás que usar el número para todo (objetos, flags, localidades, etc.)
 
 

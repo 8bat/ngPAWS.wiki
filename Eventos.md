@@ -67,4 +67,4 @@ El proceso 1 se ejecuta después de cada descripción de localidad, el 2 despué
 
 Para entender como ocurre todo en ngPAWS es mejor echar un ojo al siguiente capítulo.
 
-[Ir al siguiente capítulo: el bucle principal] (El bucle principal)
+[Ir al siguiente capítulo: el bucle principal](El bucle principal)

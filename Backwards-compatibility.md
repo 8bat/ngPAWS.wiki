@@ -59,174 +59,174 @@ If you want to convert a PAWS game into a ngPAWS game check this article [[PAWS 
 
 |PAW Condacts|SUPPORTED|NOTES|
 |-----------|-----------|----------|
-|[AT] (AT)|YES||
-|[NOTAT] (NOTAT)|YES||
-|[ATGT] (ATGT)|YES||
-|[ATLT] (ATLT)|YES||
-|[PRESENT] (PRESENT)|YES||
-|[ABSENT] (ABSENT)|YES||
-|[WORN] (WORN)|YES||
-|[NOTWORN] (NOTWORN)|YES||
-|[CARRIED] (CARRIED)|YES||
-|[NOTCARR] (NOTCARR)|YES||
-|[CHANCE] (CHANCE)|YES||
-|[ZERO] (ZERO)|YES||
-|[NOTZERO] (NOTZERO)|YES||
-|[EQ] (EQ)|YES||
-|[GT] (GT)|YES||
-|[LT] (LT)|YES||
-|[ADJECT1] (ADJECT1)|YES||
-|[ADVERB] (ADVERB)|YES||
-|[INVEN] (INVEN)|YES||
-|[DESC] (DESC)|YES||
-|[QUIT] (QUIT)|YES||
-|[END] (END)|YES||
-|[DONE] (DONE)|YES||
-|[OK] (OK)|YES||
-|[ANYKEY] (ANYKEY)|PARTIAL|The implementation was difficult and now it's a bit tricky, check appearances and consider replacing with [BLOCK](BLOCK) or [SOFTBLOCK](SOFTBLOCK) if it doesn't work |
-|[SAVE] (SAVE)|YES||
-|[LOAD] (LOAD)|YES||
-|[TURNS] (TURNS)|YES||
-|[SCORE] (SCORE)|YES||
-|[CLS] (CLS)|YES||
-|[DROPALL] (DROPALL)|YES||
-|[AUTOG] (AUTOG)|YES||
-|[AUTOD] (AUTOD)|YES||
-|[AUTOW] (AUTOW)|YES||
-|[AUTOR] (AUTOR)|YES||
-|[PAUSE] (PAUSE)|See notes|It works as in PAWS, but holds he game completely, so even music will stop|
-|[TIMEOUT] (TIMEOUT)|YES||
-|[GOTO] (GOTO)|YES||
-|[MESSAGE] (MESSAGE)|YES||
-|[REMOVE] (REMOVE)|YES||
-|[GET] (GET)|YES||
-|[DROP] (DROP)|YES||
-|[WEAR] (WEAR)|YES||
-|[DESTROY] (DESTROY)|YES||
-|[CREATE] (CREATE)|YES||
-|[SWAP] (SWAP)|YES||
-|[PLACE] (PLACE)|YES||
-|[SET] (SET)|YES||
-|[CLEAR] (CLEAR)|YES||
-|[PLUS] (PLUS)|YES||
-|[MINUS] (MINUS)|YES||
-|[LET] (LET)|YES||
-|[NEWLINE] (NEWLINE)|YES||
-|[PRINT] (PRINT)|YES||
-|[SYSMESS] (SYSMESS)|YES||
-|[ISAT] (ISAT)|YES||
-|[COPYOF] (COPYOF)|YES||
-|[COPYOO] (COPYOO)|YES||
-|[COPYFO] (COPYFO)|YES||
-|[COPYFF] (COPYFF)|YES||
-|[LISTOBJ] (LISTOBJ)|YES||
-|[EXTERN] (EXTERN)|See notes|Obviously it doesn't call machine code routines, it can call javascript code instead. Syntax has changed.|
-|[RAMSAVE] (RAMSAVE)|YES||
-|[RAMLOAD] (RAMLOAD)|YES||
-|[BEEP] (BEEP)|See notes|It plays sound files now, it has three parameters (channel, resource_id and iterations)|
-|[PAPER] (PAPER)|NO|It makes no sense, to be performed by CSS or escape sequences|
-|[INK] (INK)|NO|It makes no sense, to be performed by CSS or escape sequences|
-|[BORDER] (BORDER)|NO|It makes no sense, border does not exist (except that you create it using HTML/CSS)|
-|[PREP] (PREP)|YES||
-|[NOUN2] (NOUN2)|YES||
-|[ADJECT2] (ADJECT2)|YES||
-|[ADD] (ADD)|YES||
-|[SUB] (SUB)|YES||
-|[PARSE] (PARSE)|YES||
-|[LISTAT] (LISTAT)|YES||
-|[PROCESS] (PROCESS)|YES||
-|[SAME] (SAME)|YES||
-|[MES] (MES)|YES||
-|[CHARSET] (CHARSET)|NO|You can use CSS styles and escape sequences|
-|[NOTEQ] (NOTEQ)|YES||
-|[NOTSAME] (NOTSAME)|YES||
-|[MODE] (MODE)|See notes|Flag 40 is changed, but it's value is ignored (flag use is deprecated).|
-|[LINE] (LINE)|NO|It makes no sense in html|
-|[TIME] (TIME)|See notes|The flags are updated, but only first value is used. ngPAWS does not produce timeouts on ANYKEY or More..|
-|[PICTURE] (PICTURE)|YES||
-|[DOALL] (DOALL)|YES||
-|[PROMPT] (PROMPT)|See notes|Flag 42 is changed, but it's value is ignored (flag use is deprecated)|
-|[GRAPHIC] (GRAPHIC)|See notes|Only 0-1, and works as a graphics on/off condact. Flag 29 is not affected |
-|[ISNOTAT] (ISNOTAT)|YES||
-|[WEIGH] (WEIGH)|YES||
-|[PUTIN] (PUTIN)|YES||
-|[TAKEOUT] (TAKEOUT)|YES||
-|[NEWTEXT] (NEWTEXT)|YES||
-|[ABILITY] (ABILITY)|YES||
-|[WEIGHT] (WEIGHT)|YES||
-|[RANDOM] (RANDOM)|YES||
-|[INPUT] (INPUT)|NO|It makes no sense in html|
-|[SAVEAT] (SAVEAT)|NO|It makes no sense in html|
-|[BACKAT] (BACKAT)|NO|It makes no sense in html|
-|[PRINTAT] (PRINTAT)|NO|It makes no sense in html|
-|[WHATO] (WHATO)|YES||
-|[RESET] (RESET)|NO|For multi part games, not likely to be of any use anymore|
-|[PUTO] (PUTO)|YES||
-|[NOTDONE] (NOTDONE)|YES||
-|[AUTOP] (AUTOP)|YES||
-|[AUTOT] (AUTOT)|YES||
-|[MOVE] (MOVE)|YES||
-|[PROTECT] (PROTECT)|NO|It makes no sense in html|
+|[AT](AT)|YES||
+|[NOTAT](NOTAT)|YES||
+|[ATGT](ATGT)|YES||
+|[ATLT](ATLT)|YES||
+|[PRESENT](PRESENT)|YES||
+|[ABSENT](ABSENT)|YES||
+|[WORN](WORN)|YES||
+|[NOTWORN](NOTWORN)|YES||
+|[CARRIED](CARRIED)|YES||
+|[NOTCARR](NOTCARR)|YES||
+|[CHANCE](CHANCE)|YES||
+|[ZERO](ZERO)|YES||
+|[NOTZERO](NOTZERO)|YES||
+|[EQ](EQ)|YES||
+|[GT](GT)|YES||
+|[LT](LT)|YES||
+|[ADJECT1](ADJECT1)|YES||
+|[ADVERB](ADVERB)|YES||
+|[INVEN](INVEN)|YES||
+|[DESC](DESC)|YES||
+|[QUIT](QUIT)|YES||
+|[END](END)|YES||
+|[DONE](DONE)|YES||
+|[OK](OK)|YES||
+|[ANYKEY](ANYKEY)|PARTIAL|The implementation was difficult and now it's a bit tricky, check appearances and consider replacing with [BLOCK](BLOCK) or [SOFTBLOCK](SOFTBLOCK) if it doesn't work |
+|[SAVE](SAVE)|YES||
+|[LOAD](LOAD)|YES||
+|[TURNS](TURNS)|YES||
+|[SCORE](SCORE)|YES||
+|[CLS](CLS)|YES||
+|[DROPALL](DROPALL)|YES||
+|[AUTOG](AUTOG)|YES||
+|[AUTOD](AUTOD)|YES||
+|[AUTOW](AUTOW)|YES||
+|[AUTOR](AUTOR)|YES||
+|[PAUSE](PAUSE)|See notes|It works as in PAWS, but holds he game completely, so even music will stop|
+|[TIMEOUT](TIMEOUT)|YES||
+|[GOTO](GOTO)|YES||
+|[MESSAGE](MESSAGE)|YES||
+|[REMOVE](REMOVE)|YES||
+|[GET](GET)|YES||
+|[DROP](DROP)|YES||
+|[WEAR](WEAR)|YES||
+|[DESTROY](DESTROY)|YES||
+|[CREATE](CREATE)|YES||
+|[SWAP](SWAP)|YES||
+|[PLACE](PLACE)|YES||
+|[SET](SET)|YES||
+|[CLEAR](CLEAR)|YES||
+|[PLUS](PLUS)|YES||
+|[MINUS](MINUS)|YES||
+|[LET](LET)|YES||
+|[NEWLINE](NEWLINE)|YES||
+|[PRINT](PRINT)|YES||
+|[SYSMESS](SYSMESS)|YES||
+|[ISAT](ISAT)|YES||
+|[COPYOF](COPYOF)|YES||
+|[COPYOO](COPYOO)|YES||
+|[COPYFO](COPYFO)|YES||
+|[COPYFF](COPYFF)|YES||
+|[LISTOBJ](LISTOBJ)|YES||
+|[EXTERN](EXTERN)|See notes|Obviously it doesn't call machine code routines, it can call javascript code instead. Syntax has changed.|
+|[RAMSAVE](RAMSAVE)|YES||
+|[RAMLOAD](RAMLOAD)|YES||
+|[BEEP](BEEP)|See notes|It plays sound files now, it has three parameters (channel, resource_id and iterations)|
+|[PAPER](PAPER)|NO|It makes no sense, to be performed by CSS or escape sequences|
+|[INK](INK)|NO|It makes no sense, to be performed by CSS or escape sequences|
+|[BORDER](BORDER)|NO|It makes no sense, border does not exist (except that you create it using HTML/CSS)|
+|[PREP](PREP)|YES||
+|[NOUN2](NOUN2)|YES||
+|[ADJECT2](ADJECT2)|YES||
+|[ADD](ADD)|YES||
+|[SUB](SUB)|YES||
+|[PARSE](PARSE)|YES||
+|[LISTAT](LISTAT)|YES||
+|[PROCESS](PROCESS)|YES||
+|[SAME](SAME)|YES||
+|[MES](MES)|YES||
+|[CHARSET](CHARSET)|NO|You can use CSS styles and escape sequences|
+|[NOTEQ](NOTEQ)|YES||
+|[NOTSAME](NOTSAME)|YES||
+|[MODE](MODE)|See notes|Flag 40 is changed, but it's value is ignored (flag use is deprecated).|
+|[LINE](LINE)|NO|It makes no sense in html|
+|[TIME](TIME)|See notes|The flags are updated, but only first value is used. ngPAWS does not produce timeouts on ANYKEY or More..|
+|[PICTURE](PICTURE)|YES||
+|[DOALL](DOALL)|YES||
+|[PROMPT](PROMPT)|See notes|Flag 42 is changed, but it's value is ignored (flag use is deprecated)|
+|[GRAPHIC](GRAPHIC)|See notes|Only 0-1, and works as a graphics on/off condact. Flag 29 is not affected |
+|[ISNOTAT](ISNOTAT)|YES||
+|[WEIGH](WEIGH)|YES||
+|[PUTIN](PUTIN)|YES||
+|[TAKEOUT](TAKEOUT)|YES||
+|[NEWTEXT](NEWTEXT)|YES||
+|[ABILITY](ABILITY)|YES||
+|[WEIGHT](WEIGHT)|YES||
+|[RANDOM](RANDOM)|YES||
+|[INPUT](INPUT)|NO|It makes no sense in html|
+|[SAVEAT](SAVEAT)|NO|It makes no sense in html|
+|[BACKAT](BACKAT)|NO|It makes no sense in html|
+|[PRINTAT](PRINTAT)|NO|It makes no sense in html|
+|[WHATO](WHATO)|YES||
+|[RESET](RESET)|NO|For multi part games, not likely to be of any use anymore|
+|[PUTO](PUTO)|YES||
+|[NOTDONE](NOTDONE)|YES||
+|[AUTOP](AUTOP)|YES||
+|[AUTOT](AUTOT)|YES||
+|[MOVE](MOVE)|YES||
+|[PROTECT](PROTECT)|NO|It makes no sense in html|
 
 
 |Superglus Condacts|STATUS|NOTES|
 |-----------|-----------|----------|
-|[SOUND] (SOUND)|YES||
-|[OZERO] (OZERO)|YES||
-|[ONOTZERO] (ONOTZERO)|YES||
-|[OSET] (OSET)|YES||
-|[OCLEAR] (OCLEAR)|YES||
-|[ISLIGHT] (ISLIGHT)|YES||
-|[ISNOTLIGHT] (ISNOTLIGHT)|YES||
-|[DEBUG] (DEBUG)|NO|See [[Debugging with the javascript console]]
-|[WRITE] (WRITE)|YES||
-|[TRANSCRIPT] (TRANSCRIPT)|YES||
-|[VERSION] (VERSION)|YES||
-|[WRITE] (WRITE)|YES||
-|[WRITELN] (WRITELN)|YES||
-|[RESTART] (RESTART)|YES||
-|[ATGE] (ATGE)|YES||
-|[ATLE] (ATLE)|YES||
-|[BCLEAR] (BCLEAR)|YES||
-|[BNEG] (BNEG)|YES||
-|[BNOTZERO] (BNOTZERO)|YES||
-|[BREAK] (BREAK)|YES||
-|[BSET] (BSET)|YES||
-|[BZERO] (BZERO)|YES||
-|[CLEAREXIT] (CLEAREXIT)|YES||
-|[DIV] (DIV)|YES||
-|[EXITS] (EXITS)|YES||
-|[FADEIN] (FADEIN)|YES||
-|[GE] (GE)|YES||
-|[GETEXIT] (GETEXIT)|YES||
-|[HELP] (HELP)|YES||
-|[ISMUSIC] (ISMUSIC)|YES||
-|[ISNOTMUSIC] (ISNOTMUSIC)|YES||
-|[ISNOTSOUND] (ISNOTSOUND)|YES||
-|[ISSOUND] (ISSOUND)|YES||
-|[LE] (LE)|YES||
-|[LOG] (LOG)|YES||
-|[MOD] (MOD)|YES||
-|[MUL] (MUL)|YES||
-|[NPCAT] (NPCAT)|YES||
-|[OBJAT] (OBJAT)|YES||
-|[OBJFOUND] (OBJFOUND)|YES||
-|[OBJNOTFOUND] (OBJNOTFOUND)|YES||
-|[ONEG] (ONEG)|YES||
-|[PICTUREAT] (PICTUREAT)|YES||
-|[RANDOMX] (RANDOMX)|YES||
-|[SETEXIT] (SETEXIT)|YES||
-|[SETWEIGHT] (SETWEIGHT)|YES||
-|[SILENCE] (SILENCE)|YES||
-|[TEXTPIC] (TEXTPIC)|YES||
-|[VOLUME] (VOLUME)|YES||
-|[WHATOX] (WHATOX)|YES||
-|[WHATOX2] (WHATOX2)|YES||
-|[ZONE] (ZONE)|YES||
-|[STRETCH] (STRETCH)|See notes|Pending|
-|[RNDWRITE] (RNDWRITE)|YES||
-|[RNDWRITELN] (RNDWRITELN)|YES||
-|[WINSPLIT] (WINSPLIT)|NO||
-|[GETKEY] (GETKEY)|PARTIAL|Implementation of this condact is very difficult in javascript and probably won't work in all cases, check it closely|
+|[SOUND](SOUND)|YES||
+|[OZERO](OZERO)|YES||
+|[ONOTZERO](ONOTZERO)|YES||
+|[OSET](OSET)|YES||
+|[OCLEAR](OCLEAR)|YES||
+|[ISLIGHT](ISLIGHT)|YES||
+|[ISNOTLIGHT](ISNOTLIGHT)|YES||
+|[DEBUG](DEBUG)|NO|See [[Debugging with the javascript console]]
+|[WRITE](WRITE)|YES||
+|[TRANSCRIPT](TRANSCRIPT)|YES||
+|[VERSION](VERSION)|YES||
+|[WRITE](WRITE)|YES||
+|[WRITELN](WRITELN)|YES||
+|[RESTART](RESTART)|YES||
+|[ATGE](ATGE)|YES||
+|[ATLE](ATLE)|YES||
+|[BCLEAR](BCLEAR)|YES||
+|[BNEG](BNEG)|YES||
+|[BNOTZERO](BNOTZERO)|YES||
+|[BREAK](BREAK)|YES||
+|[BSET](BSET)|YES||
+|[BZERO](BZERO)|YES||
+|[CLEAREXIT](CLEAREXIT)|YES||
+|[DIV](DIV)|YES||
+|[EXITS](EXITS)|YES||
+|[FADEIN](FADEIN)|YES||
+|[GE](GE)|YES||
+|[GETEXIT](GETEXIT)|YES||
+|[HELP](HELP)|YES||
+|[ISMUSIC](ISMUSIC)|YES||
+|[ISNOTMUSIC](ISNOTMUSIC)|YES||
+|[ISNOTSOUND](ISNOTSOUND)|YES||
+|[ISSOUND](ISSOUND)|YES||
+|[LE](LE)|YES||
+|[LOG](LOG)|YES||
+|[MOD](MOD)|YES||
+|[MUL](MUL)|YES||
+|[NPCAT](NPCAT)|YES||
+|[OBJAT](OBJAT)|YES||
+|[OBJFOUND](OBJFOUND)|YES||
+|[OBJNOTFOUND](OBJNOTFOUND)|YES||
+|[ONEG](ONEG)|YES||
+|[PICTUREAT](PICTUREAT)|YES||
+|[RANDOMX](RANDOMX)|YES||
+|[SETEXIT](SETEXIT)|YES||
+|[SETWEIGHT](SETWEIGHT)|YES||
+|[SILENCE](SILENCE)|YES||
+|[TEXTPIC](TEXTPIC)|YES||
+|[VOLUME](VOLUME)|YES||
+|[WHATOX](WHATOX)|YES||
+|[WHATOX2](WHATOX2)|YES||
+|[ZONE](ZONE)|YES||
+|[STRETCH](STRETCH)|See notes|Pending|
+|[RNDWRITE](RNDWRITE)|YES||
+|[RNDWRITELN](RNDWRITELN)|YES||
+|[WINSPLIT](WINSPLIT)|NO||
+|[GETKEY](GETKEY)|PARTIAL|Implementation of this condact is very difficult in javascript and probably won't work in all cases, check it closely|
 
 

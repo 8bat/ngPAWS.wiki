@@ -32,10 +32,10 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 
 ### Expanding ngPAWS (for javascript developers)
 
-* [[Creating your own condacts]] (javascript required)
-* [[Expanding ngPAWS libraries]] (javascript required)
-* [[Hooks]] (javascript required)
-* [[Tweaking the screen layout]] (CSS required)
+* [[Creating your own condacts]](javascript required)
+* [[Expanding ngPAWS libraries]](javascript required)
+* [[Hooks]](javascript required)
+* [[Tweaking the screen layout]](CSS required)
 
 ### I want to port an old ZX Spectrum PAWS game...
 

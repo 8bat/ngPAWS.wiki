@@ -47,4 +47,4 @@ _ PLATANO
 La primera entrada será ejecutada si el jugador escribe "LLORAR", pero tambien si pone "LLORAR INTENSAMENTE", o "LLORAR COMO SI ACABARA DE NACER", incluso si el jugador pone un sinsentido como "LLORAR PLATANOS" funcionaría. 
 La segunda entrada funcionaría tanto si el jugador poner COGER PLATANO, como si pone TIRAR PLATANO o simplemente PLATANO. Si el jugador escribiera "LLORAR BANANA" se ejecutaría la primera entrada, pero la segunda no, porque al ejecutarse la primer y llegar al DONE, el sistema no seguiría mirando más entradas.
 
-[Ir al siguiente capítulo: Eventos] (Eventos)
+[Ir al siguiente capítulo: Eventos](Eventos)
