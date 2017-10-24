@@ -3,7 +3,7 @@ So I was a PAWS author, what should I know before starting using ngPAWS?
 Here are some bulletpoints:
 
 
-* In general, you don't need to use messages, you just use [WRITE](WRITE) and [WRITELN](WRITELN) condacts. You can use [[sequence tags]] in those texts (also in messages, location texts and object texts) to make them be partially variable. For instance you can make the text for a lantern be "a {FLAG|100}% charged lantern", and the text displayed would be "a 50% charged lantern" when flag 100 value is 50.
+* In general, you don't need to use messages, you just use [WRITE](WRITE) and [WRITELN](WRITELN) condacts. You can use [[sequence tags]] in those texts (also in messages, location texts and object texts) to make them be partially variable. For instance you can make the text for a lantern be "a {FLAG|100}% charged lantern", and the text displayed would be "a 50% charged lantern" when flag 100 has value 50.
 
 * You don't need to note down flag numbers, objects numbers, etc. so you can remember which flag is used to mark that the player killed the dragon, or if object 4 is the sword or the lamp. Just use [txtpaws](txtpaws) constants to make ngpaws know which flags is which number and then use those constants:
 
