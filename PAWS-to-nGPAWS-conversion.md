@@ -4,13 +4,13 @@ Some bulletpoints first:
 
 * Some old ZX Spectrum games ran out of user messages, and programmers used system messages instead. PAW PC and Superglus added more system messages to the original ZX Spectrum PAWS, and now some old ZX Spectrum games are using for user purposes some system messages that are reserved in PAW PC, Superglus or ngPAWS.
 
-* PAWS did not support as many object attributes as ngPAWS does, thus everything that affect the old attributes may be a cause of conflict. For instance, the way the flags 57 and 57 work now is different, so every access to those flags should be double-checked.
+* PAWS did not support as many object attributes as ngPAWS does, thus everything that affect the old attributes may be a cause of conflict. For instance, the way the flags 56 and 57 work now is different, so every access to those flags should be double-checked.
 
 * PAWS didn't have a specific attribute for light objects, just made object #0 be a light object by default. In ngPAWS object #0 will be light object if it has the attribute aLight set only.
 
-* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). You have all that information in the [[Backwards compatibility]] page. 
+* Some condacts do nothing now as they make no sense in the web/ngpaws context, especially those that were directly related to screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). You have all that information in the [[Backwards compatibility]] page. 
 
-* Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player orders will just not be there, and the game may result a bit annoying for people used to recent games (too many "I can't do that" messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
+* Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player orders will just not be there, and the game may be a bit annoying for people used to recent games (too many "I can't do that" messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
 
 ### Step by step conversion
 
@@ -49,9 +49,9 @@ SUBCHAR "]" "¿";
 
 As PAWS only recognized 5 characters per word, but ngPAWS does recognize 10, we need to fix the vocabulary. To do so, follow these bullet points:
 
-* Don't fix the words except that it's needed, just add the long version as synonyms. That's because some times the short version is used also in the processes, and if you replace the short version with the long one, then you will have to patch the processes too. For instance in the processes you may find "ADVERB SLOWL", so if you replace SLOWL with SLOWLY then you will have to fix the process also "ADVERB SLOWLY", if you just add SLOWLY as SLOWL synomyn, then you don't have to worry about processes.
+* Don't fix the words except that it's needed, just add the long version as synonyms. That's because some times the short version is used also in the processes, and if you replace the short version with the long one, then you will have to patch the processes too. For instance in the processes you may find "ADVERB SLOWL", so if you replace SLOWL with SLOWLY then you will have to fix the process also "ADVERB SLOWLY", if you just add SLOWLY as a synonym for SLOWL, then you don't have to worry about processes.
 
-* If you are fixing a spanish game, or any other language where orders verb conjugation differ in imperative and infinitive, make sure you add both (for instance for spanish EMPUJ you need to add EMPUJAR but also EMPUJA).
+* If you are fixing a spanish game, or any other language where verb conjugation differs between imperative and infinitive, make sure you add both (for instance for spanish EMPUJ you need to add EMPUJAR but also EMPUJA).
 
 * If you are not completely sure about a word (5 characters is not enough for you to recognize the word) try to find it in the input file, probably there will be a reference to it somewhere in the code. Also, check the word type (probably knowing if it's a verb or a noun will help)
 
@@ -59,9 +59,9 @@ As PAWS only recognized 5 characters per word, but ngPAWS does recognize 10, we 
 
 ngPAWS uses more system messages than original PAWS, that may produce two side effects we have to fix:
 
-* A PAWS game will contain less than 66 system messages, ngPAWS needs to have at least those 66 messages (0-67). You can take the extra messages from ngPAWS start database.
+* A PAWS game will contain less than 66 system messages, ngPAWS needs to have at least those 66 messages (0-67). You can take the extra messages from the ngPAWS start database.
 
-* Due to PAWS limits, some spectrum developers where using system messages as user messages (cause they ran out of user messages). If messages 54 and above are used by your game, and ngPAWS use those messages (54-67) as system messages, a conflict arises. You will need to move all system messages from 54 and above, and then look for all calls to [SYSMESS](SYSMESS) condact and patch the parameter as well.
+* Due to PAWS limits, some spectrum developers used system messages as user messages (because they ran out of user messages). If messages 54 and above are used by your game, and ngPAWS use those messages (54-67) as system messages, a conflict arises. You will need to move all system messages from 54 and above, and then look for all calls to the [SYSMESS](SYSMESS) condact and patch the parameter as well.
 
 * **Getting the code.txp file**
 
@@ -97,6 +97,6 @@ Apart of that general information, you will need to take special care with:
 
 * **Graphics**
 
-You can extract images from snapshots using PAWGR utility (http://www.caad.es/modulos.php?modulo=descarga&id=588) (page is in spanish, but tool is in english)
+You can extract images from snapshots using PAWGR (http://www.caad.es/modulos.php?modulo=descarga&id=588) (page is in spanish, but tool is in english)
 
-Please notice that images will be really small (256x192) and will save the whole Spectrum screen (so the bottom will many times be blank). I suggest using them as base for new images (larger, more colors, etc.)
+Please notice that images will be really small (256x192) and will save the whole Spectrum screen (so the bottom will often be blank). I suggest using them as base for new images (larger, more colors, etc.)
