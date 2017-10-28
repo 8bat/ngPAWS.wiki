@@ -23,7 +23,7 @@ Also, we can add our own DIVs to the HTML file while we keep the original ones. 
 Also, there are some layers that appear sometines which have their own css styles:
 
 - Block layer ([[BLOCK]] condact)
-- Transcript layer (que aparece con el condacto [[TRANSCRIPT]] condact)
+- Transcript layer ([[TRANSCRIPT]] condact)
 - Anykey layer ([[ANYKEY]], [[GETKEY]], etc. condacts)
 
 We can change the css styles if we want those layer to have a different look.
