@@ -7,7 +7,7 @@
 * [TITLE](TITLE_ES)
 * [MES](MES_ES)
 * [MESSAGE](MESSAGE_ES)
-* [SYMESS](SYMESS_ES)
+* [SYSMESS](SYSMESS_ES)
 * [[SPACE|SPACE_ES]]
 
 ### Escritura de flags

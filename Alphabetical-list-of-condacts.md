@@ -161,7 +161,7 @@
 * [[SPACE]]
 * [[SUB]]
 * [[SWAP]]
-* [[SYMESS]]
+* [[SYSMESS]]
 * [[SYNONYM]]
 * [[TAKEOUT]]
 * [[TEXTPIC]]
