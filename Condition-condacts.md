@@ -1,5 +1,5 @@
 * [[Location conditions]]
-* [[Object conditions]]
+* [[Object location conditions]]
 * [[Object attributes conditions]]
 * [[Flag conditions]]
 * [[Vocabulary conditions]]
