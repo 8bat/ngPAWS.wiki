@@ -25,7 +25,7 @@ Para notas sobre compatibilidad hacia atrás con PAW y Superglús tienes estes a
 |24| Mensaje usado por varios [condactos](condactos) para evitar que el jugador haga algo con ese objeto mientras lo lleva puesto.|
 |25| Mensaje mostrado cuando el jugador trata de tomar un objeto que ya tiene.|
 |26| Mensaje mostrado cuando el jugador trata de tomar un objeto que no está accesible o simplemente no está presente.|
-|27| Mensaje mostrado cuando el jugador trata de tomar más objetos de los que puede llevar. Ver la acción [ABILITY](ABILITY_ES)y el [[flag 37|flags del sistema]]|
+|27| Mensaje mostrado cuando el jugador trata de tomar más objetos de los que puede llevar. Ver la acción [ABILITY](ABILITY_ES)y el [flag 37](flags del sistema)|
 |28| Mensaje mostrado en varias situaciones en las que el jugador trata de interactuar con un objeto que no tiene: No tienes eso.|
 |29 | Mostrado cuando el jugador trata de ponere un objeto que ya lleva puesto.|
 |30 | La respuesta positiva esperada por [END](END_ES) y [QUIT](QUIT_ES).|
@@ -40,8 +40,8 @@ Para notas sobre compatibilidad hacia atrás con PAW y Superglús tienes estes a
 |39| Mostrado cuando el jugador deja un objeto: Dejas xxxx |
 |40| Mostrado cuando el jugador trata de ponerse un objeto que no es una prenda: : No te puedes poner eso|
 |41| Mostrado cuando el jugador trata de quitarse un objeto que no es una prenda: No te puedes quitar eso|
-|42| Mostrado cuando el jugador trata de quitarse un objeto pero ya lleva demasiadas cosas en las manos. Ver la acción [ABILITY](ABILITY_ES) y el [[flag 37|flags del sistema]]|
-|43| Mostrado cuando el jugador trata de tomar un objeto, pero el peso del objeto, o del objeto combinado con los objetos que el jugador ya lleva, excede del peso máximo soportado por el jugador. Ver la acción [ABILITY](ABILITY_ES) y el [[flag 37|flags del sistema]]|
+|42| Mostrado cuando el jugador trata de quitarse un objeto pero ya lleva demasiadas cosas en las manos. Ver la acción [ABILITY](ABILITY_ES) y el [flag 37](flags del sistema)|
+|43| Mostrado cuando el jugador trata de tomar un objeto, pero el peso del objeto, o del objeto combinado con los objetos que el jugador ya lleva, excede del peso máximo soportado por el jugador. Ver la acción [ABILITY](ABILITY_ES) y el [flag 37](flags del sistema)|
 |44| Mostrado cuando el jugador pone un objeto en un contenedor o superficie: pones xxxx en yyyy|
 |45| Mostrado en varios casos en los que el jugador trata de sacar algo de un contendor o tomarlo de una superficie y no es posible|
 |46 | el nexo de unión en las listas de objetos cuando se listan en una sola fila (generalmente una coma)|

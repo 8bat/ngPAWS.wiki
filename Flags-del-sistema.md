@@ -26,7 +26,7 @@ Los flags del sistema controlan las interioridades del sistema ngPAWS. Muchos de
 | 39 | (obsoleto, antes tenía un uso, pero ya no)|
 | 40 | Guarda el modo de pantalla. Si es 0 al describir una nueva localidad se borrará el contenido de la ventana de texto, en otro caso no se borra.|
 | 41 | (obsoleto, antes tenía un uso, pero ya no)|
-| 42 | Guarda el mensaje del sistema utilizado para [[PROMPT|PROMPT_ES]]|
+| 42 | Guarda el mensaje del sistema utilizado para [PROMPT](PROMPT_ES)|
 | 43 | guarda la preposición de la sentencia lógica actual.|
 | 44 | guarda el segundo nombre de la sentencia lógica actual.|
 | 45 | guarda el adjetivo para el segundo nombre de la sentencia lógica actual|
