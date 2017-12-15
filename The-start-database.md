@@ -95,7 +95,7 @@ An object may located at some location (the river bank, the yellow room, the hal
 
 When you define where an object is when game/story starts you may use its location number (or identifier, see [txtpaws](txtpaws)) or use any of those three special locations (you can use the number, or the shortcut, both are understood by ngPAWS)
 
-An object may be light like a feather, or heavy like an iron chest, and is up to you to decide how much each object weights. ngPAWS does not define a unit to be used when defining weight, is also your decision. You may use pounds, or kilograms, or grams.. whatever you prefer, just keep the same unit for every object. You need to know though, that by default the player can carry up to 10 units of weight, so either you take that into consideration, or you change that limit (you will know how later).
+An object may be light like a feather, or heavy like an iron chest, and is up to you to decide how much each object weighs. ngPAWS does not define a unit to be used when defining weight, is also your decision. You may use pounds, or kilograms, or grams.. whatever you prefer, just keep the same unit for every object. You need to know though, that by default the player can carry up to 10 units of weight, so either you take that into consideration, or you change that limit (you will know how later).
 
 An object may be referred by just a name  "LANTERN" for the object "a lantern" or by name plus adjective "WHITE BOX". Usually you don't bother to use the adjective except that is needed (you have a red box and a white box).
 
@@ -121,15 +121,15 @@ So, these would be an usual object definition section:
 
 What do we have here?
 
-In first row you see definition for object 0, that may be referred by the noun "torch" (adjetive not needed thus the underscore char), weights 1 unit, is carried by the player when the game starts, and produces light.
+In first row you see definition for object 0, that may be referred by the noun "torch" (adjetive not needed thus the underscore char), weighs 1 unit, is carried by the player when the game starts, and produces light.
 
-Second row is for object #1, that can be referred by "BACPACK" in the vocabuary, it's worn on game start and is a container, but also wearable. It weights 1 unit too.
+Second row is for object #1, that can be referred by "BACPACK" in the vocabuary, it's worn on game start and is a container, but also wearable. It weighs 1 unit too.
 
-Then another object, can be referred by the words "WHITE BOX", weights one unit and it located at location #7- It's a container.
+Then another object, can be referred by the words "WHITE BOX", weighs one unit and it located at location #7- It's a container.
 
 Object #3 is another box, this time adjective used is "RED", in general is similar to the previous box except that when game starts, it's nowhere (252, NON_CREATED).
 
-Finally object #4 can be referred by name "SWORD", weights 3 units and it's at location 12 at start. It doesn't have any special attributes.
+Finally object #4 can be referred by name "SWORD", weighs 3 units and it's at location 12 at start. It doesn't have any special attributes.
 
 If we would have defined our own "big" attr, probably this section would have been like this (assuming boxes are small):
 

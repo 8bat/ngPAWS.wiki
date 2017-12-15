@@ -2,11 +2,11 @@
 
 ngPAWS stores all text typed and responses in a transcript buffer. when the TRANSCRIPT condact is executed the buffer is shown so the player can copy contents. 
 
-Transcripts are useful for betatesting as betatesters can send the transcript to authors.
+Transcripts are useful for beta testing as beta testers can send the transcript to authors.
 
 The "value" parameter is a legacy parameter that have no use now, just let it be 0 or 1, it doesn't matter.
 
-Betatesters can add comments to the transcript file by typing orders starting with sharp sign (#). So they can do something like this:
+Beta testers can add comments to the transcript file by typing orders starting with sharp sign (#). So they can do something like this:
 
 ```
 You can see a carpet.
