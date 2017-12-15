@@ -69,7 +69,7 @@ Es lamada cada vez que el usuario escribe algo imposible de entender. Un buen us
 
 **h_sequencetag = function (tagparams)**
 
-Es llamado cada vez que un [tag de secuencia](tag de secuencia) escrito por el autor es desconocido, como última oportunidad para que un sistema externo realice una implementación del mismo. EL parámetro tagparams recibe un array con los parámetros del tag, por ejemplo {SUMFLAGS|12|23} enviará ['SUMFLAGS','12','13']. Hay una librería hook en la carpeta sample plugins que es mucho mejor que cualquier documentación.
+Es llamado cada vez que un [tag de secuencia](tag-de-secuencia) escrito por el autor es desconocido, como última oportunidad para que un sistema externo realice una implementación del mismo. EL parámetro tagparams recibe un array con los parámetros del tag, por ejemplo {SUMFLAGS|12|23} enviará ['SUMFLAGS','12','13']. Hay una librería hook en la carpeta sample plugins que es mucho mejor que cualquier documentación.
 
 **h_keydown = function (event)**
 

@@ -48,7 +48,7 @@ En cualquier sitio en el fichero txp, aunque se recomienda que se haga al princi
 Cuando:
 
 * Están dentro de una cadena entre comillas (por ejemplo en un [WRITE](WRITE_ES)
-* Como efecto colateral de lo anterior, no puedes usar identificadores en los [tags de secuencia](tags de secuencia).
+* Como efecto colateral de lo anterior, no puedes usar identificadores en los [tags de secuencia](tags-de-secuencia).
 
 ### ¿Por qué pones esos identificadores tan extraños en los ejemplos? (oLlavero, lPuente)
 

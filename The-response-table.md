@@ -44,4 +44,4 @@ First entry will work if the player writes "CRY", but also f he/she writes "CRY 
 Note: as you see you always have to specify verb and noun for an entry, if one of them is nor required you ut an underscore in place.
 
 
-[Go to next chapter: Unattended events](Unattended events)
+[Go to next chapter: Unattended events](Unattended-events)

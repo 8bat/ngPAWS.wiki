@@ -17,8 +17,8 @@ Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la
 
 ### Guía avanzada
 
-* Capítulo 9: [El proceso interrupción](El proceso interrupción)
-* Capítulo 10: [Depurando errores con la consola javascript](Depurando errores con la consola javascript)
+* Capítulo 9: [El proceso interrupción](El-proceso-interrupción)
+* Capítulo 10: [Depurando errores con la consola javascript](Depurando-errores-con-la-consola-javascript)
 * Capítulo 11: [[Plugins y extensiones de ngPAWS]]
 
 
@@ -51,7 +51,7 @@ Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, per
 * [Creando tus propios condactos]](se necesita saber javascript)
 * [[Expandiendo las funcionalidades de ngPAWS]](se necesita saber javascript)
 * [Hooks](hooks_es) (se necesita saber javascript)
-* [Cambiando la configuración de la pantalla](Cambiando la configuración de la pantalla) (se necesita saber CSS)
+* [Cambiando la configuración de la pantalla](Cambiando-la-configuración-de-la-pantalla) (se necesita saber CSS)
 
 ### Quiero portar un antiguo juego de ZX Spectrum...
 
