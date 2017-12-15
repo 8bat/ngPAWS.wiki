@@ -11,7 +11,7 @@ The hooks are functions that are called at some point in the ngPAWS runtime whos
 To replace a hook, a plugin library can just replace that function, for instance:
 
 ```
-\\LIB WriteHook Replacement
+//LIB WriteHook Replacement
 
 var old_mylibname_writeHook = h_writeText;
 
@@ -102,6 +102,6 @@ The difference with h_code hook with the RESPONSE_DEFAULT_END option, is that ho
 
 ### Chaining hooks
 
-It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is allways calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
+It is possible to chain several hook calls so different libraries can, for instance, make a change to the output in h_writeText. The trick is always calling the previous hook from the new hook, as it is done in the sample above, and use global vars to keep that information (old_writeHook  in the sample above).
 
 

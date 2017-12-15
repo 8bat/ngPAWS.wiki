@@ -1,6 +1,6 @@
 **MODE option**
 
-Flag 40 is change to "option", if value is 0, everytime a localition is described the text window will be cleared. Text window content will remain unaltered in any other case.
+Flag 40 has been changed to "option", if value is 0, everytime a localition is described the text window will be cleared. Text window content will remain unaltered in any other case.
 
 This is a legacy condact, to check the original logic in PAW please see below:
 

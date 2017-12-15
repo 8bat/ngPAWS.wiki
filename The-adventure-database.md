@@ -4,7 +4,7 @@ To create your own world you will have to define several details about it:
 
 * How those locations are connected. It's common in text adventure to use compass directions to join different locations, but you can redefine that if you want.
 
-* Which objects will the user be able to handle. Please notice that scenery objects such as a table or a sofa are not considered objects in the sense ngPAWS considers objects, as they cannot be taken, drop, etc. You can also define some details about those objects, like where they are when the game start, their weigth, and if they have some features as producing light (a lantern), being wearable (a hat), containers (a chest) or even container/wearables (a backpack).
+* Which objects will the user be able to handle. Please notice that scenery objects such as a table or a sofa are not considered objects in the sense ngPAWS considers objects, as they cannot be taken, drop, etc. You can also define some details about those objects, like where they are when the game start, their weight, and if they have some features as producing light (a lantern), being wearable (a hat), containers (a chest) or even container/wearables (a backpack).
 
 * Which non player characters will be in your game (if any). ngPAWS consider NPCs as objects, in fact an NPC is just an object with a special attribute set, but NPC-objects are treated in a different way by the standard responses (i.e. default response ofr taking them is "I don't think they would like it.".
 

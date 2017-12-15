@@ -88,7 +88,7 @@ No voy a dar la solución completa con DOALL, porque es un método algo arcaico,
  _ _
   DOALL 254
   PUTO lOtroPJLlevados
-````
+```
 
 Sin embargo hay que entender bien DOALL porque ejecutará para cada objeto no solo ese PUTO, sino todas las entradas posteriores, con lo cual hay que controlar eso de modo que no se produzcan ejecuciones anidadas. Para ello el condacto [[ISDOALL|ISDOALL_ES]] puede ser útil.
 

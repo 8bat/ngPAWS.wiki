@@ -4,7 +4,7 @@ Reproduce el sonido cuyo numero de recurso es sfxno por el canal channelno (1-16
 
 Si veces=0 reproducirá el sonido/música una y otra vez.
 
-Nota: BEEP era un condacto para reproducir una nota en PAW, cuyo formato ha cambiado ampliamente en nGPAWS.
+Nota: BEEP era un condacto para reproducir una nota en PAW, cuyo formato ha cambiado ampliamente en ngPAWS.
 
 Ver también:
 

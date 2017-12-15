@@ -2,7 +2,7 @@
 
 Randomly prints one out of three strings.
 
-`RNDWRITE "Hellow." "Good morning." "How are you?"`
+`RNDWRITE "Hello." "Good morning." "How are you?"`
 
 The string may contain [[Sequence tags]].
 

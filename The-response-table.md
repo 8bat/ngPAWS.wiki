@@ -41,7 +41,7 @@ _ BANANA
 
 First entry will work if the player writes "CRY", but also f he/she writes "CRY LOUD" or even "CRY BANANA" (though it doesn't make sense). The second entry will work if the player writes "OPEN BANANA", "BANANA" or even "CRY BANANA".
 
-Note: as you see you allways have to specify verb and noun for an entry, if one of them is nor required you ut an underscore in place.
+Note: as you see you always have to specify verb and noun for an entry, if one of them is nor required you ut an underscore in place.
 
 
 [Go to next chapter: Unattended events](Unattended events)

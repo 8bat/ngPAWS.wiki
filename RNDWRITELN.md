@@ -2,7 +2,7 @@
 
 Randomly prints one out of three strings,  then carries out a [NEWLINE](NEWLINE) action.	
 
-`RNDWRITELN "Hellow." "Good morning." "How are you?"`
+`RNDWRITELN "Hello." "Good morning." "How are you?"`
 
 The string may contain [[Sequence tags]].
 

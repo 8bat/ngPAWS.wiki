@@ -3,7 +3,7 @@ To create your own condacts you will need:
 1. To know how to program in javascript
 2. To know what functions ngPAWS provides you (if you need to interact with objects, locatios, etc.
 
-To create a new condact, just create a new file in the jsl folder, named after the condact, with .jsp extension (javascript plugin). Since ngPAWS beta 6 you can also create a "jsl" folder inside your game folder and put plugin files inside. If you do that, those plugins will only be loaded when compiling that game, if you add them to the ngPAWS main JSL folder, then all games will include the plugins, wether they use it or not.
+To create a new condact, just create a new file in the jsl folder, named after the condact, with .jsp extension (javascript plugin). Since ngPAWS beta 6 you can also create a "jsl" folder inside your game folder and put plugin files inside. If you do that, those plugins will only be loaded when compiling that game, if you add them to the ngPAWS main JSL folder, then all games will include the plugins, whether they use it or not.
 
 Lets check this sample:
 
@@ -16,7 +16,7 @@ function ACCsamplecondact()
 }
 ```
 
-First line is the header, it should be a javascript comment line with double slash, followed by the CND characters. Just after that, in capital letters, the condact name again, then if the condact is an action, the A character, and if it's a condition, the C character. Also, you can set that value to "W" for waitket condacts (see below). Finally three values for the parameter types and one last value, always zero, as finalizer. Parameter type 0 means "no parameter".
+First line is the header, it should be a javascript comment line with double slash, followed by the CND characters. Just after that, in capital letters, the condact name again, then if the condact is an action, the A character, and if it's a condition, the C character. Also, you can set that value to "W" for waitkey condacts (see below). Finally three values for the parameter types and one last value, always zero, as finalizer. Parameter type 0 means "no parameter".
 
 After the header, a function whose name starts by ACC if condact is action and CND if condact is condition, plus the condact name, this case in lowecase. If condact is a condition it should return true or false.
 

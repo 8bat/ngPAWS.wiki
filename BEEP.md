@@ -17,5 +17,5 @@ See also:
 > BEEP duration pitch
 
 > Both duration and pitch may range from 0 to 255.  Duration is in units of one hundredth of a second.  
-> The value of itch is obtained by taking the value you would use in a BASIC BEEP command, adding 60 
+> The value of pitch is obtained by taking the value you would use in a BASIC BEEP command, adding 60 
 > then dividing by 2.

@@ -41,7 +41,7 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 
 First you need to know: it won't be as easy as you would expect. Now that you know that, please check the articles below:
 
-* [[PAWS to nGPAWS conversion]]
+* [[PAWS to ngPAWS conversion]]
 * [[Backwards compatibility]]
 
 ### Credits

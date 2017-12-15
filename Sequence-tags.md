@@ -1,4 +1,4 @@
-In any message in ngPAWS, wether is an object text, location text, message, texts made by [WRITE](WRITE) condact, etc. you can add sequence tags. A sequence tag is a group of special characters that when are about to be printed will be changed into something else.
+In any message in ngPAWS, whether is an object text, location text, message, texts made by [WRITE](WRITE) condact, etc. you can add sequence tags. A sequence tag is a group of special characters that when are about to be printed will be changed into something else.
 
 For instance, we only have a message for taking an object ("You take ") so in order to use that message for any object the message is actually defined as "You take {OREF}", and when is about to be printed that {OREF} is replaced by the description of the object referenced by the current player order.
 
@@ -14,7 +14,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {FLAG&#124;38} | displays flag flagno value .|
 | {OREF} | Displays the object description for the object referred by the current player order. It can also be obtained by using the underscore character '_', for original PAWS compatibility but is not recommended.|
 | {OBJECT&#124;flagno} | displays the object description for the object referred by the contents of flag flagno. Please note the flag must be specifiead by number (can't use [txtpaws](txtpaws) identifiers). {OREF} is sohrtcut for {OBJECT&#124;51}|
-| {WEIGHT&#124;flagno} | displays the weigth of object referred by flag flagno contents|
+| {WEIGHT&#124;flagno} | displays the weight of object referred by flag flagno contents|
 | {OLOCATION&#124;flagno} | displays the current location of object referred by flag flagno contents|
 | {LOCATION&#124;flagno} | displays the location description for location referred by flag flagno contents|
 | {MESSAGE&#124;flagno} | displays the message referred by flag flagno contents|
@@ -24,7 +24,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {RESTART&#124;restart} | displays a link with text "restart" that when clicked restarts the game|
 | {PROCESS&#124;value} | runs process number "value". Please notice that it's not recommended that the process displays any text as it will be printed before the message been evaluated. Common use of this sequence tag is ensuring that every time a given message is displayed some background action is executed too|
 | {EXTERN&#124;ACCsave()&#124;SAVE} | displays a link "SAVE" that launches the javascript "ACCSave()". If you know how to use javascript you can put whatever javascript code to be run by the link,and you can add new functionalities using libraries (see [[expanding ngPAWS libraries]] section)|
-| {OPRO}| It's replaced by the pronoun that may referr the currently referenced object. In general is used for sentences like "You don't think punching {OPRO} is a good idea", where {OPRO} would be replaced by him/her/it/them depending on [[object attributes]](aMale, aFemale/aNeuter/aPlural).
+| {OPRO}| It's replaced by the pronoun that may refer to the currently referenced object. In general is used for sentences like "You don't think punching {OPRO} is a good idea", where {OPRO} would be replaced by him/her/it/them depending on [[object attributes]](aMale, aFemale/aNeuter/aPlural).
 | {TOOLTIP &#124;tooltip text &#124; text} | Allows a tooltip to appear when player moves mouse over some text. There is a short version of this sequence tag named just TT {TT &#124; tooltip text &#124; text}
 
 Notes:
@@ -40,6 +40,6 @@ Notes:
 
 * For compatibility with PAWS, the underscore char will be replaced by the current referred object if any, just as {OREF} does, but withouth replacing "a" with "the", "some" with "the" articles, etc.
 
-* Also, to allow writing blank spaces at the end of lines, when the editor used does not save them, you can use the ¬ character, that will be replaced by an space.
+* Also, to allow writing blank spaces at the end of lines, when the editor used does not save them, you can use the ¬ character, that will be replaced by a space.
 
 * Finally, adding \n to text forces a line break.

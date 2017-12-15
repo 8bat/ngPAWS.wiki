@@ -18,11 +18,11 @@ Interesting links for learning how to use console:
 * Connections are in the connections[] array, and initial connections are at the connections_start[] array
 * Multimedia resources are at the resources[] array.
 * Object locations are at the objectsLocation[] array, and initial locations at objectsLocation_start[] array.
-* Object weigths at objectsWeight[] and objectsWeight_start[] arrays.
+* Object weights at objectsWeight[] and objectsWeight_start[] arrays.
 * Object attributes at objectsAttrLO[], objectsAttrHI[], objectsAttrLO_start[] and objectsAttrHI_start[] arrays. LO is for attributes 0 to 31 and HI for 32 to 64.
 
 
-To perform the most usual check while debuggin an adventure (check value of flag), just write this in the console:
+To perform the most usual check while debugging an adventure (check value of flag), just write this in the console:
 
 ```
 flags[34]

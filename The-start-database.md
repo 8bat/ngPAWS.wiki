@@ -97,7 +97,7 @@ When you define where an object is when game/story starts you may use its locati
 
 An object may be light like a feather, or heavy like an iron chest, and is up to you to decide how much each object weights. ngPAWS does not define a unit to be used when defining weight, is also your decision. You may use pounds, or kilograms, or grams.. whatever you prefer, just keep the same unit for every object. You need to know though, that by default the player can carry up to 10 units of weight, so either you take that into consideration, or you change that limit (you will know how later).
 
-An object may be referred by just a name  "LATERN" for the object "a lantern" or by name plus adjective "WHITE BOX". Usually you don't bother to use the adjective except that is needed (you have a red box and a white box).
+An object may be referred by just a name  "LANTERN" for the object "a lantern" or by name plus adjective "WHITE BOX". Usually you don't bother to use the adjective except that is needed (you have a red box and a white box).
 
 Finally, objects may have attributes. An attribute is a feature an object may have or not, so an object is big or nor, is black or not, is flexible or not, but can't be 50% flexible or 20% big. ngPAWS includes some standard attributes to be used, meaning that those attributes are controlled by the system messages and the start database, in order to provide default responses to player's actions on these objects. 
 
@@ -121,7 +121,7 @@ So, these would be an usual object definition section:
 
 What do we have here?
 
-In first row you see definition for object 0, tha may be referred by the noun "torch" (adjetive not needed thus the underscore char), weigths 1 unit, is carried by the player when the game starts, and produces light.
+In first row you see definition for object 0, that may be referred by the noun "torch" (adjetive not needed thus the underscore char), weights 1 unit, is carried by the player when the game starts, and produces light.
 
 Second row is for object #1, that can be referred by "BACPACK" in the vocabuary, it's worn on game start and is a container, but also wearable. It weights 1 unit too.
 

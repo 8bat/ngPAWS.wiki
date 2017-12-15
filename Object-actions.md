@@ -15,7 +15,7 @@
 * [PUTO](PUTO)
 * [SETWEIGHT](SETWEIGHT)
 
-###Automatic
+### Automatic
 
 * [AUTOD](AUTOD)
 * [AUTOG](AUTOG)

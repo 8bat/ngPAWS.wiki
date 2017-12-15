@@ -9,7 +9,7 @@ Los hooks son funciones que ocurren en algun momento del runtime de ngPAWS y cuy
 Para reemplazar un hook, una librería plugin puede simplemente reemplazar dicha función, por ejemplo:
 
 ```
-\\LIB Reemplazo de WriteHook 
+//LIB Reemplazo de WriteHook 
 
 var old_writeHook = h_writeText;
 

@@ -41,7 +41,7 @@ For notes about backwards compatibility with PAW and Superglus please see [[back
 |40| printed when player tries to wear a non wearable object: you can't put that on|
 |41| printed when player tries to remove a non wearable object: you can't take that off||
 |42| printed when player tries to remove object but he/she is carrying too many objects already. See [ABILITY](ABILITY) condact and [[flag 37|system flags]]|
-|43| printed when player tries to pick an object, but the weight of the object alone, or its weigth together with carried objects weights exceeds maximum allowed. See [ABILITY](ABILITY) condact and [[flag 52|system flags]|
+|43| printed when player tries to pick an object, but the weight of the object alone, or its weight together with carried objects weights exceeds maximum allowed. See [ABILITY](ABILITY) condact and [[flag 52|system flags]|
 |44| printed when user puts an object into a container: you put xxx in yyy|
 |45| printed in several cases when player tries to take some object out of a container but it´s not possible|
 |46 | the link between objects when listing continuously|

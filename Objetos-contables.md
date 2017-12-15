@@ -12,7 +12,7 @@ y añadimos la palabra moneda y monedas al vocabulario, y colocamos el objeto mo
 
 Si jugamos ahora veréis que si hacemos inventario saldrá el texto "0 moneda(s)". Como no queremos que el jugador empieze tan pobre, en el proceso 1, pondremos lo siguiente:
 
-````
+```
 AT 0
  LET fContadorMonedas 1000
 ```
@@ -23,7 +23,7 @@ Y así cuando el jugador pase por la localidad 0 (al empezar el juego), le asign
 
 Si por ejemplo el jugador compra una espada de 500 monedas, ponemos en la tabla de respuesta:
 
-````
+```
 COMPRAR ESPADA
  AT lArmeria
  ISAT oEspada 252 ; O sea, no se ha creado aún

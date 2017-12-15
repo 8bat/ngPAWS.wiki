@@ -1,4 +1,4 @@
-This tutorial is adapted from "Ticket" tutorial for PAWS. I'm not sure wether Graeme Yeandle, Tim Gilberts or both were the author, but thanks to both of them for this tutorial, (and for the PAWS of course).
+This tutorial is adapted from "Ticket" tutorial for PAWS. I'm not sure whether Graeme Yeandle, Tim Gilberts or both were the author, but thanks to both of them for this tutorial, (and for the PAWS of course).
 
 ### Planning
 

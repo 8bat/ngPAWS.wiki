@@ -51,4 +51,4 @@ Identifiers are not replaced when they are:
 
 ### Why those strange identifiers in the examples? (oKeyRing, lBridge)
 
-It's just a convention, objects start with an 'o', locations start with an 'l', flags with an 'f' and constants are allways uppercase. Why? It's a convention, if you don't want to use it, don't do it, but it will make your code easier to understand.
+It's just a convention, objects start with an 'o', locations start with an 'l', flags with an 'f' and constants are always uppercase. Why? It's a convention, if you don't want to use it, don't do it, but it will make your code easier to understand.

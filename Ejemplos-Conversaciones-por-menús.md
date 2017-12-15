@@ -166,7 +166,7 @@ _ _
 _ _ 
  PROCESS 9
 
-````
+```
 
 Bueno, aquí tenemos dos menús, controlados por el flag fMenu, que por defecto vale 0, por lo que la primera vez que entremos a la conversación se llegará al menú inicial. Como se puede ver, al elegir las distintas opciones, si elegimos la opción 3 del menú principal, además de contestar cambiamos el valor de fMenu. Así, al hacer el llegar de nuevo al proceso 9, no volveremos a entrar en el mismo menú, sino que entraremos en el secundario. Lo mismo ocurre con la opción 3 del menú secundario, de elegirla nos llevará de vuelta al menú principal.
 

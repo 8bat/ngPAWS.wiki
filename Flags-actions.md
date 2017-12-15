@@ -28,7 +28,7 @@
 
 ### Bitswise control of flags
 
-If you are new to ngPAWS, probably this will not be very intersting but.. sometimes we may need to access an specific bit of a flag, or if we are running out of flags, use some of them bitwise, you can do it with the following condacts:
+If you are new to ngPAWS, probably this will not be very intersting but.. sometimes we may need to access a specific bit of a flag, or if we are running out of flags, use some of them bitwise, you can do it with the following condacts:
 
 * [BSET](BSET)
 * [BCLEAR](BCLEAR)

@@ -8,7 +8,7 @@ In order for that to be possible, exits requires that some messages are created 
 
 Message messno must be a text like “Exits:” or "You can go"
 Message mesno+1 something  “I can't see any exits.”
-From message A mesno+2 and above, one text for each direction verb (northe, south, etc.)
+From message A mesno+2 and above, one text for each direction verb (north, south, etc.)
 
 Exits uses system messages 46, 47 and 48 to build a sentece like "Visible exits: north and up.”
 

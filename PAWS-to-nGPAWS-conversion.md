@@ -6,9 +6,9 @@ Some bulletpoints first:
 
 * PAWS did not support as many object attributes as ngPAWS does, thus everything that affect the old attributes may be a cause of conflict. For instance, the way the flags 57 and 57 work now is different, so every access to those flags should be double-checked.
 
-* PAWS didn't have an specific attribute for light objects, just made object #0 be a light object by default. In ngPAWS object #0 will be light object if it has the attribute aLight set only.
+* PAWS didn't have a specific attribute for light objects, just made object #0 be a light object by default. In ngPAWS object #0 will be light object if it has the attribute aLight set only.
 
-* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). Yo have all that information in the [[Backwards compatibility]] page. 
+* Some condacts do nothing now as they make no sense in the web/ngpaws context, specially all that were directly related with screen control (PROTECT, SAVEAT, BACKAT) or colors (INK, PAPER, BORDER, etc.). Also there are some condacts that don't work cause other reasons or have changed their parameters (BEEP). You have all that information in the [[Backwards compatibility]] page. 
 
 * Please notice that when porting a PAWS game directly to ngPAWS, the ngPAWS base database will not be included, so the default answers for many player orders will just not be there, and the game may result a bit annoying for people used to recent games (too many "I can't do that" messages). That may be solved by merging the original game with the ngPAWS start database, but of course that is another challenge. 
 
@@ -49,7 +49,7 @@ SUBCHAR "]" "¿";
 
 As PAWS only recognized 5 characters per word, but ngPAWS does recognize 10, we need to fix the vocabulary. To do so, follow these bullet points:
 
-* Don't fix the words except that it's needed, just add the long version as synonyms. That's because some times the short version is used also in the processes, and if you replace the short version with the long one, then you will have to patch the processes too. For instance in the processes you maye find "ADVERB SLOWL", so if you replace SLOWL with SLOWLY then you will have to fix the process also "ADVERB SLOWLY", if you just add SLOWLY as SLOWL synomyn, then you don't have to worry about processes.
+* Don't fix the words except that it's needed, just add the long version as synonyms. That's because some times the short version is used also in the processes, and if you replace the short version with the long one, then you will have to patch the processes too. For instance in the processes you may find "ADVERB SLOWL", so if you replace SLOWL with SLOWLY then you will have to fix the process also "ADVERB SLOWLY", if you just add SLOWLY as SLOWL synomyn, then you don't have to worry about processes.
 
 * If you are fixing a spanish game, or any other language where orders verb conjugation differ in imperative and infinitive, make sure you add both (for instance for spanish EMPUJ you need to add EMPUJAR but also EMPUJA).
 
@@ -81,7 +81,7 @@ Now that we have our game as code.txp, is time to check the game. Please have a 
 
 Apart of that general information, you will need to take special care with:
 
-* ANYKEY condact: it was difficult to implement in javascript so it is a little tricky. Try to check every use of it and if i doesn't work at some place considre replacing it it with [BLOCK](BLOCK).
+* ANYKEY condact: it was difficult to implement in javascript so it is a little tricky. Try to check every use of it and if i doesn't work at some place consider replacing it it with [BLOCK](BLOCK).
 
 * Other condacts to check specially are:
 

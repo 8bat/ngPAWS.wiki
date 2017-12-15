@@ -1,6 +1,6 @@
-As for the condacts, ngPAWS allow the author to add new libraries that allow new features in your games, or that work as support libraries for new condacts.
+As for the condacts, ngPAWS allows the author to add new libraries that allow new features in your games, or that work as support libraries for new condacts.
 
-To create a new library, just create a new file in the jsl folder (wether the ngpaws one or a local jsl folder in your game folder), named as you prefer, with .jsp extension (javascript plugin).
+To create a new library, just create a new file in the jsl folder (whether the ngpaws one or a local jsl folder in your game folder), named as you prefer, with .jsp extension (javascript plugin).
 
 Lets check this sample:
 

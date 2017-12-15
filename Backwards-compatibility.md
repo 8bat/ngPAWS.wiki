@@ -2,7 +2,7 @@
 
 ngPAWS is a fork of Superglus, a PAWS clone with extensions that was forked from Paguaglus, a pure PAW clone. During the years and due to different platforms and features, the compatibility with original PAWS or even Superglus is not 100%. 
 
-If you want to convert a PAWS game into a ngPAWS game check this article [[PAWS to nGPAWS conversion]]. You will most probably have to come back to this article later anyway.
+If you want to convert a PAWS game into a ngPAWS game check this article [[PAWS to ngPAWS conversion]]. You will most probably have to come back to this article later anyway.
 
 
 ### System flags backwards compatibility
@@ -46,8 +46,8 @@ If you want to convert a PAWS game into a ngPAWS game check this article [[PAWS 
 |53|FLAG_OBJECT_LIST_FORMAT|See notes|Bit 7 and 6 work the same, bit 5 now works like bit 7 but for LISNPC condact|
 |54|FLAG_REFERRED_OBJECT_LOCATION|YES||
 |55|FLAG_REFERRED_OBJECT_WEIGHT|YES||
-|56|FLAG_REFERRED_OBJECT_LOW_ATTRIBUTES|See notes|Contains 32 lower object attributes instead of wether object is wearable |
-|57|FLAG_REFERRED_OBJECT_HIGH_ATTRIBUTES|See notes|Contains 32 higher object attributes instead of wether object is container|
+|56|FLAG_REFERRED_OBJECT_LOW_ATTRIBUTES|See notes|Contains 32 lower object attributes instead of whether object is wearable |
+|57|FLAG_REFERRED_OBJECT_HIGH_ATTRIBUTES|See notes|Contains 32 higher object attributes instead of whether object is container|
 
 |Superglus FLAG|FUNCTION|SUPPORTED|NOTES|
 |------|------|-------|-------|
