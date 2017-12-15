@@ -94,7 +94,7 @@ If you want to convert a PAWS game into a ngPAWS game check this article [[PAWS 
 |[AUTOD](AUTOD)|YES||
 |[AUTOW](AUTOW)|YES||
 |[AUTOR](AUTOR)|YES||
-|[PAUSE](PAUSE)|See notes|It works as in PAWS, but holds he game completely, so even music will stop|
+|[PAUSE](PAUSE)|See notes|It works as in PAWS, but holds the game completely, so even music will stop|
 |[TIMEOUT](TIMEOUT)|YES||
 |[GOTO](GOTO)|YES||
 |[MESSAGE](MESSAGE)|YES||
